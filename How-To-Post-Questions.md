@@ -1,7 +1,7 @@
 ﻿# How To Post Questions
 
 This is the text version of the rules. The official rules are in list form:  
-[Official Rules](./Rules.md)
+[Official Rules](./Rules)
 
 The idea of this text is that you do not have to read a list and also get some more advice on how to write good questions and answers. The list has two other advantages: It is directly on facebook (in our group) and it is a list so we can reference the number of a rule.
 
@@ -68,7 +68,7 @@ Tell us what result/output you expect. The compiler and the runtime rarely do an
 
 Before you ask, **use Google** and read your Java **textbook**, and the [Java API specs](http://docs.oracle.com/javase/8/docs/api/ "Java™ Platform, Standard Edition 8 API Specification"). There’s no point in asking something that can be answered by a quick google search.
 
-If you are looking for a book or software then check our [top recommended java books](../Books/Recommended_Books.md "Top Recommended Java Books") instead of opening a new thread.
+If you are looking for a book or software then check our [top recommended java books](./Recommended+Books "Top Recommended Java Books") instead of opening a new thread.
 
 Start your post with the topic (e.g. OOP, Android, Networking).  
 [Don’t start with “Can I …”. If you could, you wouldn’t have to ask.](http://java-queries.rhcloud.com/can-i/ "Can I …?")  
