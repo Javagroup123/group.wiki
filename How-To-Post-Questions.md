@@ -68,7 +68,7 @@ Tell us what result/output you expect. The compiler and the runtime rarely do an
 
 Before you ask, **use Google** and read your Java **textbook**, and the [Java API specs](http://docs.oracle.com/javase/8/docs/api/ "Java™ Platform, Standard Edition 8 API Specification"). There’s no point in asking something that can be answered by a quick google search.
 
-If you are looking for a book or software then check our [top recommended java books](./Recommended+Books "Top Recommended Java Books") instead of opening a new thread.
+If you are looking for a book or software then check our [top recommended java books](./Recommended-Books "Top Recommended Java Books") instead of opening a new thread.
 
 Start your post with the topic (e.g. OOP, Android, Networking).  
 [Don’t start with “Can I …”. If you could, you wouldn’t have to ask.](http://java-queries.rhcloud.com/can-i/ "Can I …?")  
@@ -104,7 +104,7 @@ Do not reply to old threads (‘necro-bumping’).
 Do not ask a new question in an existing thread – start a new thread.  
 But do not duplicate threads if there is one on the same question.
 
-Check our blog for suggested books and useful links.
+Check our wiki for suggested [books](./Recommended-Books) and useful links.
 
 Avoid trolling. Don’t contribute to flame wars.
 
