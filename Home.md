@@ -1,1 +1,4 @@
-So far I've just put the documents as markdown into the repo. How I try the wiki. We have to see which is better.
+# Javagroup123
+Documents for https://www.facebook.com/groups/Javagroup123/
+
+Please, read the [Rules](./Rules).
