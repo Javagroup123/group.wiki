@@ -4,8 +4,7 @@ _You can read the longer text version of the rules here: [How To Post Questions]
 _It contains all rules, and explains how to post questions and avoid getting banned._
 
 1. Posts must be about Java, C, C++, C#, Android, PHP, Computer Science and so on.
-2. If you edit this and are not an admin, you will be banned.<br/>
-2.5. Do not send Admins or any other members a friend request without their consent.
+2. Do not send Admins or any other members a friend request without their consent.
 3. No contest questions, no adverts, no spam, no religious, political, nationalistic, sexist, homophobic, and soon.
 4. Posts in standard English only. No slang, txtspk or l33tsp33k.
 5. No contest questions, no job adverts. Use a FB IT Jobs group or similar
