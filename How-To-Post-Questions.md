@@ -28,7 +28,7 @@ Source code should not be directly in the text (unless it’s just two or three 
 *   [codepad](http://codepad.org/)
 *   [pastie](http://pastie.org/)
 
-Full Tutorial: [How to paste Source Code](http://java-queries.rhcloud.com/how-to-paste-source-code/)
+Full Tutorial: [How to paste Source Code](./How-To-Paste-Source-Code)
 
 # Example
 
@@ -71,8 +71,8 @@ Before you ask, **use Google** and read your Java **textbook**, and the [Java AP
 If you are looking for a book or software then check our [top recommended java books](./Recommended-Books "Top Recommended Java Books") instead of opening a new thread.
 
 Start your post with the topic (e.g. OOP, Android, Networking).  
-[Don’t start with “Can I …”. If you could, you wouldn’t have to ask.](http://java-queries.rhcloud.com/can-i/ "Can I …?")  
-[Don’t start with “How can I …”. There are a million ways, we can’t list all.](http://java-queries.rhcloud.com/how-can-i/ "How can I … ?") Instead, state how you want to do it.  
+Don’t start with “Can I …”. If you could, you wouldn’t have to ask.  
+Don’t start with “How can I …”. There are a million ways, we can’t list all. Instead, state how you want to do it.  
 Don’t start with “Is is possible …” – it is in most cases.  
 Generally don’t ask anything that can be answered by:  
 
@@ -80,8 +80,7 @@ Generally don’t ask anything that can be answered by:
 
 **We do not provide code!** Do not ask people to do your assignment – we won’t. We will help you to do it. If your project is due in two days, and you haven’t started yet – Forget it!
 
-Make your question **clear and precise**. Allow us to [see your code](http://java-queries.rhcloud.com/how-to-paste-source-code/ "How to paste Source Code") and all error messages / stack traces.  
-(see: [How to print Stack Trace in Java](http://java-queries.rhcloud.com/stack-trace/ "How to print Stack Trace in Java") )
+Make your question **clear and precise**. Allow us to [see your code](./How-To-Paste-Source-Code "How to paste Source Code") and all error messages / stack traces (see: [How to print Stack Trace in Java](./Stack-Trace "How to print Stack Trace in Java")).
 
 Do not tag people by name in questions. We all answer when we have the time, not when someone annoys us with tagged questions.
 
