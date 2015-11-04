@@ -26,7 +26,7 @@ _It contains all rules, and explains how to post questions and avoid getting ban
 20. Check our docs for suggested books and useful links
 21. Avoid trolling.
 22. Do not duplicate threads
-23. Please avoid posts denigrating other languages, IDEs or OS
+23. Please avoid posts denigrating other languages, [IDEs](./IDEs-for-Java) or OS
 24. Do not swallow exceptions
 25. Look at this http://sscce.org/
 26. Links to bad blogs are deleted
