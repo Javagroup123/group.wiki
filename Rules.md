@@ -3,7 +3,7 @@
 _You can read the longer text version of the rules here: [How To Post Questions](./How-To-Post-Questions)_
 
 1. Posts must be about Java, C, C++, C#, Android, PHP, Computer Science and so on.
-2. If you edit this and are not an admin, you will be banned.
+2. If you edit this and are not an admin, you will be banned.<br/>
 2.5. Do not send Admins or any other members a friend request without their consent.
 3. No contest questions, no adverts, no spam, no religious, political, nationalistic, sexist, homophobic, and soon.
 4. Posts in standard English only. No slang, txtspk or l33tsp33k.
