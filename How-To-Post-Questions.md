@@ -25,7 +25,7 @@ Source code should not be directly in the text (unless it’s just two or three 
 
 *   [pastebin](https://pastebin.com/)
 *   [gist/github](https://gist.github.com/)
-*   [codepad](https://www.codepad.org/)
+*   [codepad](http://codepad.org/)
 *   [pastie](http://pastie.org/)
 
 Full Tutorial: [How to paste Source Code](http://java-queries.rhcloud.com/how-to-paste-source-code/)
