@@ -29,4 +29,4 @@ That’s not impossible. You just need a compiler, obviously. But why would you 
 
 Ask Microsoft!  
 Here’s a link that could help:  
-[Publish to the Windows Store](http://msdn.microsoft.com/library/windows/apps/dn745656.aspx)
+[Publish to the Windows Store](https://dev.windows.com/en-us/publish)
