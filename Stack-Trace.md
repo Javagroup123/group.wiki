@@ -2,7 +2,7 @@
 
 The Stack Trace is the state of the JVM call stack. You can inspect it when an exception was thrown. It will start with the method in which the [throw](http://docs.oracle.com/javase/tutorial/essential/exceptions/throwing.html "How to throw exception") keyword was used and usually goes back to the main method of the application (if it was thrown in the main thread). This allows you to find the source of the problem.
 
-Always post your code and the complete stack trace, if you want others to help you fix your code!
+Always [post your code and the complete stack trace](./How-To-Paste-Source-Code), if you want others to help you fix your code!
 
 # How to print a Stack Trace
 
