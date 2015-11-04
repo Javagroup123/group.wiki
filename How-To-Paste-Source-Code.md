@@ -14,7 +14,7 @@ You can use any of these:
 
 *   https://pastebin.com/
 *   https://gist.github.com/
-*   https://www.codepad.org/
+*   https://codepad.org/
 *   http://pastie.org/
 *   http://paste.ubuntu.com/
 
