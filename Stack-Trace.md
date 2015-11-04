@@ -7,7 +7,7 @@ Always [post your code and the complete stack trace](./How-To-Paste-Source-Code)
 # How to print a Stack Trace
 
 First you need to catch an exception (or error) using a catch block. Then you can just invoke the method _printStackTrace_ an the exception.  
-This prints the stack trace to the standard error stream. So in most cases you can see in in the console window in which your application is running.
+This prints the stack trace to the standard error stream. So in most cases you can see it in the console window in which your application is running.
 
 <pre>
   try {
@@ -17,9 +17,9 @@ This prints the stack trace to the standard error stream. So in most cases you c
   }
 </pre>
 
-Just what the try-catch-block around your code (for example in the main method).
+Just wrap the try-catch-block around your code (for example in the main method).
 
-Note that you can also use a logging system to log such exceptions. They can be configured while the use of printStackTrace can not.
+Note that you can also use a logging system to log such exceptions. They can be configured while the use of _printStackTrace_ can not.
 
 The output looks something like this:
 
