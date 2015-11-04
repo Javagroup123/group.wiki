@@ -1,5 +1,7 @@
-These are the official rules.
----------------------------------------------------
+# These are the official rules.
+
+_You can read the longer text version of the rules here: [How To Post Questions](./How-To-Post-Questions)_
+
 1. Posts must be about Java, C, C++, C#, Android, PHP, Computer Science and so on.
 2. If you edit this and are not an admin, you will be banned.
 2.5. Do not send Admins or any other members a friend request without their consent.
@@ -29,6 +31,6 @@ These are the official rules.
 26. Links to bad blogs are deleted
 27. Membership requests will be linked to the number of groups you are a member of. 50 max will be allowed.
 28. Do not send members private messages (without their consent) about your questions. Post your questions in the group, and don't clutter their messageboxes.
-29. If you want Books or Materials or Java Tutorials, visit _[Recommended Books](../Books/Recommended_Books.md)_ instead of opening a new thread
+29. If you want Books or Materials or Java Tutorials, visit _[Recommended Books](./Recommended-Books)_ instead of opening a new thread
 
-There is also an article "[How To Post Questions](How_To_Post.md)", which explains how to post questions and avoid getting banned.
+There is also an article "[How To Post Questions](How-To-Post)", which explains how to post questions and avoid getting banned.
