@@ -21,6 +21,8 @@ You can use any of these:
 **Step 2: Paste your code!**  
 There will be a text area to paste your code. Also configure your “paste” (choose language for syntax highlighting etc.).
 
+If you are getting an error make sure you paste it too. Pate the [complete stack trace](./Stack-Trace) if possible.
+
 **Step 3: Give us your URL.**  
 It will give you an URL so you can link to your “paste”. You can post your URL on facebook so others can see your code.
 
