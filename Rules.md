@@ -11,7 +11,7 @@ These are the official rules.
 8. Do not ask people to do your assignment - we won't. We will help you to do it.
 9. If your project is due in two days, and you haven't started yet - Forget it.
 10. Be friendly and diplomatic.
-11. Make your question clear and precise. Post your code through pastebin.com and give the error message
+11. Make your question clear and precise. [Post your code through pastebin.com and give the error message](./How-To-Paste-Source-Code)
 12. If you answer a question, make certain your answer is correct.
 13. Do not ask, nor provide, information to achieve illegal goals, including sharing copyrighted stuff.
 14. Do not supply code unless the OP has shown theirs. Do not supply student projects.
