@@ -72,6 +72,7 @@ Here are some popular publishers and their series:
 * Java 2D Graphics, Jonathan Knudsen, O’Reilly
 * [JVM and Java Language Specification, Oracle](https://docs.oracle.com/javase/specs/)
 * JavaFX, Carl De, Apress
+* Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
 
 ## Database Design and (no)SQL :
 
