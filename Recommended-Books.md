@@ -1,5 +1,22 @@
 # Recommended Books
 
+## Recommended Publishers and Series 
+
+Some publishers have series of books that all have similar titles. Often those series are for beginners or professionals. So if you are interested in a topic you can just check if there's is a book in one of those series.
+
+Here are some popular publishers and their series:
+
+* [Apress](https://www.apress.com/)
+  * "... in Action": very pragmatic 
+  * "Beginning ...": for beginners
+  * "Pro ...": for professionals
+* [O'Reilly](http://www.oreilly.com/)
+ * "Head First ...": for beginners, always complete and fun
+* [informIT](http://www.informit.com/) / Addison-Wesley
+ * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
+* [No Starch Press](https://www.nostarch.com/)
+ * "Wicked Cool ...": For beginners
+ 
 ## Core Java Books [Java SE] :
 
 * Effective Java 2nd Edition, Joshua bloch
