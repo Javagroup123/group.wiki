@@ -12,6 +12,7 @@ Here are some popular publishers and their series:
   * "Pro ...": for professionals
 * [O'Reilly](http://www.oreilly.com/)
  * "Head First ...": for beginners, always complete and fun
+ * "... in a nutshell": lighter than head first, great reference book
 * [informIT](http://www.informit.com/) / Addison-Wesley
  * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
 * [No Starch Press](https://www.nostarch.com/)
