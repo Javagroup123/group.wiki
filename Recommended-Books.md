@@ -1,6 +1,6 @@
 # Recommended Books
 
-<img src="https://raw.githubusercontent.com/claudemartin/Javagroup123/master/miscellaneous/pictures/Books.jpg" alt="Some great books" width="900" height="350" />
+<img src="https://raw.githubusercontent.com/claudemartin/Javagroup123/master/miscellaneous/pictures/Books.jpg" alt="Some great books" width="640" height="249" />
 
 ## Recommended Publishers and Series 
 
