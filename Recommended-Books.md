@@ -21,8 +21,8 @@ Here are some popular publishers and their series:
 ## Core Java Books [Java SE] :
 
 * Effective Java 2nd Edition, Joshua bloch
-* The JAVA Prog Language, Gosling,Ken Arnold,Holmes.
-* Core Java vol - 1 and vol-2, Cay Horstmann and Gary Cornell
+* The Java Programming Language, Gosling, Arnold, Holmes.
+* Core Java, Vol 1 and 2, Cay Horstmann and Gary Cornell
 * Java How To Program, Deitel
 * Thinking in Java, Eckel
 * Murach’s Java Programming, Mike Murach & Associates
@@ -33,6 +33,7 @@ Here are some popular publishers and their series:
 * Beginning Java, Ivor Hortons
 * Learning Java For Android Development, Jeff “JavaJeff” Friesen
 * Core JAVA An Integrated Approach Black book, Dr. R. Nageswararao
+* Wicked Cool Java, No Starch Publications
 
 ## Mobile/Embedded Development Books [Java ME]:
 
@@ -57,16 +58,17 @@ Here are some popular publishers and their series:
 
 ##Certification Books:
 
-* A Programmers Guide To Java Cerificatio,Mughal/Rasmussen
-* SCJP Sun Certified Programmer for Java 5 Study Guide----Sierra
+* A Programmers Guide To Java Cerificatio, Mughal/Rasmussen
+* SCJP Sun Certified Programmer for Java 5 Study Guide, Sierra
 * SCJD Exam with J2SE ,--Andrew Monkhouse, Terry Camerlengo
 * SCJP Sun Certified Programmer for Java 6 - Sierra & Bates
 * OCA/OCP Java SE 7 Programmer - Sierra & Bates
 
 ## Other Technology & Related Books :
 
-* Head First Design Patterns, Eric and Elisabeth freeman
-* JDBC Recipies-A Problem solution Approach
+* Head First Design Patterns, Eric and Elisabeth Freeman
+* Head First Object-Oriented Analysis and Design, McLaughlin, Pollice, West
+* JDBC Recipies - A Problem solution Approach
 * Java Swing 2nd Edition, O’Reilly
 * Java 3D Programming, Daniel Selman O’Reilly
 * Java 2D Graphics, Jonathan Knudsen, O’Reilly
@@ -79,6 +81,3 @@ Here are some popular publishers and their series:
 * Database Systems, Carolyn Begg and Thomas Connolly
 * [Database Systems: The Complete Book](http://infolab.stanford.edu/~ullman/dscb.html)
 
-## Some Miscellanous Books: 
-
-* Wicked Cool Java No Starch Publications
