@@ -12,6 +12,7 @@ Here are some popular publishers and their series:
   * "... in Action": real world examples, very pragmatic book
   * "The Definitive Guide to ...": comprehensive guide for programmers   
   * "Beginning ...": for beginners to start from scratch
+  * "... Recipes": solutions for common problems 
   * "Pro ...": for professionals or to become a pro
 * [O'Reilly](http://www.oreilly.com/)
  * "Head First ...": for beginners, always complete and fun
