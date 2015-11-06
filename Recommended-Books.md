@@ -1,5 +1,7 @@
 # Recommended Books
 
+<img src="https://raw.githubusercontent.com/claudemartin/Javagroup123/master/miscellaneous/pictures/Books.jpg" alt="Some great books" width="900" height="350" />
+
 ## Recommended Publishers and Series 
 
 Some publishers have series of books that all have similar titles. Often those series are for beginners or professionals. So if you are interested in a topic you can just check if there's is a book in one of those series.
@@ -28,7 +30,7 @@ Here are some popular publishers and their series:
 * Java How To Program, Deitel
 * Thinking in Java, Eckel
 * Murach’s Java Programming, Mike Murach & Associates
-* Java Concurrency in practice, Goetz,Bloch,Holmes,Lea,Tim,Bowbeer
+* Java Concurrency in Practice, Goetz, Bloch, Holmes, Lea, Tim, Bowbeer
 * Java Puzzlers - Traps, Pitfalls, And Corner Cases -Joshua Bloch, Neal Gafter
 * Head First Java, Kathy Sierra and Bert Bates
 * Java: A Beginner’s Guide, Herb Schildt
