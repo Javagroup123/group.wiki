@@ -7,16 +7,18 @@ Some publishers have series of books that all have similar titles. Often those s
 Here are some popular publishers and their series:
 
 * [Apress](https://www.apress.com/)
-  * "... in Action": very pragmatic 
-  * "Beginning ...": for beginners
-  * "Pro ...": for professionals
+  * "... in Action": real world examples, very pragmatic book
+  * "The Definitive Guide to ...": comprehensive guide for programmers   
+  * "Beginning ...": for beginners to start from scratch
+  * "Pro ...": for professionals or to become a pro
 * [O'Reilly](http://www.oreilly.com/)
  * "Head First ...": for beginners, always complete and fun
  * "... in a nutshell": lighter than head first, great reference book
+ * "...: The Definitive Guide": comprehensive guide for programmers
 * [informIT](http://www.informit.com/) / Addison-Wesley
  * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
 * [No Starch Press](https://www.nostarch.com/)
- * "Wicked Cool ...": For beginners
+ * "Wicked Cool ...": solve your problems in a _wicked cool_ way
  
 ## Core Java Books [Java SE] :
 
@@ -80,4 +82,3 @@ Here are some popular publishers and their series:
 
 * Database Systems, Carolyn Begg and Thomas Connolly
 * [Database Systems: The Complete Book](http://infolab.stanford.edu/~ullman/dscb.html)
-
