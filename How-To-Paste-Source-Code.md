@@ -7,9 +7,11 @@ Facebook will format any text and often destroys your source code. And even if i
 
 So here’s how to paste source code on such a site:
 
-**Step 0: [Read the rules](./Rules)!**
+## Step 0: Preparations
+Make sure you have the right to share the code. Don't share code that isn't yours. 
+And [read the rules](./Rules)!
 
-**Step 1: Go to a website that lets you paste source code.**  
+## Step 1: Go to a website that lets you paste source code.
 You can use any of these:
 
 *   https://pastebin.com/
@@ -18,20 +20,20 @@ You can use any of these:
 *   http://pastie.org/
 *   http://paste.ubuntu.com/
 
-**Step 2: Paste your code!**  
+## Step 2: Paste your code!  
 There will be a text area to paste your code. Also configure your “paste” (choose language for syntax highlighting etc.).
 
 If you are getting an error make sure you paste it too. Paste the [complete stack trace](./Stack-Trace) if possible.
 
-**Step 3: Give us your URL.**  
+## Step 3: Give us your URL.
 It will give you an URL so you can link to your “paste”. You can post your URL on [facebook](https://www.facebook.com/groups/Javagroup123/ "Javagroup123") so others can see your code.
 
-PS: If you want to post a **picture** you can do that here:
+**PS**: If you want to post a **picture** you can do that here:
 
 *   http://snag.gy/
 *   http://pasteboard.co/
 
-PPS: Software Versioning and Revision Control  
+**PPS**: Software Versioning and Revision Control  
 
 If you did not learn how to manage your complete projects with a software versioning and revision control system (SVN, GIT) then you can just post a single file. This is also better for questions because the readers will only have to study one single file – not a complete project.  
 But if you ever start a larger project then you have to manage your code. And the best for that is to use SVN, GIT, hg etc. There are many good systems available.  
