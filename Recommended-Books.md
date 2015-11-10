@@ -23,7 +23,7 @@ Here are some popular publishers and their series:
 * [No Starch Press](https://www.nostarch.com/)
  * "Wicked Cool ...": solve your problems in a _wicked cool_ way
  
-There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
+There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Brian Goetz, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
 
 ## Core Java Books [Java SE] :
 
@@ -82,6 +82,7 @@ There are also some authors that are known to have provided some of the best boo
 * [JVM and Java Language Specification, Oracle](https://docs.oracle.com/javase/specs/)
 * JavaFX, Carl De, Apress
 * Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
+* [Refactoring, Martin Fowler](http://martinfowler.com/books/refactoring.html)
 
 ## Database Design and (no)SQL :
 
