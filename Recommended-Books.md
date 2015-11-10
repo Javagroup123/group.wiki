@@ -23,9 +23,11 @@ Here are some popular publishers and their series:
 * [No Starch Press](https://www.nostarch.com/)
  * "Wicked Cool ...": solve your problems in a _wicked cool_ way
  
+There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
+
 ## Core Java Books [Java SE] :
 
-* Effective Java 2nd Edition, Joshua bloch
+* Effective Java 2nd Edition, Joshua Bloch
 * The Java Programming Language, Gosling, Arnold, Holmes.
 * Core Java, Vol 1 and 2, Cay Horstmann and Gary Cornell
 * Java How To Program, Deitel
@@ -75,7 +77,7 @@ Here are some popular publishers and their series:
 * Head First Object-Oriented Analysis and Design, McLaughlin, Pollice, West
 * JDBC Recipies - A Problem solution Approach
 * Java Swing 2nd Edition, O’Reilly
-* Java 3D Programming, Daniel Selman O’Reilly
+* Java 3D Programming, Daniel Selman, O’Reilly
 * Java 2D Graphics, Jonathan Knudsen, O’Reilly
 * [JVM and Java Language Specification, Oracle](https://docs.oracle.com/javase/specs/)
 * JavaFX, Carl De, Apress
