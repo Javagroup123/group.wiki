@@ -9,11 +9,12 @@ Some publishers have series of books that all have similar titles. Often those s
 Here are some popular publishers and their series:
 
 * [Apress](https://www.apress.com/)
-  * "... in Action": real world examples, very pragmatic book
   * "The Definitive Guide to ...": comprehensive guide for programmers   
   * "Beginning ...": for beginners to start from scratch
   * "... Recipes": solutions for common problems 
   * "Pro ...": for professionals or to become a pro
+* [Manning](https://www.manning.com)
+ * "... in Action": real world examples, very pragmatic book
 * [O'Reilly](http://www.oreilly.com/)
  * "Head First ...": for beginners, always complete and fun
  * "... in a nutshell": lighter than head first, great reference book
