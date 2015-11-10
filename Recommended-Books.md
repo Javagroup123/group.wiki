@@ -84,6 +84,7 @@ There are also some authors that are known to have provided some of the best boo
 * JavaFX, Carl De, Apress
 * Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
 * [Refactoring, Martin Fowler](http://martinfowler.com/books/refactoring.html)
+* Security Engineering, Ross Anderson
 
 ## Database Design and (no)SQL :
 
