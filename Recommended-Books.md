@@ -13,6 +13,7 @@ Here are some popular publishers and their series:
   * "Beginning ...": for beginners to start from scratch
   * "... Recipes": solutions for common problems 
   * "Pro ...": for professionals or to become a pro
+  * "A Programmer's Guide to ...": for those who already know some programming
 * [Manning](https://www.manning.com)
  * "... in Action": real world examples, very pragmatic book
 * [O'Reilly](http://www.oreilly.com/)
