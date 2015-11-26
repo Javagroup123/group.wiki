@@ -27,6 +27,18 @@ Here are some popular publishers and their series:
  
 There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Brian Goetz, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
 
+## Online Resources
+
+There is only one site we can recommend without any reservation. And that's the official tutorial by Oracle:  
+[The Java™ Tutorials](http://docs.oracle.com/javase/tutorial)  
+Use the [Really Big Index](docs.oracle.com/javase/tutorial/reallybigindex.html) to find what you are looking for quickly.
+
+There are many other sites, but most can't replace a good book. Many online tutorials are full of mistakes, because they were written by students, not by experts. 
+
+Some sites, like tutorialspoint and [vogella](http://www.vogella.com), are not too bad. Others, like javapoint and durgasoft, are just horribly bad. But as a beginner you probably can't tell the difference. And a tutorial is not the same as an education in computer science. 
+
+Then there are websites with _how tos_. You can't learn programming from such a site. But if they are written by professionals they can help you set up some tool or framework quickly. [Mkyong](http://www.mkyong.com) is one example of good _how tos_.
+
 ## Core Java Books [Java SE] :
 
 * Effective Java 2nd Edition, Joshua Bloch
