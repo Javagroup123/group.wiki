@@ -1,7 +1,7 @@
 # FAQ: Frequently Asked Questions
 
 ## Where are the rules?
-List: https://github.com/claudemartin/Javagroup123/wiki/Rules
+List: https://github.com/claudemartin/Javagroup123/wiki/Rules  
 Text: https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions
 
 ## Who are the admins?
