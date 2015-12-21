@@ -42,3 +42,15 @@ And you will want to know more than just one language. You should have some know
 
 ## What topic should I pick for my final project?
 We can't pick a topic for you. Ask your teachers and find something you are interested in. 
+
+## How are Strings implemented in Java?
+In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuffer`. Here are some useful links:
+
+* Strings:
+ *   [Tutorial: Data > Strings](http://docs.oracle.com/javase/tutorial/java/data/strings.html)
+ *   [API Documentation of `java.lang.String`](docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+ *   [Why is String immutable?](https://humanoidreadable.wordpress.com/2014/08/17/why-is-string-immutable/)
+* Unicode:
+ *   [The Unicode Consortium (official)](http://unicode.org/)
+ *   [Unicode Table](http://unicode-table.com/)
+ *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
