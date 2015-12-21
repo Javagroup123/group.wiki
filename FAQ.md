@@ -1,0 +1,44 @@
+# FAQ: Frequently Asked Questions
+
+## Where are the rules?
+List: https://github.com/claudemartin/Javagroup123/wiki/Rules
+Text: https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions
+
+## Who are the admins?
+We are: https://www.facebook.com/groups/Javagroup123/admins
+
+## Will you do my homework?
+No!
+
+## How should I post code?
+See here: https://github.com/claudemartin/Javagroup123/wiki/How-To-Paste-Source-Code
+
+## How can I ... ?
+There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
+Or show us what ideas you have already, so we can comment on that. State your goal. Ask specific questions that can be answered. Don’t expect us to do your work for you.
+
+## Can I ... ?
+If you already could do it you wouldn't have to ask. See above.
+
+## How can I convert a Jar to Exe?
+See here: https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe
+
+## Is Java the same as JavaScript?
+[NO!](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
+
+## What books/websites can you recommend?
+See here: https://github.com/claudemartin/Javagroup123/wiki/Recommended-Books
+
+## Which is the best IDE?
+See here: https://github.com/claudemartin/Javagroup123/wiki/IDEs-for-Java
+
+## How can I debug my code?
+Check the output in the command line interface. You might get compiler errors if the code can't be compiled. Or runtime exceptions if something goes wrong when the program is running. [You can try to print a stack trace](https://github.com/claudemartin/Javagroup123/wiki/Stack-Trace).  
+Your text book should explain in more detail how you can track down bugs and how to handle exceptions. Or just check out the official tutorial: https://docs.oracle.com/javase/tutorial/essential/exceptions/
+
+## How long does it take to learn Java?
+The basics take a year or so. Then you should have a good understanding of OOP to solve simple programming tasks. It takes much more time to learn everything about Java. [Some say it takes 10 years](http://norvig.com/21-days.html). And you will need more experience and knowledge to be a good programmer. You also need to know about requirements engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
+And you will want to know more than just one language. You should have some knowledge about procedural programming (C, Pascal), functional programming (Scala, Haskell), dynamic languages (Dynamic, Groovy), shell scripting (Bash, PowerShell).
+
+## What topic should I pick for my final project?
+We can't pick a topic for you. Ask your teachers and find something you are interested in. 
