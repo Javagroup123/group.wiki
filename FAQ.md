@@ -1,8 +1,8 @@
 # FAQ: Frequently Asked Questions
 
 ## Where are the rules?
-List: https://github.com/claudemartin/Javagroup123/wiki/Rules  
-Text: https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions
+List: [Rules](https://github.com/claudemartin/Javagroup123/wiki/Rules)
+Text: [How To Post Questions](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions)
 
 ## Who are the admins?
 We are: https://www.facebook.com/groups/Javagroup123/admins
@@ -11,7 +11,7 @@ We are: https://www.facebook.com/groups/Javagroup123/admins
 No!
 
 ## How should I post code?
-See here: https://github.com/claudemartin/Javagroup123/wiki/How-To-Paste-Source-Code
+See here: [How To Paste Source Code](https://github.com/claudemartin/Javagroup123/wiki/How-To-Paste-Source-Code)
 
 ## How can I ... ?
 There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
@@ -20,17 +20,24 @@ Or show us what ideas you have already, so we can comment on that. State your go
 ## Can I ... ?
 If you already could do it you wouldn't have to ask. See above.
 
+## How does _XYZ_ work? 
+Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
+
+## How do I use the Java class/interface _XYZ_?
+Install the [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which comes with source code, and open the unit of that type. You can see all the code and even step through it with a debugger.  
+Or just read the online Java API reference: https://docs.oracle.com/javase/8/docs/api/index.html  
+
 ## How can I convert a Jar to Exe?
-See here: https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe
+See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
 
 ## Is Java the same as JavaScript?
-[NO!](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
+No! See: [Java ≠ JavaScript](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
 
 ## What books/websites can you recommend?
-See here: https://github.com/claudemartin/Javagroup123/wiki/Recommended-Books
+See here: [Recommended Books](https://github.com/claudemartin/Javagroup123/wiki/Recommended-Books)
 
 ## Which is the best IDE?
-See here: https://github.com/claudemartin/Javagroup123/wiki/IDEs-for-Java
+See here: [IDEs for Java](https://github.com/claudemartin/Javagroup123/wiki/IDEs-for-Java)
 
 ## How can I debug my code?
 Check the output in the command line interface. You might get compiler errors if the code can't be compiled. Or runtime exceptions if something goes wrong when the program is running. [You can try to print a stack trace](https://github.com/claudemartin/Javagroup123/wiki/Stack-Trace).  
