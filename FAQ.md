@@ -54,3 +54,7 @@ In Java a `String` represents a sequence of characters in the UTF-16 format (as 
  *   [The Unicode Consortium (official)](http://unicode.org/)
  *   [Unicode Table](http://unicode-table.com/)
  *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
+
+## What are objects, classes, abstract classes, and interfaces?
+
+Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic operations you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
