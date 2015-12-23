@@ -47,6 +47,9 @@ Your text book should explain in more detail how you can track down bugs and how
 The basics take a year or so. Then you should have a good understanding of OOP to solve simple programming tasks. It takes much more time to learn everything about Java. [Some say it takes 10 years](http://norvig.com/21-days.html). And you will need more experience and knowledge to be a good programmer. You also need to know about requirements engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
 And you will want to know more than just one language. You should have some knowledge about procedural programming (C, Pascal), functional programming (Scala, Haskell), dynamically typed languages (Groovy, JavaScript), shell scripting (Bash, PowerShell). And you should know many frameworks and tools. Only then you are able to choose the right technology for your projects.
 
+## Which is the most important language to learn?
+It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
+
 ## What topic should I pick for my final project?
 We can't pick a topic for you. Ask your teachers and find something you are interested in. 
 
