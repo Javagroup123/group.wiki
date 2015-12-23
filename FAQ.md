@@ -51,7 +51,13 @@ And you will want to know more than just one language. You should have some know
 It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
 
 ## What topic should I pick for my final project?
-We can't pick a topic for you. Ask your teachers and find something you are interested in. 
+We can't pick a topic for you. But here is a quick guide, so you can pick your own topic:
+
+1. Check very carefully what your college/university is asking for. What will you get marks for? What must you hand in, in what format?
+2. Talk to your teacher for ideas.
+3. Ask the college to give you sample projects from previous years - good and bad.
+4. Google final year project ideas.
+5. What are you interested in? Economics? Finance? Commerce? Physics? Electronics? Video games? Computer science? Robots? Knitting? Do a project about what you are interested in (and know something about).
 
 ## How are Strings implemented in Java?
 In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuffer`. Here are some useful links:
