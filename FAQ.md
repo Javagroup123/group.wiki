@@ -23,6 +23,16 @@ If you already could do it you wouldn't have to ask. See above.
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
 
+## How does _outdated technology_ work? 
+We often get questions about outdated technologies. Sometimes because schools still teach about those instead of the new ones. Don't get held back at learning the more relevant new technologies. Here are the new alternatives to the _dead_ ones:
+
+* Swing → [JavaFX](http://www.oracle.com/technetwork/java/javase/overview/javafx-overview-2158620.html)
+* Applets → [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) and [JavaScript](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
+* JSP → [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html)
+* RMI → [Web Services](https://docs.oracle.com/javaee/7/tutorial/partwebsvcs.htm#BNAYK) (SOAP or REST) / Actors ([Akka](http://akka.io))
+* J2EE → [Java EE](http://www.oracle.com/technetwork/java/javaee/overview/index.html)
+* [java.util.Vector](https://docs.oracle.com/javase/8/docs/api/java/util/Vector.html) → [java.util.ArrayList](https://docs.oracle.com/javase/8/docs/api/java/util/ArrayList.html)
+
 ## How do I use the Java class/interface _XYZ_?
 Install the [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which comes with source code, and open the unit of that type. You can see all the code and even step through it with a debugger.  
 Or just read the online Java API reference: https://docs.oracle.com/javase/8/docs/api/index.html  
