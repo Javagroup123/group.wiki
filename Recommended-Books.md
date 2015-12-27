@@ -35,7 +35,7 @@ Use the [Really Big Index](docs.oracle.com/javase/tutorial/reallybigindex.html) 
 
 There are many other sites, but most can't replace a good book. Many online tutorials are full of mistakes, because they were written by students, not by experts. 
 
-Some sites, like tutorialspoint and [vogella](http://www.vogella.com), are not too bad. Others, like javapoint and durgasoft, are just horribly bad. But as a beginner you probably can't tell the difference. And a tutorial is not the same as an education in computer science. 
+Some sites, like tutorialspoint and [vogella](http://www.vogella.com), are not too bad. Others, like [javaTpoint](https://humanoidreadable.wordpress.com/2015/08/27/javatpoint-sucks/) and durgasoft, are just horribly bad. But as a beginner you probably can't tell the difference. And a tutorial is not the same as an education in computer science. 
 
 Then there are websites with _how tos_. You can't learn programming from such a site. But if they are written by professionals they can help you set up some tool or framework quickly. [Mkyong](http://www.mkyong.com) is one example of good _how tos_.
 
