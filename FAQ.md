@@ -1,7 +1,7 @@
 # FAQ: Frequently Asked Questions
 
 ## Where are the rules?
-List: [Rules](https://github.com/claudemartin/Javagroup123/wiki/Rules)
+List: [Rules](https://github.com/claudemartin/Javagroup123/wiki/Rules)  
 Text: [How To Post Questions](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions)
 
 ## Who are the admins?
@@ -36,6 +36,9 @@ We often get questions about outdated technologies. Sometimes because schools st
 ## How do I use the Java class/interface _XYZ_?
 Install the [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which comes with source code, and open the unit of that type. You can see all the code and even step through it with a debugger.  
 Or just read the online Java API reference: https://docs.oracle.com/javase/8/docs/api/index.html  
+
+## Does anyone know about _XYZ_?
+We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
 
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
