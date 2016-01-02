@@ -24,7 +24,7 @@ If you already could do it you wouldn't have to ask. See above.
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
 
 ## How does _outdated technology_ work? 
-We often get questions about outdated technologies. Sometimes because schools still teach about those instead of the new ones. There's no reason to use Swing, not that we have JavaFX. RMI is still used, but you also need to know about web services. And you must know that nobody uses the term _J2EE_ since 2007.  
+We often get questions about outdated technologies. Sometimes because schools still teach about those instead of the new ones. There's no reason to use Swing, now that we have JavaFX. RMI is still used, but you also need to know about web services. And you must know that nobody uses the term _J2EE_ since 2007.  
 Don't get held back at learning the more relevant new technologies. Here are the new alternatives to those that are dead, old or just out of fashion:
 
 * Swing → [JavaFX](http://www.oracle.com/technetwork/java/javase/overview/javafx-overview-2158620.html)
