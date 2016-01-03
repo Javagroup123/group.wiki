@@ -41,6 +41,9 @@ Or just read the online Java API reference: https://docs.oracle.com/javase/8/doc
 ## Does anyone know about _XYZ_?
 We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
 
+## What will be the output of my code?
+Why don't you just compile and run it? If you don't know how, then learn it now. As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's a [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
+
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
 
