@@ -8,10 +8,14 @@ Text: [How To Post Questions](https://github.com/claudemartin/Javagroup123/wiki/
 We are: https://www.facebook.com/groups/Javagroup123/admins
 
 ## Will you do my homework?
-No!
+No! But we answer your questions, as long as you follow the [rules](./Rules).
 
 ## How should I post code?
-See here: [How To Paste Source Code](https://github.com/claudemartin/Javagroup123/wiki/How-To-Paste-Source-Code)
+See here: [How To Paste Source Code](./How-To-Paste-Source-Code)
+
+## What will be the output of my code?
+Why don't you just compile and run it? If you don't know how, then learn it now. If it's your homework then you should have all information that you need to find it you by reading the code carefully.  
+As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's a [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
 
 ## How can I ... ?
 There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
@@ -40,9 +44,6 @@ Or just read the online Java API reference: https://docs.oracle.com/javase/8/doc
 
 ## Does anyone know about _XYZ_?
 We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
-
-## What will be the output of my code?
-Why don't you just compile and run it? If you don't know how, then learn it now. As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's a [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
 
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
