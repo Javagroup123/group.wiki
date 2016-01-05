@@ -15,7 +15,7 @@ See here: [How To Paste Source Code](./How-To-Paste-Source-Code)
 
 ## What will be the output of my code?
 Why don't you just compile and run it? If you don't know how, then learn it now. If it's your homework then you should have all information that you need to find it you by reading the code carefully.  
-As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's a [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
+As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. Or it doesn't, and then it's undefined (_ambiguous_). For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's a [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
 
 ## How can I ... ?
 There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
