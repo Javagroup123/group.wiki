@@ -71,6 +71,7 @@ Then there are websites with _how tos_. You can't learn programming from such a 
 * Head First EJ, Kathy Sierra, Bert Bates
 * [FREE Core Servlets and JavaServer Pages  by Marty Hall and Larry Brown](http://pdf.coreservlets.com/)
 * Beginning JSP, JSF and Tomcat: Java Web Development, Giulio Zambon
+* Beginning Java EE 7, Apress
 
 ## Frameworks Related Books:
 
