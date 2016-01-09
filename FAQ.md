@@ -1,8 +1,16 @@
 # FAQ: Frequently Asked Questions
 
+## How do I post a question?
+**Short answer:**  
+All questions must be approved before they are visible. We only accept questions that are written in accordance with the [Rules](./Rules). It might take some time until an admin can approve your post. Facebook will notify you when it is approved.  
+Do _not_ select _Create poll_ when you write your question. Do _not_ add any attachments. Just write your question and click "post".
+
+**Long answer:**  
+[How To Post Questions](./How-To-Post-Questions)
+
 ## Where are the rules?
-List: [Rules](https://github.com/claudemartin/Javagroup123/wiki/Rules)  
-Text: [How To Post Questions](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions)
+List: [Rules](./Rules)  
+Tutorial: [How To Post Questions](./How-To-Post-Questions)
 
 ## Who are the admins?
 We are: https://www.facebook.com/groups/Javagroup123/admins
