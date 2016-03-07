@@ -30,10 +30,14 @@ There are also some authors that are known to have provided some of the best boo
 ## Online Resources
 
 There is only one site we can recommend without any reservation. And that's the official tutorial by Oracle:  
-[The Java™ Tutorials](http://docs.oracle.com/javase/tutorial)  
+[The Java™ Tutorials](http://docs.oracle.com/javase/tutorial)
+
+Pros: Written by the makers themselves. Very good quality and always up to date.  
+Cons: They expect you to have basic knowledge in computer science and already know a bit of programming. It tells you to use their IDE (Netbeans), but it would be much better to start with a text editor (cf: [IDEs for Java](./IDEs-for-Java)).    
+
 Use the [Really Big Index](docs.oracle.com/javase/tutorial/reallybigindex.html) to find what you are looking for quickly.
 
-There are many other sites, but most can't replace a good book. Many online tutorials are full of mistakes, because they were written by students, not by experts. 
+There are many other sites, but most can't replace a good book. Many online tutorials are full of mistakes, because they were written by students, not by experts. And they are often completely outdated.
 
 Some sites, like tutorialspoint and [vogella](http://www.vogella.com), are not too bad. Others, like [javaTpoint](https://humanoidreadable.wordpress.com/2015/08/27/javatpoint-sucks/) and durgasoft, are just horribly bad. But as a beginner you probably can't tell the difference. And a tutorial is not the same as an education in computer science. 
 
