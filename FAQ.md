@@ -21,6 +21,11 @@ No! But we answer your questions, as long as you follow the [rules](./Rules).
 ## How should I post code?
 See here: [How To Paste Source Code](./How-To-Paste-Source-Code)
 
+## Can we create a WhatsApp group?
+No! Never use WhatsApp with strangers! Such a group on WhatsApp would be used by criminals to attack other users. They would see your phone number and they can lure you to malicious websites. 
+
+Instead use the facebook app (theres [a group app just for groups](http://www.facebookgroups.com/)) to access [our group](https://www.facebook.com/groups/Javagroup123/) and other groups on facebook. There's also an app for Stack Exchange.
+
 ## What will be the output of my code?
 Why don't you just compile and run it? If you don't know how, then learn it now. If it's your homework then you should have all information that you need to find it you by reading the code carefully.  
 As to _why_ the output is what it is: The computer simply does what you tell it to do. So it's because the specification of the language says it has to be just like that. Or it doesn't, and then it's undefined (_ambiguous_). For Java there's the [JLS](https://docs.oracle.com/javase/specs/), for C++ there's an [ISO standard](https://isocpp.org/std/the-standard), and for JavaScript there's [ECMAScript](http://www.ecmascript.org). 
