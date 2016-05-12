@@ -67,7 +67,7 @@ Try to provide a _short, self contained, correct example_: ["The SSCCE"](http://
 
 Tell us what result/output you expect. The compiler and the runtime rarely do anything wrong, so don’t claim the output is _wrong_. It isn’t – your code is.
 
-Before you ask, **use Google** and read your Java **textbook**, and the [Java API specs](http://docs.oracle.com/javase/8/docs/api/ "Java™ Platform, Standard Edition 8 API Specification"). There’s no point in asking something that can be answered by a quick google search.
+Before you ask, [**use Google**](https://google.com/) and read your Java [**textbook**](./Recommended-Books "Top Recommended Java Books"), and the [Java API specs](http://docs.oracle.com/javase/8/docs/api/ "Java™ Platform, Standard Edition 8 API Specification"). There’s no point in asking something that can be answered by a quick google search.
 
 If you are looking for a book or software then check our [top recommended java books](./Recommended-Books "Top Recommended Java Books") instead of opening a new thread.
 
