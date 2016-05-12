@@ -3,7 +3,7 @@
 This is the text version of the rules. The official rules are in list form:  
 [Official Rules](./Rules)
 
-The idea of this text is that you do not have to read a list and also get some more advice on how to write good questions and answers. The list has two other advantages: It is directly on facebook (in our group) and it is a list so we can reference the number of a rule.
+The idea of this text is that you do not have to read a list and also get some more advice on how to write good questions and answers. The list has one big advantages: We can reference the number of a rule.
 
 # Moderation
 
@@ -13,8 +13,9 @@ All posts are reviewed before they appear in the group to be answered. Requests 
 
 Posts must be about Java, C, C++, C#, Android, PHP, Computer Science and so on. Always state in your post what topic it is about.
 
-No contest questions, no adverts, no job adverts, no spam, no religious, political, nationalistic, sexist, homophobic, and so on.  
-There are other groups for job adverts. Posting them in our group will lead to a permanent ban.
+No contest questions, no adverts, no job adverts, no spam, no religious, political, nationalistic, sexist, homophobic, and so on. There are [other groups for job adverts](https://www.facebook.com/java.developer.jobs/). The goal of this group is not to promote your own blog or software. Use [this group](https://www.facebook.com/groups/955259427863102/) instead.  
+Do not ask, nor provide, information to achieve illegal goals, including sharing copyrighted stuff.  
+Posting anything that is not allowed in our group will lead to a permanent ban.  
 
 # Language / Code
 
@@ -84,10 +85,6 @@ Make your question **clear and precise**. Allow us to [see your code](./How-To-P
 
 Do not tag people by name in questions. We all answer when we have the time, not when someone annoys us with tagged questions.
 
-Do not ask, nor provide, information to achieve illegal goals, including sharing copyrighted stuff.
-
-The goal of this group is **not** to promote your own blog or software.
-
 # How to answer questions
 
 Be friendly and diplomatic.
@@ -103,11 +100,11 @@ Do not reply to old threads (‘necro-bumping’).
 Do not ask a new question in an existing thread – start a new thread.  
 But do not duplicate threads if there is one on the same question.
 
-Check our wiki for suggested [books](./Recommended-Books) and useful links.
+Check our wiki, [FAQ](./FAQ) for suggested [books](./Recommended-Books) and useful links.
 
 Avoid trolling. Don’t contribute to flame wars.
 
-Please avoid posts denigrating other languages, IDEs or operating systems. We do not need the flame wars.
+Please avoid posts denigrating other languages, [IDEs](./IDEs-for-Java) or operating systems. We do not need the flame wars.
 
 # Membership
 
