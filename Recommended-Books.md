@@ -27,7 +27,7 @@ Here are some popular publishers and their series:
  
 There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Brian Goetz, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
 
-There are also some bad books. For example those by Herbert Schildt (i.e. "Java: The Complete Reference") are known to contain some errors. Read reviews and don't just pick the one that looks _easy_.
+Not all books are good. For example those by Herbert Schildt (i.e. "Java: The Complete Reference") are known to contain some errors. Read reviews and don't just pick the one that looks _easy_.
 
 ## Online Resources
 
