@@ -45,6 +45,9 @@ Some sites, like tutorialspoint and [vogella](http://www.vogella.com), are not t
 
 Then there are websites with _how tos_. You can't learn programming from such a site. But if they are written by professionals they can help you set up some tool or framework quickly. [Mkyong](http://www.mkyong.com) is one example of good _how tos_.
 
+Some renowned institutes have free online courses: [MIT](http://ocw.mit.edu/courses/intro-programming/), [NPTEL](https://www.youtube.com/channel/UC640y4UvDAlya_WOj5U4pfA), [Stanford](https://lagunita.stanford.edu/courses/), etc.  
+But note some institutions, such as durgasoft, are known for poor quality and misinformation.
+
 ## Core Java Books [Java SE] :
 
 * Effective Java 2nd Edition, Joshua Bloch
