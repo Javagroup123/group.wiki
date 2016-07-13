@@ -104,7 +104,7 @@ But note some institutions, such as durgasoft, are known for poor quality and mi
 * Java 3D Programming, Daniel Selman, O’Reilly
 * Java 2D Graphics, Jonathan Knudsen, O’Reilly
 * [JVM and Java Language Specification, Oracle](https://docs.oracle.com/javase/specs/)
-* JavaFX, Carl De, Apress
+* JavaFX 8: Introduction by Example, Carl Dea et al., Apress
 * Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
 * [Refactoring, Martin Fowler](http://martinfowler.com/books/refactoring.html)
 * Security Engineering, Ross Anderson
