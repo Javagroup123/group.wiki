@@ -59,7 +59,6 @@ But note some institutions, such as durgasoft, are known for poor quality and mi
 * Java Concurrency in Practice, Goetz, Bloch, Holmes, Lea, Tim, Bowbeer
 * Java Puzzlers - Traps, Pitfalls, And Corner Cases -Joshua Bloch, Neal Gafter
 * Head First Java, Kathy Sierra and Bert Bates
-* Java: A Beginner’s Guide, Herb Schildt
 * Beginning Java, Ivor Hortons
 * Learning Java For Android Development, Jeff “JavaJeff” Friesen
 * Core JAVA An Integrated Approach Black book, Dr. R. Nageswararao
