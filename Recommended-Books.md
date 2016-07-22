@@ -113,3 +113,4 @@ But note some institutions, such as durgasoft, are known for poor quality and mi
 
 * Database Systems, Carolyn Begg and Thomas Connolly
 * [Database Systems: The Complete Book](http://infolab.stanford.edu/~ullman/dscb.html)
+* Any book by Christopher J. Date, such as _Database Design and Relational Theory_
