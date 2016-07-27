@@ -6,7 +6,7 @@ Always [post your code and the complete stack trace](./How-To-Paste-Source-Code)
 
 # How to print a Stack Trace
 
-First you need to catch an exception (or error) using a catch block. Then you can just invoke the method _printStackTrace_ an the exception.  
+First you need to catch an exception (or error) using a catch block. Then you can just invoke the method _printStackTrace_ on the exception.  
 This prints the stack trace to the standard error stream. So in most cases you can see it in the console window in which your application is running.
 
 <pre>
@@ -31,9 +31,9 @@ The output looks something like this:
 
 It will give you:
 
-*   The type of the exception
-*   The message of the exception
-*   File name and line number
+*   The type of the exception (`IndexOutOfBoundsException`)
+*   The message of the exception (`Index: 10, Size: 0`)
+*   File name and line number (`LinkedList.java:5559`)
 *   The actual stack trace with more method names and line numbers
 
 If you just want the current stack trace without throwing any exceptions you can use this:
