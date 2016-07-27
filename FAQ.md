@@ -88,8 +88,15 @@ A file system is a tree-structured database for files. So you already have what 
 Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
 
 ## How long does it take to learn Java?
-The basics take a year or so. Then you should have a good understanding of OOP to solve simple programming tasks. It takes much more time to learn everything about Java. [Some say it takes 10 years](http://norvig.com/21-days.html). And you will need more experience and knowledge to be a good programmer. You also need to know about requirements engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
+The basics take a year or so. Then you should have a good understanding of OOP to solve simple programming tasks. It takes much more time to learn everything about Java. [Some say it takes 10 years](http://norvig.com/21-days.html). And you will need more experience and knowledge to be a good programmer. So read the next two questions and answers too!
+
+## What do I need to learn to become a programmer?
+You obviously need to learn basic programming and you learn that using one language at first. That language can be Java. This takes some time ([see above](#how-long-does-it-take-to-learn-java)).
+You also need to know about requirements engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
+
 And you will want to know more than just one language. You should have some knowledge about procedural programming (C, Pascal), functional programming (Scala, Haskell), dynamically typed languages (Groovy, JavaScript), shell scripting (Bash, PowerShell). And you should know many frameworks and tools. Only then you are able to choose the right technology for your projects.
+
+More on this: The next question and [this article](https://dzone.com/articles/the-technical-skills-you-need-to-have-as-a-softwar).
 
 ## Which is the most important language to learn?
 It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
