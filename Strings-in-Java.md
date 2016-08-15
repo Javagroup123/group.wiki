@@ -42,26 +42,33 @@ There are other types of constant memory and you can read about that in the JLS:
 
 ## What are the different Constructors used for?
 
-TODO 
-str = new String()
-str=new String("Copy")
+First you need to understand two of the constructors should not be used! 
+ 
+DO NOT USE: str = new String()  
+INSTEAD USE: str = ""
+
+DO NOT USE: str2 = new String(str1)  
+INSTEAD USE: str2 = str1
+
+For the other constructors you can simply read their API documentation. That's what it's here for.
+
+You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of unicode code points).  
+
 
 ## Where do I get the Source Code of the String Class?
 
 It's in the JDK. Install it:  
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
+Then simply open the source of `java.lang.String`. 
+
 ## How can I process a Character Sequence?
 
+You probably want to use `StringBuilder`. It acts as a mutable String alternative and has better performance if you execute many operations on a large String. 
 
+You can also use `string.chars()` to get a stream of code points. This is helpful if you want to peocess one symbol after the other.
 
-
-
-?????????????  
-
- So how can we create a String based on another String?
-
-You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
+You can just use regular Strings, as it already has many methods to help you process Strings. You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
  
 <pre><code>// One String, two variables:
 String greeting = "Hallo";
@@ -75,11 +82,8 @@ System.out.println(backup);
 backup = null;
 // GC can now remove the original String.</code></pre>
 
-The other alternative is to use a mutable string type: StringBuffer / StringBuilder 
-Continue reading for more information in Strings.
-
 ## How are Strings implemented in Java?
-In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuffer`. 
+In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
 
 ## What is Unicode?
 
