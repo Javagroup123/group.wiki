@@ -15,15 +15,18 @@ Note that these are not reasons why they are immutable. They are problems that a
 ## How are String objects immutable?
 
 Just like any other immutable type. Oracle already has a guide on this:
+https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html
 
+Note that this doesn't mean you could't use reflection to actually alter the String. 
+But this would be prevented by using a Java Security Manager, that would not grant reflection on Strings.
 
 ## Why is String final?
 
-TODO
+That's one requirement to make a class immutable (see above). It prevents you from creating a subclass of String, which could introduce bugs and mutability.
 
 ## What are literal constants?
 
-TODO
+Numbers, booleans and Strings can be defined in the source code as "literals". You literally have the value inside the code. Anything that is a series of decimals is a number. `true` is the literal for one of the two boolean values. And anything inside double Quotes is a String literal.  
 
 ## What's the String constant pool?
 
