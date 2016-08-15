@@ -18,7 +18,7 @@ Making Strings immutable has many advantages over just using an array or <code>c
 * Arrays are not as secure, since any method could alter their contents.
 * The performance is better when you do not need to copy the array just so you don't need to worry about other methods altering the string.
 
-Note that these are not reasons why they are immutable. They are problems that are solved by the immutablility of Java Strings. But other languages have other solutions, such as Copy-On-Write-Strings (PHP, Swift, Delphi), which are mutable but still perform well and are just as secure. 
+Note that these are not reasons why they are immutable. They are problems that are solved by the immutability of Java Strings. But other languages have other solutions, such as Copy-On-Write-Strings (PHP, Swift, Delphi), which are mutable but still perform well and are just as secure. 
 
 ## How are String objects immutable?
 
@@ -58,7 +58,7 @@ INSTEAD USE: str2 = str1
 
 For the other constructors you can simply read their API documentation. That's what it's here for.
 
-You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of unicode code points). 
+You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of Unicode code points). 
 
 ## Where do I get the Source Code of the String Class?
 
@@ -71,7 +71,7 @@ Then simply open the source of `java.lang.String`.
 
 You probably want to use `StringBuilder`. It acts as a mutable String alternative and has better performance if you execute many operations on a large String. 
 
-You can also use `string.chars()` to get a stream of code points. This is helpful if you want to peocess one symbol after the other.
+You can also use `string.chars()` to get a stream of code points. This is helpful if you want to percess one symbol after the other.
 
 You can just use regular Strings, as it already has many methods to help you process Strings. You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
  
@@ -90,15 +90,37 @@ backup = null;
 ## How are Strings implemented in Java?
 In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
 
+## What is a Character Set?
+
+It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. 
+
+A Character Set needs to be defined and there fore has a certain order (in theory a set is not ordered). So it's basically a list of characters. Each character has a number and a definition of what it looks like (though each font will render it a bit differently).
+
+## What is a Character Encoding?
+
+It defines how a single character is encoded in a text file. Any character set that has 128 or less characters you would simply store it in the 7 least significant bits of a byte (a byte usually has 8 bits). If it has up to 256 characters you simply use all 8 bits. Unicode (see below) has many more characters, so the encoding is a bit more complex than that. 
+
+## What is a Code Page?
+
+Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges should not be used. If a text is transferred from one computer to another you need to make sure both support the same code page (the system, the application and the font) so that the text will be the same. 
+
+## What is US-ASCII?
+
+US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and us rarely used today. It only knows 127 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 characters. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block.
+
+# What is ANSI?
+
+It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. Microsoft does not use that term. 
+
 ## What is Unicode?
 
 Unicode is a standard defined by the Unicode Consortium. It's basically a very long list that gives a number (called *code point*) to each and every character. The list contains letters, numbers, symbols, emojis, etc. It also defines processing, storage and interchange of text data.
 
 It is based on the *Universal Coded Character Set* and there are different versions, since new characters are added to the set constantly. 
 
-In nearly all cases the Unicode character set is the *alphabet* (set of characters) used for strings (not juse in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
+In nearly all cases the Unicode character set is the *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
 
-There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular chartacter set and it is actually used as the first *block* of Unicode.  
+There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular character set and it is actually used as the first *block* of Unicode.  
 
 Since it's just a set it does not define how characters could be stored, but there are encoding formats (called *UTF*, see below) that support all code points of Unicode.
 
@@ -106,7 +128,7 @@ Since it's just a set it does not define how characters could be stored, but the
 
 UTF stands for *Unicode Transformation Format*. It's about how you represent Unicode code points on a binary level. Most computers use 8-bit bytes, but Unicode needs up to 21 bits per code point. So UTF describes how characters are stored in a file.
 
-UTF-8 uses one or more bytes for each unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files UTF-16 for Strings in Java.
+UTF-8 uses one or more bytes for each Unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files UTF-16 for Strings in Java.
 
 ## What is a Code Point?
 
