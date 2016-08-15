@@ -1,3 +1,9 @@
+## What are Strings?
+
+A string is a sequence of characters. A string has a length (which can be zero or more) and the characters are in a certain order. The characters are taken from a certain *alphabet*, which is a set of characters.  
+
+Java has a class called `java.lang.String`, which is used to represent strings in Java. This FAQ is all about that class. 
+
 ## How is a String reference different from a String object?
 
 The object is an instance of the String class (`java.lang.String`). It exists as memory on the Java heap and it behaves like any other object. It is not a *value*. In Java we distinguish between *values* and *objects*. 
@@ -52,8 +58,7 @@ INSTEAD USE: str2 = str1
 
 For the other constructors you can simply read their API documentation. That's what it's here for.
 
-You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of unicode code points).  
-
+You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of unicode code points). 
 
 ## Where do I get the Source Code of the String Class?
 
@@ -87,7 +92,48 @@ In Java a `String` represents a sequence of characters in the UTF-16 format (as 
 
 ## What is Unicode?
 
-TODO
+Unicode is a standard defined by the Unicode Consortium. It's basically a very long list that gives a number (called *code point*) to each and every character. The list contains letters, numbers, symbols, emojis, etc. It also defines processing, storage and interchange of text data.
+
+It is based on the *Universal Coded Character Set* and there are different versions, since new characters are added to the set constantly. 
+
+In nearly all cases the Unicode character set is the *alphabet* (set of characters) used for strings (not juse in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
+
+There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular chartacter set and it is actually used as the first *block* of Unicode.  
+
+Since it's just a set it does not define how characters could be stored, but there are encoding formats (called *UTF*, see below) that support all code points of Unicode.
+
+## What is UTF?
+
+UTF stands for *Unicode Transformation Format*. It's about how you represent Unicode code points on a binary level. Most computers use 8-bit bytes, but Unicode needs up to 21 bits per code point. So UTF describes how characters are stored in a file.
+
+UTF-8 uses one or more bytes for each unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files UTF-16 for Strings in Java.
+
+## What is a Code Point?
+
+A code point is the number of one Unicode character. With that name you can find the other information that the Unicode standard defines: 
+* The name of that character
+* The block that it is part of
+* How it looks
+* Similar characters
+
+## What is a Code Unit?
+
+A code unit is a sequence of bits of a certain length. Usually they are 8, 16 or 32 bits long. A single character can take more than one code unit. The data stored in the code units that belong together is one code point (see above).
+
+## What are Unicode Blocks? 
+
+The Unicode standard has many characters. They are grouped in blocks. For some of these blocks there are 8-bit character sets, that can be used if only characters of that block/set are used. But there is not much benefit and only makes text processing much more complicated. 
+
+## What's the length of a String?
+
+Just using <code>myString.length()</code> might not be what you need.
+
+It's actually not easy to define the length of a String. You could count "ä" as two characters ("a" and "¨") or just one. You can say that non-printable characters have no influence to the length (such as control characters or even line breaks). To solve this problem, you need to *normalise* the string. You replace each substring with the one you actually want to count.
+
+Then you need to make sure you count the *code units* or *code points* (see above), depending on what you want. 
+
+Here's a full explanation and example:  
+https://humanoidreadable.wordpress.com/2014/08/17/string-length/
 
 ## Further Reading
 
