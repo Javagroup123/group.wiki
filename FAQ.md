@@ -110,18 +110,6 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 4. Google final year project ideas.
 5. What are you interested in? Economics? Finance? Commerce? Physics? Electronics? Video games? Computer science? Robots? Knitting? Do a project about what you are interested in (and know something about).
 
-## How are Strings implemented in Java?
-In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuffer`. Here are some useful links:
-
-* Strings:
- *   [Tutorial: Data > Strings](http://docs.oracle.com/javase/tutorial/java/data/strings.html)
- *   [API Documentation of `java.lang.String`](docs.oracle.com/javase/8/docs/api/java/lang/String.html)
- *   [Why is String immutable?](https://humanoidreadable.wordpress.com/2014/08/17/why-is-string-immutable/)
-* Unicode:
- *   [The Unicode Consortium (official)](http://unicode.org/)
- *   [Unicode Table](http://unicode-table.com/)
- *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
-
 ## What are objects, classes, abstract classes, and interfaces?
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
