@@ -1,0 +1,88 @@
+## How is a String reference different from a String object?
+
+TODO
+
+## Why are String objects immutable? 
+
+Strings are immutable in Java, simply because the makes of Java designed them this way ([JLS](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.3.3): "A String object has a constant (unchanging) value.").
+
+Making Strings immutable has many advantages over just using an array or <code>char</code>:
+* Arrays are not as secure, since any method could alter their contents.
+* The performance is better when you do not need to copy the array just so you don't need to worry about other methods altering the string.
+
+Note that these are not reasons why they are immutable. They are problems that are solved by the immutablility of Java Strings. But other languages have other solutions, such as Copy-On-Write-Strings (PHP, Swift, Delphi), which are mutable but still perform well and are just as secure. 
+
+## How are String objects immutable?
+
+Just like any other immutable type. Oracle already has a guide on this:
+
+
+## Why is String final?
+
+TODO
+
+## What are literal constants?
+
+TODO
+
+## What's the String constant pool?
+
+TODO
+
+## What are the different Constructors used for?
+
+TODO 
+str = new String()
+str=new String("Copy")
+
+## Where do I get the Source Code of the String Class?
+
+It's in the JDK. Install it:  
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+## How can I process a Character Sequence?
+
+
+
+
+
+?????????????  
+
+ So how can we create a String based on another String?
+
+You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
+ 
+<pre><code>// One String, two variables:
+String greeting = "Hallo";
+String backup = greeting;
+// We make a new String:
+greeting =  greeting.replace('a', 'e');
+// We now have our greeting:
+System.out.println(greeting);
+// But we still have the original:
+System.out.println(backup);
+backup = null;
+// GC can now remove the original String.</code></pre>
+
+The other alternative is to use a mutable string type: StringBuffer / StringBuilder 
+Continue reading for more information in Strings.
+
+## How are Strings implemented in Java?
+In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuffer`. 
+
+## What is Unicode?
+
+TODO
+
+## Further Reading
+
+Here are some useful links:
+
+* Strings:
+ *   [Tutorial: Data > Strings](http://docs.oracle.com/javase/tutorial/java/data/strings.html)
+ *   [API Documentation of `java.lang.String`](docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+ *   [Why is String immutable?](https://humanoidreadable.wordpress.com/2014/08/17/why-is-string-immutable/)
+* Unicode:
+ *   [The Unicode Consortium (official)](http://unicode.org/)
+ *   [Unicode Table](http://unicode-table.com/)
+ *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
