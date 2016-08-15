@@ -1,6 +1,8 @@
 ## How is a String reference different from a String object?
 
-TODO
+The object is an instance of the String class (`java.lang.String`). It exists as memory on the Java heap and it behaves like any other object. It is not a *value*. In Java we distinguish between *values* and *objects*. 
+
+Variables only hold values. Since a reference is a value you can assign it to a variable. So when you assign a string to a variable the JVM simply copies the reference, not the String.  
 
 ## Why are String objects immutable? 
 
@@ -30,7 +32,13 @@ Numbers, booleans and Strings can be defined in the source code as "literals". Y
 
 ## What's the String constant pool?
 
-TODO
+Strings are used a lot in all applications. And they are special because we can use String literals to create them. Some Strings are used a lot and they would take a lot of space if they existed more than once. So the JVM will put String literals to a constant pool. Note that modern versions of Java will not treat them much different from other objects, but there is a lot of optimization. 
+
+So when you use a String literal in your code it will only exist once, even if you use the same literal in another unit of code. The JVM checks if there is already such a String and will reuse it. 
+
+There are other types of constant memory and you can read about that in the JLS:
+* https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-2.html
+* https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-4.html#jvms-4.4
 
 ## What are the different Constructors used for?
 
