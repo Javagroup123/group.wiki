@@ -37,7 +37,9 @@ That's one requirement to make a class immutable (see above). It prevents you fr
 
 Numbers, booleans and Strings can be defined in the source code as "literals". You *literally* have the value inside the code. Anything that is a series of decimals is a number. `true` is the literal for one of the two boolean values. And anything inside double Quotes is a String literal.
 
-<code>String str = "this here is a string literal";</code>  
+```java
+String str = "this here is a string literal";  
+```
 
 ## What is the String constant pool?
 
@@ -52,12 +54,13 @@ There are other types of constant memory and you can read about that in the JLS:
 ## What are the different constructors used for?
 
 First you need to understand two of the constructors should not be used! 
- 
-DO NOT USE: `str = new String();`  
-INSTEAD USE: `str = "";`
+```java 
+DO NOT USE:  str = new String();  
+INSTEAD USE: str = "";
 
-DO NOT USE: `str2 = new String(str1)`  
-INSTEAD USE: `str2 = str1`
+DO NOT USE:  str2 = new String(str1);  
+INSTEAD USE: str2 = str1;
+```
 
 Read about the String constant pool (above) to learn why this is relevant.
 
@@ -73,7 +76,8 @@ You can also use `string.chars()` to get a stream of code points. This is helpfu
 
 For small Strings and few operations you can just use regular Strings, as the type already has many methods to help you process Strings. You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
  
-<pre><code>// One String, two variables:
+```java
+// One String, two variables:
 String greeting = "Hallo";
 String backup = greeting;
 // We make a new String:
@@ -83,7 +87,8 @@ System.out.println(greeting);
 // But we still have the original:
 System.out.println(backup);
 backup = null;
-// GC can now remove the original String.</code></pre>
+// GC can now remove the original String.
+```
 
 ## How are Strings implemented in Java?
 
@@ -140,7 +145,9 @@ Unicode is a standard defined by the Unicode Consortium. It's basically a very l
 
 It is based on the *Universal Coded Character Set* and there are different versions, since new characters are added to the set constantly. 
 
-In nearly all cases the Unicode character set is the universal *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
+In many cases the Unicode character set is the universal *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
+
+Therefore it is also recommended to use Unicode (i.e. UTF-8) for source code. The java compiler can read many encodings, but when you collaborate with other programmers you do not want to waste time on problems that arise with system specific encodings. 
 
 There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular character set and it is actually used as the first *block* of Unicode.  
 
