@@ -134,7 +134,7 @@ Just like with generics, there is a lot of confusion on this because there are s
 
 So to make this clear: **Regular expressions are not fancy search patterns!**
 
-They define a finite state machine, that accepts words, which form a regular language. And such a language can be used to search its words in a string. That's one possible application.
+They define a finite state machine, that accepts words, which form a regular language. And such a language can be used to search words in a string. That's one possible application.
 
 **Save yourself the confusion and use the official tutorial:**
 https://docs.oracle.com/javase/tutorial/essential/regex/
