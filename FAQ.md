@@ -114,11 +114,11 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
 
-## Questions on Strings.
+## Questions on strings.
 
 We answer them here: [Strings in Java](./Strings-in-Java)
 
-## Questions on Generics.
+## Questions on generics.
 
 Most online tutorials on generics are so bad, that they will only confuse you and teach you misinformation ([here's why](https://humanoidreadable.wordpress.com/2014/07/30/blogs-about-programming-suck/)). Generics are not about collections. Generics are not templates. Wildcards are way more confusing if you learn about them from bad tutorials than they would be if you followed a good book or tutorial made by professionals.  
 
@@ -128,7 +128,7 @@ https://docs.oracle.com/javase/tutorial/java/generics/
 You will probably still have many questions and so we simply link to the best FAQ by the best expert on that topic:  
 http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html
 
-## Questions on Regular Expressions.
+## Questions on regular expressions.
 
 Just like with generics, there is a lot of confusion on this because there are so many misleading online tutorials ([more on this](https://humanoidreadable.wordpress.com/2014/11/25/regular-expressions/)). 
 
