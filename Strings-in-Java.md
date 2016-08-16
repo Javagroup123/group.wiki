@@ -49,7 +49,7 @@ There are other types of constant memory and you can read about that in the JLS:
 * https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-2.html
 * https://docs.oracle.com/javase/specs/jvms/se8/html/jvms-4.html#jvms-4.4
 
-## What are the different Constructors used for?
+## What are the different constructors used for?
 
 First you need to understand two of the constructors should not be used! 
  
@@ -65,7 +65,7 @@ For the other constructors you can simply read their API documentation. That's w
 
 You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of Unicode code points). 
 
-## How can I process a Character Sequence?
+## How can I process a character sequence?
 
 You probably want to use `StringBuilder`. It acts as a mutable String alternative and has better performance if you execute many operations on a large String. 
 
@@ -89,14 +89,14 @@ backup = null;
 
 In Java a `String` represents a sequence of *code units* in the UTF-16 format (as in many other languages, such as JavaScript, C#). A String is an object (instance of `java.lang.String`). The primitive type `char` is used (code unit), but some symbols (_code points_) need two chars (*surrogate pair*). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
 
-## Where do I get the Source Code of the String Class?
+## Where do I get the source code of the String class?
 
 It's in the JDK. Install it:  
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 Then simply open `java/lang/String.java` from `srz.zip`. 
 
-## What is a Character?
+## What is a *character*?
 
 This is probably the most confusing thing about strings. Especially because there is a type called "char" in Java, which is **not a character**, but actually a code unit for UTF-16. That means it's just a 16-bit byte, and not necessarily one character. It could be only half a character, since some need two chars to be stored.
 
@@ -109,17 +109,17 @@ The term has different meanings, depending on context. It could stand for:
 
 In mathematics the formal definition of a *language* is that is a set of words. Each *word* is a sequence of *symbols*.
 
-## What is a Character Set?
+## What is a character set?
 
 It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable (control characters, such as "backspace").
 
 A Character Set needs to be defined and therefore has a certain order (in theory a set is not ordered). So it's basically a list of characters, sometimes represented as a table (*ASCII table*). Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
 
-## What is a Character Encoding?
+## What is a character encoding?
 
 It defines how a single character is encoded in a text file. Any character set that has 128 or less characters you would simply store it in the 7 least significant bits of a byte (a byte usually has 8 bits). If it has up to 256 characters you simply use all 8 bits. Unicode (see below) has many more characters, so the encoding is a bit more complex than that. 
 
-## What is a Code Page?
+## What is a code page?
 
 Code pages are used to distinguish different character encodings but there is not clear definition of the term. It was supposed to make things easier, but only made them worse with different names for the code pages and different code pages by different vendors. Today, most vendors recommend Unicode. Some code pages are still in use, such as `Windows-1252` by Microsoft.
 
@@ -152,7 +152,7 @@ UTF stands for *Unicode Transformation Format*. It's about how you represent Uni
 
 UTF-8 uses one or more bytes for each Unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files UTF-16 for Strings in Java.
 
-## What is a Code Point?
+## What is a code point?
 
 A code point is the number of one Unicode character. With that number (position, index) you can find the other information that the Unicode standard defines: 
 * The name of that character
@@ -161,11 +161,11 @@ A code point is the number of one Unicode character. With that number (position,
 * How it has to be printed (some are *zero-width*)
 * Similar characters
 
-## What is a Code Unit?
+## What is a code unit?
 
 A code unit is a sequence of bits of a certain length used as a single unit for some encoding. Usually they are 7, 8, 16 or 32 bits long. A single character can take more than one code unit. The data stored in the code units that belong together is one code point (see above).
 
-## What are Unicode Blocks? 
+## What are Unicode blocks? 
 
 The Unicode standard has many characters. They are grouped in blocks. For some of these blocks there are 8-bit character sets, that can be used if only characters of that block/set are used. But there is not much benefit and only makes text processing much more complicated. 
 
@@ -180,7 +180,7 @@ Then you need to make sure you count the *code units* or *code points* (see abov
 Here's a full explanation and example:  
 https://humanoidreadable.wordpress.com/2014/08/17/string-length/
 
-## Further Reading
+## Further reading
 
 Here are some useful links:
 
