@@ -1,8 +1,29 @@
+*This is the FAQ part on Strings. See our [general FAQ](./FAQ) for other topics.*
+
 ## What are Strings?
 
 A string is a sequence of characters. A string has a length (which can be zero or more) and the characters are in a certain order. The characters are taken from a certain *alphabet*, which is the character set (see below).  
 
-Java has a class called `java.lang.String`, which is used to represent strings in Java. This FAQ is all about that class. 
+Java has a class called `java.lang.String`, which is used to represent strings in Java. This FAQ is all about that class. If you want to learn about strings you should read a book or follow this tutorial:  
+https://docs.oracle.com/javase/tutorial/java/data/strings.html
+
+## How to convert a String to a number?
+
+Use `Integer.parseInt(String)` or `Double.parseDouble(String)`. The equivalent methods exist for `Long` and `Float`. These methods throw a `NumberFormatException` if the input is not valid.
+
+## How to convert a number to a String?
+
+There's `Integer.toString(int)` and `Integer.toString(double)`. `Long` and `Float` also have such a method.
+
+## How to convert an object to a String?
+
+There is `toString()`, but you'd always have to check for `null`. So you can use `Objects.toString(String)` instead. There's even an overload to provide a *null-default*. And in concatenation you can just use the object like this: 
+```java
+String string = "Object: " + myObject; 
+```
+Java will automatically use `toString()` on non-null values and "null" if it is *null*.
+
+Alternatively you could use any JSON library to *JSONify* objects. It will convert the object to *JavaScript Object Notation*, which is human readable. 
 
 ## How is a String reference different from a String object?
 
@@ -135,7 +156,7 @@ If a text is transferred from one computer to another you need to make sure both
 
 US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. It only knows 127 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 characters. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (Latin1).
 
-# What is ANSI?
+## What is ANSI?
 
 It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. So don't use that term, unless you actually mean that institute. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
 
