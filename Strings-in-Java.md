@@ -53,11 +53,11 @@ There are other types of constant memory and you can read about that in the JLS:
 
 First you need to understand two of the constructors should not be used! 
  
-DO NOT USE: str = new String()  
-INSTEAD USE: str = ""
+DO NOT USE: `str = new String();`  
+INSTEAD USE: `str = "";`
 
-DO NOT USE: str2 = new String(str1)  
-INSTEAD USE: str2 = str1
+DO NOT USE: `str2 = new String(str1)`  
+INSTEAD USE: `str2 = str1`
 
 Read about the String constant pool (above) to learn why this is relevant.
 
@@ -94,16 +94,16 @@ In Java a `String` represents a sequence of *code units* in the UTF-16 format (a
 It's in the JDK. Install it:  
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-Then simply open the source of `java.lang.String` from `srz.zip`. 
+Then simply open `java/lang/String.java` from `srz.zip`. 
 
 ## What is a Character?
 
-This is probably the most confusing thing about strings. Especially because there is a type called "char" in Java, which is *not a character*, but actually a code unit for UTF-16. That means it's just a 16-bit byte, and not necessarily one character. It could be only half a character, since some need two chars to be stored.
+This is probably the most confusing thing about strings. Especially because there is a type called "char" in Java, which is **not a character**, but actually a code unit for UTF-16. That means it's just a 16-bit byte, and not necessarily one character. It could be only half a character, since some need two chars to be stored.
 
 The term has different meanings, depending on context. It could stand for:
 
 * a letter/grapheme: A-Z are Latin letters 
-* a printable symbol: Any symbol that you could think of. Letters, numbers, emojis etc.
+* a printable symbol: Any symbol that you could think of. Letters, numbers, punctuation, emojis etc.
 * any element of a character set: Even non-printable characters, such as control characters.
 * a code unit: The type "char" holds one code unit.   
 
@@ -111,9 +111,9 @@ In mathematics the formal definition of a *language* is that is a set of words. 
 
 ## What is a Character Set?
 
-It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable.
+It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable (control characters, such as "backspace").
 
-A Character Set needs to be defined and therefore has a certain order (in theory a set is not ordered). So it's basically a list of characters. Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
+A Character Set needs to be defined and therefore has a certain order (in theory a set is not ordered). So it's basically a list of characters, sometimes represented as a table (*ASCII table*). Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
 
 ## What is a Character Encoding?
 
@@ -121,18 +121,18 @@ It defines how a single character is encoded in a text file. Any character set t
 
 ## What is a Code Page?
 
-Code pages are used to distinguish different character encodings but there is not clear definition of the term. IT was supposed to make things easier, but only made them worse. Most vendors recommend Unicode. Some code pages by Microsoft are still in use, such as `Windows-1252`.
+Code pages are used to distinguish different character encodings but there is not clear definition of the term. It was supposed to make things easier, but only made them worse with different names for the code pages and different code pages by different vendors. Today, most vendors recommend Unicode. Some code pages are still in use, such as `Windows-1252` by Microsoft.
 
-Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges **should not be used**. Windows code pages are often based on some extended ASCII character set (see below) and they simply add more characters by defining the system specific characters. 
+Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges **should not be used**. Windows code pages are often based on some extended ASCII character set (see below) and they simply add more characters by defining the system specific characters.  
 If a text is transferred from one computer to another you need to make sure both support the same code page (the system, the application and the font) so that the text will be the same. Or save the trouble by using Unicode.   
 
 ## What is US-ASCII?
 
-US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and us rarely used today. It only knows 127 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 characters. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block.
+US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. It only knows 127 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 characters. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (Latin1).
 
 # What is ANSI?
 
-It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
+It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. So don't use that term, unless you actually mean that institute. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
 
 ## What is Unicode?
 
@@ -154,15 +154,16 @@ UTF-8 uses one or more bytes for each Unicode code point. UTF-16 uses two or fou
 
 ## What is a Code Point?
 
-A code point is the number of one Unicode character. With that name you can find the other information that the Unicode standard defines: 
+A code point is the number of one Unicode character. With that number (position, index) you can find the other information that the Unicode standard defines: 
 * The name of that character
 * The block that it is part of
 * How it looks
+* How it has to be printed (some are *zero-width*)
 * Similar characters
 
 ## What is a Code Unit?
 
-A code unit is a sequence of bits of a certain length. Usually they are 8, 16 or 32 bits long. A single character can take more than one code unit. The data stored in the code units that belong together is one code point (see above).
+A code unit is a sequence of bits of a certain length used as a single unit for some encoding. Usually they are 7, 8, 16 or 32 bits long. A single character can take more than one code unit. The data stored in the code units that belong together is one code point (see above).
 
 ## What are Unicode Blocks? 
 
@@ -172,7 +173,7 @@ The Unicode standard has many characters. They are grouped in blocks. For some o
 
 Just using <code>myString.length()</code> might not be what you need.
 
-It's actually not easy to define the length of a String. You could count "ä" as two characters ("a" and "¨") or just one. You can say that non-printable characters have no influence to the length (such as control characters or even line breaks). To solve this problem, you need to *normalise* the string. You replace each substring with the one you actually want to count.
+It's actually not easy to define the length of a String. You could count "ä" as two *characters* ("a" and "¨") or just one. You can say that non-printable characters have no influence to the length (such as control characters or even line breaks, backspace might actually reduce the length). To solve this problem, you need to *normalise* the string. You replace each substring with the one you actually want to count.
 
 Then you need to make sure you count the *code units* or *code points* (see above), depending on what you want. 
 
