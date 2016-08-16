@@ -117,3 +117,14 @@ Your text book explains them all. And there is a great tutorial by Oracle on [Ob
 ## Questions on Strings.
 
 We answer them here: [Strings in Java](./Strings-in-Java)
+
+## Questions on Generics.
+
+Most online tutorials on generics are so bad, that they will only confuse you and teach you misinformation ([here's why](https://humanoidreadable.wordpress.com/2014/07/30/blogs-about-programming-suck/)). Generics are not about collections. Generics are not templates. Wildcards are way more confusing if you learn about them from bad tutorials than they would be if you followed a good book or tutorial made by professionals.  
+
+To learn it you can use the tutorial by Oracle:  
+https://docs.oracle.com/javase/tutorial/java/generics/
+
+You will probably still have many questions and so we simply link to the best FAQ by the best expert on that topic:  
+http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html
+
