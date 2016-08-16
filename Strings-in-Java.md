@@ -1,22 +1,23 @@
 ## What are Strings?
 
-A string is a sequence of characters. A string has a length (which can be zero or more) and the characters are in a certain order. The characters are taken from a certain *alphabet*, which is a set of characters.  
+A string is a sequence of characters. A string has a length (which can be zero or more) and the characters are in a certain order. The characters are taken from a certain *alphabet*, which is the character set (see below).  
 
 Java has a class called `java.lang.String`, which is used to represent strings in Java. This FAQ is all about that class. 
 
 ## How is a String reference different from a String object?
 
-The object is an instance of the String class (`java.lang.String`). It exists as memory on the Java heap and it behaves like any other object. It is not a *value*. In Java we distinguish between *values* and *objects*. 
+The object is an instance of the String class (`java.lang.String`). It exists as memory on the Java heap and it behaves like any other object. It is not a *value*. In Java we distinguish between pure *values* and referenced *objects*. 
 
-Variables only hold values. Since a reference is a value you can assign it to a variable. So when you assign a string to a variable the JVM simply copies the reference, not the String.  
+Variables only hold values. Since a reference is a value you can assign it to a variable. So when you assign a String to a variable the JVM simply copies the reference, not the String.  
 
 ## Why are String objects immutable? 
 
 Strings are immutable in Java, simply because the makes of Java designed them this way ([JLS](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.3.3): "A String object has a constant (unchanging) value.").
 
-Making Strings immutable has many advantages over just using an array or <code>char</code>:
+Making Strings immutable has some advantages over just using an array or <code>char</code>:
 * Arrays are not as secure, since any method could alter their contents.
 * The performance is better when you do not need to copy the array just so you don't need to worry about other methods altering the string.
+* The length is fixed and you do not need to search for an ending character (usually \0 in C).
 
 Note that these are not reasons why they are immutable. They are problems that are solved by the immutability of Java Strings. But other languages have other solutions, such as Copy-On-Write-Strings (PHP, Swift, Delphi), which are mutable but still perform well and are just as secure. 
 
@@ -25,22 +26,24 @@ Note that these are not reasons why they are immutable. They are problems that a
 Just like any other immutable type. Oracle already has a guide on this:
 https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html
 
-Note that this doesn't mean you could't use reflection to actually alter the String. 
+Note that this doesn't mean you could't use reflection to alter the String. 
 But this would be prevented by using a Java Security Manager, that would not grant reflection on Strings.
 
 ## Why is String final?
 
-That's one requirement to make a class immutable (see above). It prevents you from creating a subclass of String, which could introduce bugs and mutability.
+That's one requirement to make a class immutable (see above). It prevents you from creating a subclass of String, which could introduce bugs and mutability. Implement `java.lang.CharacterSequence` if you need your own String-like class and don't forget to override `toString()`.
 
 ## What are literal constants?
 
-Numbers, booleans and Strings can be defined in the source code as "literals". You literally have the value inside the code. Anything that is a series of decimals is a number. `true` is the literal for one of the two boolean values. And anything inside double Quotes is a String literal.  
+Numbers, booleans and Strings can be defined in the source code as "literals". You *literally* have the value inside the code. Anything that is a series of decimals is a number. `true` is the literal for one of the two boolean values. And anything inside double Quotes is a String literal.
 
-## What's the String constant pool?
+<code>String str = "this here is a string literal";</code>  
+
+## What is the String constant pool?
 
 Strings are used a lot in all applications. And they are special because we can use String literals to create them. Some Strings are used a lot and they would take a lot of space if they existed more than once. So the JVM will put String literals to a constant pool. Note that modern versions of Java will not treat them much different from other objects, but there is a lot of optimization. 
 
-So when you use a String literal in your code it will only exist once, even if you use the same literal in another unit of code. The JVM checks if there is already such a String and will reuse it. 
+So when you use a String literal in your code it will only exist once, even if you use the same literal in another unit of code. The JVM checks if there is already such a String and will reuse it. You can even put your dynamically created Strings into that pool by invoking `myString.intern()`. 
 
 There are other types of constant memory and you can read about that in the JLS:
 * https://docs.oracle.com/javase/specs/jvms/se7/html/jvms-2.html
@@ -56,24 +59,19 @@ INSTEAD USE: str = ""
 DO NOT USE: str2 = new String(str1)  
 INSTEAD USE: str2 = str1
 
+Read about the String constant pool (above) to learn why this is relevant.
+
 For the other constructors you can simply read their API documentation. That's what it's here for.
 
 You will rarely need any of them. Some can be used to get a String of a `char[]` or `int[]` (array of Unicode code points). 
-
-## Where do I get the Source Code of the String Class?
-
-It's in the JDK. Install it:  
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
-Then simply open the source of `java.lang.String`. 
 
 ## How can I process a Character Sequence?
 
 You probably want to use `StringBuilder`. It acts as a mutable String alternative and has better performance if you execute many operations on a large String. 
 
-You can also use `string.chars()` to get a stream of code points. This is helpful if you want to percess one symbol after the other.
+You can also use `string.chars()` to get a stream of code points. This is helpful if you want to process one symbol after the other. 
 
-You can just use regular Strings, as it already has many methods to help you process Strings. You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
+For small Strings and few operations you can just use regular Strings, as the type already has many methods to help you process Strings. You simply create a new String instance and let the garbage collector take care of unused Strings. The same is true for all immutable types. The important part to understand is that *a variable is not a String*. A String-type variable only holds a reference to a String (or <code>null</code>). Unless the variable is final you can simply assign a reference to another String to it.
  
 <pre><code>// One String, two variables:
 String greeting = "Hallo";
@@ -88,13 +86,34 @@ backup = null;
 // GC can now remove the original String.</code></pre>
 
 ## How are Strings implemented in Java?
-In Java a `String` represents a sequence of characters in the UTF-16 format (as in many other languages, such as JavaScript, C#, …). A string is an object (instance of `java.lang.String`). The primitive type `char` is used (_code unit_), but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
+
+In Java a `String` represents a sequence of *code units* in the UTF-16 format (as in many other languages, such as JavaScript, C#). A String is an object (instance of `java.lang.String`). The primitive type `char` is used (code unit), but some symbols (_code points_) need two chars (*surrogate pair*). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
+
+## Where do I get the Source Code of the String Class?
+
+It's in the JDK. Install it:  
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+Then simply open the source of `java.lang.String` from `srz.zip`. 
+
+## What is a Character?
+
+This is probably the most confusing thing about strings. Especially because there is a type called "char" in Java, which is *not a character*, but actually a code unit for UTF-16. That means it's just a 16-bit byte, and not necessarily one character. It could be only half a character, since some need two chars to be stored.
+
+The term has different meanings, depending on context. It could stand for:
+
+* a letter/grapheme: A-Z are Latin letters 
+* a printable symbol: Any symbol that you could think of. Letters, numbers, emojis etc.
+* any element of a character set: Even non-printable characters, such as control characters.
+* a code unit: The type "char" holds one code unit.   
+
+In mathematics the formal definition of a *language* is that is a set of words. Each *word* is a sequence of *symbols*.
 
 ## What is a Character Set?
 
-It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. 
+It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable.
 
-A Character Set needs to be defined and there fore has a certain order (in theory a set is not ordered). So it's basically a list of characters. Each character has a number and a definition of what it looks like (though each font will render it a bit differently).
+A Character Set needs to be defined and therefore has a certain order (in theory a set is not ordered). So it's basically a list of characters. Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
 
 ## What is a Character Encoding?
 
@@ -102,7 +121,10 @@ It defines how a single character is encoded in a text file. Any character set t
 
 ## What is a Code Page?
 
-Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges should not be used. If a text is transferred from one computer to another you need to make sure both support the same code page (the system, the application and the font) so that the text will be the same. 
+Code pages are used to distinguish different character encodings but there is not clear definition of the term. IT was supposed to make things easier, but only made them worse. Most vendors recommend Unicode. Some code pages by Microsoft are still in use, such as `Windows-1252`.
+
+Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges **should not be used**. Windows code pages are often based on some extended ASCII character set (see below) and they simply add more characters by defining the system specific characters. 
+If a text is transferred from one computer to another you need to make sure both support the same code page (the system, the application and the font) so that the text will be the same. Or save the trouble by using Unicode.   
 
 ## What is US-ASCII?
 
@@ -110,19 +132,19 @@ US-ASCII (often just ASCII) is short for American Standard Code for Information 
 
 # What is ANSI?
 
-It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. Microsoft does not use that term. 
+It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
 
 ## What is Unicode?
 
-Unicode is a standard defined by the Unicode Consortium. It's basically a very long list that gives a number (called *code point*) to each and every character. The list contains letters, numbers, symbols, emojis, etc. It also defines processing, storage and interchange of text data.
+Unicode is a standard defined by the Unicode Consortium. It's basically a very long list that gives a number (called *code point*) to each and every *character*. The list contains letters, numbers, symbols, emojis, etc. Unicode also defines processing, storage and interchange of text data.
 
 It is based on the *Universal Coded Character Set* and there are different versions, since new characters are added to the set constantly. 
 
-In nearly all cases the Unicode character set is the *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
+In nearly all cases the Unicode character set is the universal *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
 
 There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular character set and it is actually used as the first *block* of Unicode.  
 
-Since it's just a set it does not define how characters could be stored, but there are encoding formats (called *UTF*, see below) that support all code points of Unicode.
+Since it's just a set it does not define how characters could be stored, but there are encoding formats (called *UTF*, see below) that support all code points of Unicode. Some *supplementary* blocks are reserved so you could define your own symbols there for private use (*Supplement­ary Private Use Area planes*). 
 
 ## What is UTF?
 
