@@ -173,7 +173,7 @@ The Unicode standard has many characters. They are grouped in blocks. For some o
 
 Just using <code>myString.length()</code> might not be what you need.
 
-It's actually not easy to define the length of a String. You could count "ä" as two *characters* ("a" and "¨") or just one. You can say that non-printable characters have no influence to the length (such as control characters or even line breaks, backspace might actually reduce the length). To solve this problem, you need to *normalise* the string. You replace each substring with the one you actually want to count.
+It's actually not easy to define the length of a String. You could count "ä" as two *characters* ("a" and "¨") or just one. You can say that non-printable characters have no influence to the length (such as control characters or even line breaks, backspace might actually reduce the length). To solve this problem, you need to [*normalise*](http://docs.oracle.com/javase/tutorial/i18n/text/normalizerapi.html) the string. You replace each substring with the one you actually want to count.
 
 Then you need to make sure you count the *code units* or *code points* (see above), depending on what you want. 
 
