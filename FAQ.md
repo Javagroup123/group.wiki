@@ -128,3 +128,20 @@ https://docs.oracle.com/javase/tutorial/java/generics/
 You will probably still have many questions and so we simply link to the best FAQ by the best expert on that topic:  
 http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html
 
+## Questions on Regular Expressions.
+
+Just like with generics, there is a lot of confusion on this because there are so many misleading online tutorials ([more on this](https://humanoidreadable.wordpress.com/2014/11/25/regular-expressions/)). 
+
+So to make this clear: **Regular expressions are not fancy search patterns!**
+
+They define a finite state machine, that accepts words, which form a regular language. And such a language can be used to search its words in a string. That's one possible application.
+
+**Save yourself the confusion and use the official tutorial:**
+https://docs.oracle.com/javase/tutorial/essential/regex/
+
+Or buy a good book. Since they are based on regular languages and finite state machines, it could be a book about discrete mathematics that covers regular expressions too. You won't understand a thing if you don't know anything about formal languages, state machines, set theory, graphs, and propositional logic.
+
+Here are some more useful links on *regexps*:
+* http://regex101.com – Interactive Online Regex Tester
+* http://regexcrossword.com – Fantastic World of nerdy Regex Fun
+* http://www.regular-expressions.info – The Premier website about Regular Expressions
