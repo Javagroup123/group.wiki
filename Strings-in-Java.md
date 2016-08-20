@@ -17,7 +17,7 @@ There's `Integer.toString(int)` and `Integer.toString(double)`. `Long` and `Floa
 
 ## How to convert an object to a String?
 
-There is `toString()`, but you'd always have to check for `null`. So you can use `Objects.toString(String)` instead. There's even an overload to provide a *null-default*. And in concatenation you can just use the object like this: 
+There is `toString()`, but you'd always have to check for `null`. So you can use `Objects.toString(Object)` instead. There's even an overload to provide a *null-default*. And in concatenation you can just use the object like this: 
 ```java
 String string = "Object: " + myObject; 
 ```
