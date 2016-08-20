@@ -33,7 +33,7 @@ Variables only hold values. Since a reference is a value you can assign it to a 
 
 ## Why are String objects immutable? 
 
-Strings are immutable in Java, simply because the makers of Java (SUN Microsystems, now Oracle) designed them this way ([JLS](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.3.3): "A String object has a constant (unchanging) value.").
+Strings are immutable in Java, simply because the makers of Java (Sun Microsystems, now Oracle) designed them this way ([JLS](http://docs.oracle.com/javase/specs/jls/se7/html/jls-4.html#jls-4.3.3): "A String object has a constant (unchanging) value.").
 
 Making Strings immutable has some advantages over just using an array or <code>char</code>:
 * Arrays are not as secure, since any method could alter their contents.
