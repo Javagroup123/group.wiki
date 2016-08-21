@@ -155,7 +155,15 @@ To understand how this is done you need to read the specifications of UTF-16 / U
 
 ## What is endianness?
 
-*Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 127. UTF-16 (see below) needs two bytes per code unit. So there are two versions of UTF-16. To know which it is you can use a Byte Order Mask (see next).
+*Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 127. UTF-16 (see below) needs two bytes per code unit. So there are two versions of UTF-16. To know which it is you can use a *byte order mark* (see next).
+
+## What is a byte order mark?
+
+The byte order mark (BOM) is an optional sequence of bytes (not characters) at the beginning of a string, when it is encoded. It is important for UTF-16 so to endianness (see above) is clear. For UTF-8 there is no endianness, but a BOM can be used as a indication of UTF-8.  
+So a file and a network stream can beginn with a BOM. To prevent that it is confused with a character the sequence of those bytes are reserved: 
+* [U+FEFF](http://www.fileformat.info/info/unicode/char/FEFF/index.htm)
+* [U+FFFE](http://www.fileformat.info/info/unicode/char/FFFE/index.htm)
+* [U+EFBBBF](http://www.fileformat.info/info/unicode/char/EFBB/index.htm)
 
 ## What is a code page?
 
