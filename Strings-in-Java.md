@@ -137,13 +137,18 @@ In mathematics the formal definition of a *language* is that is a set of words. 
 
 ## What is a character set?
 
-It's literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable (control characters, such as "backspace").
+A character set (or *charset*) is literally a set of characters. A set as in a collection of well defined and distinct elements. And characters as in letters, numbers, symbols, emojis etc. Some characters have special meanings and are not printable (control characters, such as "backspace").
 
-A Character Set needs to be defined and therefore has a certain order (in theory a set is not ordered). So it's basically a list of characters, sometimes represented as a table (*ASCII table*). Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
+Each character in a charset is mapped to a numeric value. For example in US-ASCII (see below), 'A' is 65 and so on. [GBK](https://en.wikipedia.org/wiki/GBK) is a character set for simplified Chinese characters. With the numbering the characters have a certain order (in theory a set is not ordered). So it's basically a list of characters, sometimes represented as a table (*ASCII table*). Each character has a number (the position in the list, starting at 0) and a definition of what it looks like (though each font will render it a bit differently).
 
 ## What is a character encoding?
 
 It defines how a single character is encoded in a text file. Any character set that has 128 or less characters you would simply store it in the 7 least significant bits of a byte (a byte usually has 8 bits). If it has up to 256 characters you simply use all 8 bits. Unicode (see below) has many more characters, so the encoding is a bit more complex than that. 
+
+The character 'A' is 65 in many charsets (see above) and that's `100 0001` in binary, so that's how it is encoded in US-ASCII. UTF-16 would store this as `0000 0000 0100 0001` while UTF-8 would store it as `0100 0001`. In this case it's just filled with zeroes so it's 16 or 8 bits, respectively. In both cases the character uses exactly one *code unit*. But a symbol such as [`𝄞` (*G Clef*)](http://www.fileformat.info/info/unicode/char/1d11e/index.htm) needs more than one unit:
+* UTF-16 : `1101 1000 0011 0100 1101 1101 0001 1110` (two units)
+* UTF-8  : `1111 0000 1001 1101 1000 0100 1001 1110` (four units)
+To understand how this is done you need to read the specifications of UTF-16 / UTF-8. 
 
 ## What is a code page?
 
