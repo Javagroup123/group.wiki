@@ -148,6 +148,14 @@ Here's an example:
 No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Block for more information:
 https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
 
+In most cases you should instead use `try-with-resource`. For that you implement `AutoCloseable` and then use it like this:  
+
+```java
+try(Foo foo = new Foo()) {
+  // Use your instance of Foo.
+} // Resource gets closed here.
+```
+
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
 
