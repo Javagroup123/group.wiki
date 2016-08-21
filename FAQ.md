@@ -114,6 +114,14 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
 
+## Should I use finalize?
+
+No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Block for more information:
+https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
+
+You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
+Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
+
 ## Questions on strings.
 
 We answer them here: [Strings in Java](./Strings-in-Java)
