@@ -114,6 +114,35 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
 
+## Does Java have functions?
+
+No and yes. On a language level it only has methods and constructors. So methods (such as setters and getters) should always be called methods, not functions. 
+
+However, if you define a type called `Function` then any instance of it is a *function*. And since Java 8 we even have a predefined interface called `java.util.function.Function<T, R>`, which models a function. 
+
+The term comes from mathematics and is defined as follows:
+
+> A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a) ∈ B*. 
+(http://mathworld.wolfram.com/Function.html)
+
+A static method can also be a function if it is static, has a parameter, is not void, and has no side effects. All methods in `java.lang.Math` are functions. 
+
+And you can use a method references on them, which allows you to use high level functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
+
+Here's an example:
+
+```java
+	public static void main(String[] args) {
+		UnaryOperator<Double> f = Math::sqrt;
+		UnaryOperator<Double> f2 = twice(f);
+		System.out.println(f2.apply(4096d));
+	}
+
+	static <A> UnaryOperator<A> twice(UnaryOperator<A> f) {
+		return (x) -> f.apply(f.apply(x));
+	}
+```
+
 ## Should I use finalize?
 
 No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Block for more information:
@@ -121,6 +150,10 @@ https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
 
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
+
+## Does Java have functions?
+
+Yes and no. Java has methods. On a language level Java only knows methods and constructors. However, you can just name a type Function and any instance that imp
 
 ## Questions on strings.
 
