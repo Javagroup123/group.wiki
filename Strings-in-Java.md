@@ -163,7 +163,9 @@ The byte order mark (BOM) is an optional sequence of bytes (not characters) at t
 So a file and a network stream can beginn with a BOM. To prevent that it is confused with a character the sequence of those bytes are reserved: 
 * [U+FEFF](http://www.fileformat.info/info/unicode/char/FEFF/index.htm)
 * [U+FFFE](http://www.fileformat.info/info/unicode/char/FFFE/index.htm)
-* [U+EFBBBF](http://www.fileformat.info/info/unicode/char/EFBB/index.htm)
+
+In UTF-8 the value `FEFF` needs three bytes: `EF BB BF`  
+[U+EFBB](http://www.fileformat.info/info/unicode/char/EFBB/index.htm) (first unit when UTF-8 with BOM is interpreted as UTF-16 by mistake) is not defined. 
 
 ## What is a code page?
 
