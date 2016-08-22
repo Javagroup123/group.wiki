@@ -155,12 +155,12 @@ To understand how this is done you need to read the specifications of UTF-16 / U
 
 ## What is endianness?
 
-*Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 127. UTF-16 (see below) needs two bytes per code unit. So there are two versions of UTF-16. To know which it is you can use a *byte order mark* (see next).
+*Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 255 (unsigned) or -127 to 128 (signed). UTF-16 (see below) needs two bytes per code unit (=16 bits). So there are two possible byte orders of UTF-16. To know which it is you can use a *byte order mark* (see next).
 
 ## What is a byte order mark?
 
-The byte order mark (BOM) is an optional sequence of bytes (not characters) at the beginning of a string, when it is encoded. It is important for UTF-16 so to endianness (see above) is clear. For UTF-8 there is no endianness, but a BOM can be used as a indication of UTF-8.  
-So a file and a network stream can beginn with a BOM. To prevent that it is confused with a character the sequence of those bytes are reserved: 
+The *byte order mark* (BOM) is an optional sequence of bytes (not characters) at the beginning of a string, when it is encoded. It is important for UTF-16 so the byte order (also called *endianness*, see above) is clear. For UTF-8 there is no byte order since every unit is 8 bits wide, but a BOM can be used as a indication of UTF-8.  
+So a file and a network stream can beginn with a BOM. To prevent that it is confused with a character the sequence of those bytes are reserved:  
 * [U+FEFF](http://www.fileformat.info/info/unicode/char/FEFF/index.htm)
 * [U+FFFE](http://www.fileformat.info/info/unicode/char/FFFE/index.htm)
 
@@ -169,18 +169,18 @@ In UTF-8 the value `FEFF` needs three bytes: `EF BB BF`
 
 ## What is a code page?
 
-Code pages are used to distinguish different character encodings but there is not clear definition of the term. It was supposed to make things easier, but only made them worse with different names for the code pages and different code pages by different vendors. Today, most vendors recommend Unicode. Some code pages are still in use, such as `Windows-1252` by Microsoft.
+Code pages (*CP*) are used to distinguish different character encodings but there is no clear definition of the term. It was supposed to make things easier, but only made them worse with different names for the code pages and different code pages by different vendors. Today, most vendors recommend Unicode (see below). Some code pages are still in use, such as `Windows-1252` by Microsoft.
 
 Some character sets have a region that is undefined and can be used for system specific characters. This usually only leads to problems, that's why these ranges **should not be used**. Windows code pages are often based on some extended ASCII character set (see below) and they simply add more characters by defining the system specific characters.  
 If a text is transferred from one computer to another you need to make sure both support the same code page (the system, the application and the font) so that the text will be the same. Or save the trouble by using Unicode.   
 
 ## What is US-ASCII?
 
-US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. It only knows 127 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 characters. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (Latin1).
+US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. A single code unit is only 7 bits, so it only knows 128 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 code points. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (*Latin1*).
 
 ## What is ANSI?
 
-It's short for American National Standards Institute, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. So don't use that term, unless you actually mean that institute. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
+It's short for *American National Standards Institute*, which is an institute, not a character set and not an encoding. However, the term is often mistakenly used for Microsoft Windows code pages, such as Windows-1252. This is wrong! ANSI was never a code page or anything like that. So don't use that term, unless you actually mean that institute. Microsoft does not use that term. Some text editors use it as a place holder for the default Windows code page of a Windows system (e.g. notepad++).
 
 ## What is Unicode?
 
@@ -190,7 +190,7 @@ It is based on the *Universal Coded Character Set* and there are different versi
 
 In many cases the Unicode character set is the universal *alphabet* (set of characters) used for strings (not just in Java). The alphabets of natural languages (such as *Latin*, *Greek* etc.) are all part of Unicode. 
 
-Therefore it is also recommended to use Unicode (i.e. UTF-8) for source code. The java compiler can read many encodings, but when you collaborate with other programmers you do not want to waste time on problems that arise with system specific encodings. 
+Therefore it is also recommended to use Unicode formats (i.e. UTF-8) for source code. The Java compiler can read many encodings, but when you collaborate with other programmers you do not want to waste time on problems that arise with system specific encodings. 
 
 There are other character sets. ISO/IEC 8859-1 (*Latin1*) is another popular character set and it is actually used as the first *block* of Unicode.  
 
@@ -198,9 +198,11 @@ Since it's just a set it does not define how characters could be stored, but the
 
 ## What is UTF?
 
-UTF stands for *Unicode Transformation Format*. It's about how you represent Unicode code points on a binary level. Most computers use 8-bit bytes, but Unicode needs up to 21 bits per code point. So UTF describes how characters are stored in a file.
+UTF stands for *Unicode Transformation Format*. It's about how you represent Unicode code points on a binary level. Most computers use 8-bit bytes, but Unicode needs up to 21 bits per code point. So UTF describes how characters are stored in a file. 
 
-UTF-8 uses one or more bytes for each Unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files UTF-16 for Strings in Java.
+UTF-8 uses one or more bytes for each Unicode code point. UTF-16 uses two or four bytes. UTF-32 uses a full 32-bit integer for each code point. There are pros and cons for each format, but you will usually only use UTF-8 for files and UTF-16 for Strings in Java. So both are important to learn. 
+
+(See [above](#what-is-a-byte-order-mark) to learn about BOM.)
 
 ## What is a code point?
 
@@ -229,6 +231,17 @@ Then you need to make sure you count the *code units* or *code points* (see abov
 
 Here's a full explanation and example:  
 https://humanoidreadable.wordpress.com/2014/08/17/string-length/
+
+## How to compare Strings?
+
+In Java you must use `equals` so two strings are compared for equality. That means that the length must be the same and each character is compared as well. When you use `==` instead, you compare for the same object. But two different String objects (instances of String class) could have the same contents. So always use `equals`:   
+```java
+Scanner s = new Scanner(System.in);
+String s1 = nextLine();
+String s2 = nextLine();
+boolean equal = s1.equals(s2);
+```
+To prevent *null pointer exceptions* you can use [`Objects.equals`](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals(java.lang.Object,%20java.lang.Object)) instead. 
 
 ## Further reading
 
