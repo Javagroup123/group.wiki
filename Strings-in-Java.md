@@ -234,6 +234,8 @@ https://humanoidreadable.wordpress.com/2014/08/17/string-length/
 
 ## How to compare Strings?
 
+`String` implements `Comparable<String>`, so you can use [`compareTo`](https://docs.oracle.com/javase/8/docs/api/java/lang/String.html#compareTo-java.lang.String-) to see which of two Strings comes first. `compareToIgnoreCase` does the same, but ignores case. 
+
 In Java you must use `equals` so two strings are compared for equality. That means that the length must be the same and each character is compared as well. When you use `==` instead, you compare for the same object. But two different String objects (instances of String class) could have the same contents. So always use `equals`:   
 ```java
 Scanner s = new Scanner(System.in);
@@ -241,7 +243,8 @@ String s1 = nextLine();
 String s2 = nextLine();
 boolean equal = s1.equals(s2);
 ```
-To prevent *null pointer exceptions* you can use [`Objects.equals`](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals(java.lang.Object,%20java.lang.Object)) instead. 
+`equalsIgnoreCase` does the same but ignores case.  
+To prevent *null pointer exceptions* you can use [`Objects.equals`](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-) instead. 
 
 ## Further reading
 
