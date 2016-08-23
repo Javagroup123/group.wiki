@@ -107,6 +107,7 @@ But note some institutions, such as durgasoft, are known for poor quality and mi
 * Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
 * [Refactoring, Martin Fowler](http://martinfowler.com/books/refactoring.html)
 * Security Engineering, Ross Anderson
+* [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/) 🐘
 
 ## Database Design and (no)SQL :
 
