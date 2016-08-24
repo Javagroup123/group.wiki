@@ -159,10 +159,6 @@ try(Foo foo = new Foo()) {
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
 
-## Does Java have functions?
-
-Yes and no. Java has methods. On a language level Java only knows methods and constructors. However, you can just name a type Function and any instance that imp
-
 ## Questions on strings.
 
 We answer them here: [Strings in Java](./Strings-in-Java)
