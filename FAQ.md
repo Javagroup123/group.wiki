@@ -37,6 +37,9 @@ Or show us what ideas you have already, so we can comment on that. State your go
 ## Can I&nbsp;...&nbsp;?
 If you already could do it you wouldn't have to ask. See above.
 
+## Does anyone know about _XYZ_?
+We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
+
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
 
@@ -64,9 +67,6 @@ It's an old document, but it will give you an idea on what Java code should look
 
 And we have out own example code here:  
 https://github.com/Javagroup123/group/blob/master/code/style/NameOfType.java
-
-## Does anyone know about _XYZ_?
-We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
 
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
