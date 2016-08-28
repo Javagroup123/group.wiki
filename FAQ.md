@@ -55,6 +55,16 @@ Don't get held back at learning the more relevant new technologies. Here are the
 Install the [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which comes with source code, and open the unit of that type. You can see all the code and even step through it with a debugger.  
 Or just read the online Java API reference: https://docs.oracle.com/javase/8/docs/api/index.html  
 
+## What should my Java code look like?
+
+You can read the Java Code Conventions:  
+http://www.oracle.com/technetwork/java/codeconventions-150003.pdf
+
+It's an old document, but it will give you an idea on what Java code should look like.
+
+And we have out own example code here:  
+https://github.com/Javagroup123/group/blob/master/code/style/NameOfType.java
+
 ## Does anyone know about _XYZ_?
 We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
 
