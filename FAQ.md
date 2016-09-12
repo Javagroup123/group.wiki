@@ -120,6 +120,27 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 4. Google final year project ideas.
 5. What are you interested in? Economics? Finance? Commerce? Physics? Electronics? Video games? Computer science? Robots? Knitting? Do a project about what you are interested in (and know something about).
 
+## Real world vs. real time
+
+### What is *real time*?
+
+First off: it's not the same as *real world* (see below).  
+In programming the term is used to describe anything that needs to be done without noticeable delay, before the result would become out-of-date. *Real time computing* describes systems that need to do something in *real time*. In Java that means the JVM must not do any garbage collection while some important event needs to be handled. This can be done by configuration of the JVM (JVM tweaking). But this also has an impact on hardware requirements and how the system is programmed.  
+
+As a beginner you might do a project where real time is relevant. For example video processing, where the video needs to be shown without any noticeable delay. Augmented reality is a popular thing for mobile apps, which alters the video in real time. (This was a *real world* example of *real time*.)
+
+Unless you actually need something done in real time, it's something else you're thinking of. So don't use that term.
+
+*Real-time* (with a hyphen) is the same is *real time*.
+
+### What is *real world*?
+
+First off: it's not the same as *real time* (see above).  
+The *real world* is everything that isn't just hypothetical or virtual. Anything that exists in reality.
+For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a programm will always halt is only theoretical - it doesn't exist in the real world.
+
+*Real-world* (with a hyphen) is the same is *real world*.
+
 ## What are objects, classes, abstract classes, and interfaces?
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
