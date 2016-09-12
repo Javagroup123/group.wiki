@@ -131,7 +131,7 @@ As a beginner you might do a project where real time is relevant. For example vi
 
 Unless you actually need something done in real time, it's something else you're thinking of. So don't use that term.
 
-*Real-time* (with a hyphen) is the same is *real time*.
+*Real-time* (with a hyphen) is the same as *real time*.
 
 ### What is *real world*?
 
@@ -139,7 +139,7 @@ First off: it's not the same as *real time* (see above).
 The *real world* is everything that isn't just hypothetical or virtual. Anything that exists in reality.
 For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a programm will always halt is only theoretical - it doesn't exist in the real world.
 
-*Real-world* (with a hyphen) is the same is *real world*.
+*Real-world* (with a hyphen) is the same as *real world*.
 
 ## What are objects, classes, abstract classes, and interfaces?
 
