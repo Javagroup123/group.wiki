@@ -181,6 +181,14 @@ Java 9 there should be an official API called `java.util.Cleaner`. You can then 
 
 We answer them here: [Strings in Java](./Strings-in-Java)
 
+## Questions on databases.
+
+see https://github.com/Javagroup123/group/wiki/Databases
+
+## Questions on security.
+
+We don't really cover this. However, there's [*How do I store credentials in a database?*](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-credentials-in-a-database) in the FAQ on databases.
+
 ## Questions on generics.
 
 Most online tutorials on generics are so bad, that they will only confuse you and teach you misinformation ([here's why](https://humanoidreadable.wordpress.com/2014/07/30/blogs-about-programming-suck/)). Generics are not about collections. Generics are not templates. Wildcards are way more confusing if you learn about them from bad tutorials than they would be if you followed a good book or tutorial made by professionals.  
