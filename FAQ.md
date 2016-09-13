@@ -84,19 +84,6 @@ See here: [IDEs for Java](https://github.com/claudemartin/Javagroup123/wiki/IDEs
 Check the output in the command line interface. You might get compiler errors if the code can't be compiled. Or runtime exceptions if something goes wrong when the program is running. [You can try to print a stack trace](https://github.com/claudemartin/Javagroup123/wiki/Stack-Trace).  
 Your text book should explain in more detail how you can track down bugs and how to handle exceptions. Or just check out the official tutorial: https://docs.oracle.com/javase/tutorial/essential/exceptions/
 
-## How do I store images in a database?
-
-There are two approaches (assuming you mean a relational database):
-
-1. Store the image in a column of type BLOB = **b**inary **l**arge **ob**ject.
-2. Store the image as a separate file in a folder somewhere. In the database have a text column, containing the path and file name of the image.
-
-Method 1 will mean the database size is very large (but no larger than method 2 if you add the folder size) and complete backups/SQL dumps take a long time.
-Method 2 means the database itself is not complete. So if you backup or move the database, you need to backup or move the image folder as well.
-
-A file system is a tree-structured database for files. So you already have what you need. But it doesn't allow you do store any meta data other than file names and you might get bad performance when there are too many files in one folder (a folder is a list of file names and inode numbers).  
-Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
-
 ## How long does it take to learn Java?
 The basics take a year or so. Then you should have a good understanding of OOP to solve simple programming tasks. It takes much more time to learn everything about Java. [Some say it takes 10 years](http://norvig.com/21-days.html). And you will need more experience and knowledge to be a good programmer. So read the next two questions and answers too!
 
