@@ -2,6 +2,24 @@
 
 This FAQ page only answers questions about databases (relational or no-sql). See the [main FAQ page](./FAQ) for other FAQ questions and answers.
 
+## Which database should I use?
+
+Assuming that you are using Java, you can just use [Java DB](http://www.oracle.com/technetwork/java/javadb/overview/index.html). Or any similar Java-based database, such as HSQLDB. It doesn't need to be installed and is easy to use. You don't need to run a service and users don't need to install anything.
+
+If you need a database that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
+
+If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
+
+**Do not use Microsoft Access.** The databases mentioned above are much better.
+
+## How can I connect to my database?
+
+If you plan on running your database on a server and the application on the users computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, can connect directly. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
+
+To directly connect to a database from Java you use JDBC in most cases. Read the manual of you database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
+
+Official JDBC Tutorial: https://docs.oracle.com/javase/tutorial/jdbc/
+
 ## How do I store credentials in a database?
 The simple answer is : **You don't!**  
 That doesn't mean that it's an option to store salted hash values of passwords in a database (see below). That might be a good solution for some systems. But without knowing your security requirements we can't tell you how to do it. 
@@ -13,7 +31,7 @@ That doesn't mean that it's an option to store salted hash values of passwords i
 * Do it yourself, knowing that it might not be secure
 
 ### How do I hash passwords?
-First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better.   It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
+First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better.      It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
 It would be too much to explain all this in a simple FAQ, so we simply link to the following site.   
 Read this very carefully:  
 https://crackstation.net/hashing-security.htm
