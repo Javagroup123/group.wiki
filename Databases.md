@@ -22,7 +22,7 @@ Official JDBC Tutorial: https://docs.oracle.com/javase/tutorial/jdbc/
 
 ## How do I store credentials in a database?
 The simple answer is : **You don't!**  
-That doesn't mean that it's an option to store salted hash values of passwords in a database (see below). That might be a good solution for some systems. But without knowing your security requirements we can't tell you how to do it. 
+That doesn't mean that it's not an option to store salted hash values of passwords in a database (see below). That might be a good solution for some systems. But without knowing your security requirements we can't tell you how to do it. Even if you do a simple system, you have a responsibility toward your users. 
 
 ### So what are my options?  
 * Use a service based on OAuth or OpenID
