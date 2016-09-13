@@ -183,7 +183,8 @@ We answer them here: [Strings in Java](./Strings-in-Java)
 
 ## Questions on databases.
 
-see https://github.com/Javagroup123/group/wiki/Databases
+This covers SQL, storing of passwords and images, no-SQL, relational algebra etc.   
+See https://github.com/Javagroup123/group/wiki/Databases
 
 ## Questions on security.
 
