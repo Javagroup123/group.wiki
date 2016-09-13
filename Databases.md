@@ -31,7 +31,9 @@ That doesn't mean that it's an option to store salted hash values of passwords i
 * Do it yourself, knowing that it might not be secure
 
 ### How do I hash passwords?
-First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better.      It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
+First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better.
+
+It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
 It would be too much to explain all this in a simple FAQ, so we simply link to the following site.   
 Read this very carefully:  
 https://crackstation.net/hashing-security.htm
