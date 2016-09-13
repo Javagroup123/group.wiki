@@ -10,7 +10,7 @@ If you need a database that runs as a service (for example on a server), you can
 
 If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
 
-**Do not use Microsoft Access.** The databases mentioned above are much better.
+**Do not use Microsoft Access.** Access has the reputation of not being a *real* database. It's a real standalone DB and actually more than that, since it offers visual forms and VBA scripting. But isn't the same as a database server, it uses non-standard SQL and it's marketed at non-IT-people. The aforementioned databases are much better. And if you like Microsoft products, you should just use *Microsoft SQL Server*.
 
 ## How can I connect to my database?
 
