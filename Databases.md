@@ -56,6 +56,30 @@ Attackers can inject code into your [SQL](#sql) [queries](#query), if you do not
 
 It's easy to protect your system from this kind of attack by using [prepared statements](prepared statement). Read a good book on this topic to learn securing your system. An FAQ, like this one here, is not enough to learn this.
 
+```java
+// Assume we already have a connection to the RDBMS:
+Connection conn = getConnection();
+
+// vulnerable code:
+String query = "SELECT * FROM users WHERE name = \"" + params.get("name") + "\" AND password = \"" + params.get("password") + "\"";
+try(Statement stmt = conn.createStatement()) {
+  stmt.executeQuery(query);
+  // ...
+}
+
+// using prepared statement:
+String query = "SELECT * FROM users WHERE name = ? AND password = ?";
+try(PreparedStatement ps = conn.prepareStatement() {
+  ps.setString(1, params.get("name"));
+  ps.setString(2, params.get("password")); // Still needs hashing!
+  try (final ResultSet resultSet = ps.executeQuery()) {
+    // ...
+  }
+}
+```
+
+In this example the attacker would just set *name* to 'admin" --', which will find the admin account and ignores the password (everything behind -- is just a comment). The example still lacks [hashing](#how-do-i-store-credentials-in-a-database), but at least it's not possible to just inject SQL code. And it's much cleaner code.
+
 ## Database glossary
 
 ### catalog
