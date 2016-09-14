@@ -53,26 +53,70 @@ Another option is to use a database that is actually designed to store documents
 
 ## Database glossary
 
+### catalog
+In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS](#DMBS) uses its own catalog/database, which contains all objects, such as tables, views etc.
+
 ### database 
 A database is an organized collection of data. Usually this is a set of tables, views, procedures, and other objects. It has a name and some kind of location, but it could be distributed over many computers.  
-The term is sometimes short for *database management system* (DBMS) is a computer software application. For example in the question "Which database should I use?".
+The term is sometimes short for *database management system* (DBMS) is a computer software application. For example in the question "Which database should I use?".  
+See also: [catalog](#catalog), [DBMS](#DBMS)
 
-### database management system (DBMS)
-A DBMS is computer software to manage databases. 
+###  DBMS
+A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. if it's a [relational](#relational) database, it's called a [RDBMS](#RDBMS).
+See also: [database](#database), [catalog](#catalog), [RDBMS](#RDBMS).
 
-### DBMS
-See [database management system](database-management-system).
+### database management system
+See [DBMS](#DBMS) and [RDBMS](#RDBMS).
+
+### Java Database Connectivity
+See [JDBC](#JDBC).
+
+### JDBC
+*Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
+
+### relational 
+A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps. 
 
 ### relational algebra
-The theoretical foundation for relational databases. First described by Edgar Frank Codd, inventor of the relational model. 
+*Relational algebra* is the theoretical foundation for relational databases. First described by Edgar Frank Codd, inventor of the relational model. 
+
+###  RDBMS
+A [DBMS](#DBMS) that manages [relational](#relational) databases.
+
+### relational database management system
+See [RDBMS](#RDBMS).
 
 ### result set
 A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
 
 ### schema
-The schema is the blueprint of a table. It uses some formal language (usually SQL) to describe the table with its columns.
+The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#SQL)) to describe the table with its [columns](#column).
+
+### SQL 
+SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs](#RDBMS) use it. However, they extend the SQL standard by proprietary functionality.    
+While it basically is the formal language used for [relational algebra](#relational-algebra), its keywords are different from those used in relational algebra. 
+
+#### SELECT 
+This defines which columns are to be used, and their order, to create the [rows](#row) of the [result set](#result-set). In [relational algebra](#relational-algebra) this is called *projection*.
+
+#### UPDATE 
+Update [rows](#row) in a [table](#table). This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
+
+#### INSERT
+Add [rows](#row) to a [table](#table). 
+
+#### DELETE
+Remove [rows](#row) from a [table](#table). 
+
+#### WHERE 
+The where-clause is used to define a restriction by giving a predicate. Most queries are applied to a table and so there must be a restriction, so that the rows are filtered [rows](#row) beforehand.  
+In [relational algebra](#relational-algebra) this is called *selection*.
+
+### structured query language
+See [SQL](#SQL).
 
 ### tuple
-In a table each row is a tuple. The term is used in relational algebra. 
+In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
 
-TODO : table column SQL query SELECT INSERT UPDATE DELETE WHERE JOIN "stored procedure" "injection" view 
+
+TODO : table column query "GROUP BY" JOIN "stored procedure" "injection" view procedure 
