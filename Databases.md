@@ -51,28 +51,37 @@ Method 2 means the database itself is not complete. So if you backup or move the
 A file system is a tree-structured database for files. So you already have what you need. But it doesn't allow you to store any metadata other than file names and you might get bad performance when there are too many files in one folder (a folder is a list of file names and inode numbers).  
 Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
 
+## What is SQL injection and why should I care?
+Attackers can inject code into your [SQL](#sql) [queries](#query), if you do not protect your code against this kind of attack. It might be possible to read secret data or to delete/manipulate existing data. In some cases the attacker can even get admin rights. 
+
+It's easy to protect your system from this kind of attack by using [prepared statements](prepared statement). Read a good book on this topic to learn securing your system. An FAQ, like this one here, is not enough to learn this.
+
 ## Database glossary
 
 ### catalog
-In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS](#DMBS) uses its own catalog/database, which contains all objects, such as tables, views etc.
+In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS](#dbms) uses its own catalog/database, which contains all objects, such as tables, views etc.
 
 ### database 
 A database is an organized collection of data. Usually this is a set of tables, views, procedures, and other objects. It has a name and some kind of location, but it could be distributed over many computers.  
 The term is sometimes short for *database management system* (DBMS) is a computer software application. For example in the question "Which database should I use?".  
-See also: [catalog](#catalog), [DBMS](#DBMS)
+See also: [catalog](#catalog), [DBMS](#dbms)
 
 ###  DBMS
-A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. if it's a [relational](#relational) database, it's called a [RDBMS](#RDBMS).
-See also: [database](#database), [catalog](#catalog), [RDBMS](#RDBMS).
+A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. if it's a [relational](#relational) database, it's called a [RDBMS](#rdbms). 
+See also: [database](#database), [catalog](#catalog), [RDBMS](#rdbms).
 
 ### database management system
-See [DBMS](#DBMS) and [RDBMS](#RDBMS).
+See [DBMS](#dbms) and [RDBMS](#rdbms).
 
 ### Java Database Connectivity
-See [JDBC](#JDBC).
+See [JDBC](#jdbc).
 
 ### JDBC
 *Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
+
+### prepared statement
+A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
+This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-care).
 
 ### relational 
 A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps. 
@@ -81,19 +90,19 @@ A database that manages rows (tuples) of data and their relations. All you have 
 *Relational algebra* is the theoretical foundation for relational databases. First described by Edgar Frank Codd, inventor of the relational model. 
 
 ###  RDBMS
-A [DBMS](#DBMS) that manages [relational](#relational) databases.
+A [DBMS](#dbms) that manages [relational](#relational) databases.
 
 ### relational database management system
-See [RDBMS](#RDBMS).
+See [RDBMS](#rdbms).
 
 ### result set
 A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
 
 ### schema
-The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#SQL)) to describe the table with its [columns](#column).
+The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#sql)) to describe the table with its [columns](#column).
 
 ### SQL 
-SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs](#RDBMS) use it. However, they extend the SQL standard by proprietary functionality.    
+SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs](#rdbms) use it. However, they extend the SQL standard by proprietary functionality.    
 While it basically is the formal language used for [relational algebra](#relational-algebra), its keywords are different from those used in relational algebra. 
 
 #### SELECT 
@@ -113,7 +122,7 @@ The where-clause is used to define a restriction by giving a predicate. Most que
 In [relational algebra](#relational-algebra) this is called *selection*.
 
 ### structured query language
-See [SQL](#SQL).
+See [SQL](#sql).
 
 ### tuple
 In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
