@@ -6,7 +6,7 @@ This FAQ page only answers questions about databases (relational or no-sql). See
 
 Assuming that you are using Java, you can just use [Java DB](http://www.oracle.com/technetwork/java/javadb/overview/index.html). Or any similar Java-based database, such as HSQLDB. It doesn't need to be installed and is easy to use. You don't need to run a service and users don't need to install anything.
 
-If you need a database that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
+If you need a [DBMS](#DBMS) that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
 
 If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
 
@@ -50,3 +50,29 @@ Method 2 means the database itself is not complete. So if you backup or move the
 
 A file system is a tree-structured database for files. So you already have what you need. But it doesn't allow you to store any metadata other than file names and you might get bad performance when there are too many files in one folder (a folder is a list of file names and inode numbers).  
 Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
+
+## Database glossary
+
+### database 
+A database is an organized collection of data. Usually this is a set of tables, views, procedures, and other objects. It has a name and some kind of location, but it could be distributed over many computers.  
+The term is sometimes short for *database management system* (DBMS) is a computer software application. For example in the question "Which database should I use?".
+
+### database management system (DBMS)
+A DBMS is computer software to manage databases. 
+
+### DBMS
+See [database management system](database-management-system).
+
+### relational algebra
+The theoretical foundation for relational databases. First described by Edgar Frank Codd, inventor of the relational model. 
+
+### result set
+A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
+
+### schema
+The schema is the blueprint of a table. It uses some formal language (usually SQL) to describe the table with its columns.
+
+### tuple
+In a table each row is a tuple. The term is used in relational algebra. 
+
+TODO : table column SQL query SELECT INSERT UPDATE DELETE WHERE JOIN "stored procedure" "injection" view 
