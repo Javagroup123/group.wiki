@@ -80,6 +80,14 @@ try(PreparedStatement ps = conn.prepareStatement() {
 
 In this example the attacker would just set *name* to 'admin" --', which will find the admin account and ignores the password (everything behind -- is just a comment). The example still lacks [hashing](#how-do-i-store-credentials-in-a-database), but at least it's not possible to just inject SQL code. And it's much cleaner code.
 
+## What is *normalization*?
+TODO!  
+for now: https://en.wikipedia.org/wiki/Database_normalization
+
+Beginners usually fail to create normalized databases. SO it's important to learn about this  
+
+keywords: normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd
+
 ## Database glossary
 
 ### catalog
