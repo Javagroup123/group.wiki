@@ -138,6 +138,9 @@ SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no knwon value
 
 Not all columns can be `NULL`. The schema must explicitly state that a column can be `NULL`. But `NULL` can occur in [joins](#join) as well. A `LEFT JOIN` will use `NULL` for all columns of the *right* table, if there's no matching row in it. 
 
+### predicate
+In mathematics, a *predicate* is a function that returns true of false. In SQL it's any [expression](#expression) that yields a Boolean value (TRUE/FALSE). 
+
 ### prepared statement
 A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
 This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-care).
@@ -168,22 +171,13 @@ The schema is the blueprint of a [table](#table). It uses some formal language (
 
 ### SQL 
 SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs](#rdbms) use it. However, they extend the SQL standard by proprietary functionality.    
-While it basically is the formal language used for [relational algebra](#relational-algebra), its keywords are different from those used in relational algebra. 
+While it basically is the formal language used for [relational algebra](#relational-algebra), its keywords are different from those used in [relational algebra](#relational-algebra). 
 
-#### SELECT 
-This defines which columns are to be used, and their order, to create the [rows](#row) of the [result set](#result-set). In [relational algebra](#relational-algebra) this is called *projection*.
-
-#### UPDATE 
-Update [rows](#row) in a [table](#table). This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
-
-#### INSERT
-Add [rows](#row) to a [table](#table). 
-
-#### DELETE
-Remove [rows](#row) from a [table](#table). 
-
-#### WHERE 
-The where-clause is used to define a restriction by giving a predicate. Most queries are applied to a table and so there must be a restriction, so that the rows are filtered [rows](#row) beforehand.  
+* `SELECT` : This defines which columns are to be used, and their order, to create the [rows](#row) of the [result set](#result-set). In [relational algebra](#relational-algebra) this is called *projection*.
+* `UPDATE` : Update [rows](#row) in a [table](#table). This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
+* `INSERT` : Add [rows](#row) to a [table](#table). 
+* `DELETE` : Remove [rows](#row) from a [table](#table). 
+* `WHERE` : The where-[clause](#clause) is used to define a restriction by giving a [predicate](#predicate). Most queries are applied to a table and so there must be a restriction, so that the rows are filtered [rows](#row) beforehand.  
 In [relational algebra](#relational-algebra) this is called *selection*.
 
 ### statement
