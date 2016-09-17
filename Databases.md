@@ -81,17 +81,23 @@ try(PreparedStatement ps = conn.prepareStatement() {
 In this example the attacker would just set *name* to 'admin" --', which will find the admin account and ignores the password (everything behind -- is just a comment). The example still lacks [hashing](#how-do-i-store-credentials-in-a-database), but at least it's not possible to just inject SQL code. And it's much cleaner code.
 
 ## What is *normalization*?
-TODO!  
-for now: https://en.wikipedia.org/wiki/Database_normalization
 
-Beginners usually fail to create normalized databases. SO it's important to learn about this  
+When you design your database you should try to get a clean design. All fields should be atomic and it should not have any redundancies. You also need to define the [keys](#key) for each table. 
 
-keywords: normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd
+Beginners usually fail to create normalized databases. So it's important to learn about this. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary key and alternate keys. 
+
+keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 
 ## Database glossary
 
 ### catalog
 In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS](#dbms) uses its own catalog/database, which contains all objects, such as tables, views etc.
+
+### clause
+Components of [statements](#statement), such as [*WHERE-clause*](#WHERE). Do not confuse with *Santa Claus*.
+
+### column 
+A column (also know as attribute) is one value of a [row](#row). The column is defined in the schema of the table and each row of that table consists of all those columns.  
 
 ### database 
 A database is an organized collection of data. Usually this is a set of tables, views, procedures, and other objects. It has a name and some kind of location, but it could be distributed over many computers.  
@@ -105,15 +111,31 @@ See also: [database](#database), [catalog](#catalog), [RDBMS](#rdbms).
 ### database management system
 See [DBMS](#dbms) and [RDBMS](#rdbms).
 
+### expression 
+Like in programming languages, they produce some value. Often those are scalar values, such as numbers, but in SQL an expression can return a set of rows. A sub-query is an expression that returns a result set, which can be used in another query.
+
 ### Java Database Connectivity
 See [JDBC](#jdbc).
 
 ### JDBC
 *Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
 
+### key
+A key is used to define which [columns](#column) (attributes) of a [table](#table) are required to identify a [row](#row). Of ten you will see tables with a unique column
+
+### null
+In SQL `NULL` is a special value, which does **not represent a null pointer!** It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
+```SQL
+SELECT * FROM mytable WHERE colxy = null; -- this does not work
+SELECT * FROM mytable WHERE colxy IS null; -- finds all that have a value for colxy
+```
+
 ### prepared statement
 A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
 This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-care).
+
+### query
+A query is a [statement](#statement) used to retrieve information from a database. The query returns a [result set](#result-set) with the requested information. So they usually start with [`SELECT`](#SELECT) in [SQL](#SQL).
 
 ### relational 
 A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps. 
@@ -129,6 +151,9 @@ See [RDBMS](#rdbms).
 
 ### result set
 A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
+
+### row
+A *row* is one *tuple* in a set, which can be the data of a [table](#table) or the [result set](#result-set) of a [query](#query). It contains all the values of all [columns](#column). 
 
 ### schema
 The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#sql)) to describe the table with its [columns](#column).
@@ -153,6 +178,12 @@ Remove [rows](#row) from a [table](#table).
 The where-clause is used to define a restriction by giving a predicate. Most queries are applied to a table and so there must be a restriction, so that the rows are filtered [rows](#row) beforehand.  
 In [relational algebra](#relational-algebra) this is called *selection*.
 
+### statement
+From SQL-92:  
+> An SQL-statement is a string of characters that conforms to the format and syntax rules specified in this international standard.
+
+A [query](#query) is a statement that returns a [result set](#result-set).
+
 ### structured query language
 See [SQL](#sql).
 
@@ -160,4 +191,4 @@ See [SQL](#sql).
 In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
 
 
-TODO : table column query "GROUP BY" JOIN "stored procedure" "injection" view procedure 
+> TODO : query "GROUP BY" JOIN "stored procedure" "injection" view procedure 
