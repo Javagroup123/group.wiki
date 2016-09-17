@@ -177,7 +177,7 @@ While it basically is the formal language used for [relational algebra](#relatio
 * `UPDATE` : Update [rows](#row) in a [table](#table). This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
 * `INSERT` : Add [rows](#row) to a [table](#table). 
 * `DELETE` : Remove [rows](#row) from a [table](#table). 
-* `WHERE` : The where-[clause](#clause) is used to define a restriction by giving a [predicate](#predicate). Most queries are applied to a table and so there must be a restriction, so that the rows are filtered [rows](#row) beforehand.  
+* `WHERE` : The where-[clause](#clause) is used to define a restriction by giving a [predicate](#predicate). Most queries are applied to a table and so there must be a restriction, so that the [rows](#row) are filtered  beforehand.  
 In [relational algebra](#relational-algebra) this is called *selection*.
 
 ### statement
