@@ -1,4 +1,5 @@
 # FAQ: Databases
+<!-- TODO : GROUP BY, view, procedure  -->
 
 This FAQ page only answers questions about databases (relational or no-sql). See the [main FAQ page](./FAQ) for other FAQ questions and answers.
 
@@ -120,15 +121,22 @@ See [JDBC](#jdbc).
 ### JDBC
 *Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
 
+### join
+In a relational database you can *join* tables. This is a binary operator (⋈) in relational algebra, and in SQL you just use the keyword `JOIN`. But there are different types of *join*. 
+
+Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the DBMS just puts two tables together. Bit it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
+
 ### key
 A key is used to define which [columns](#column) (attributes) of a [table](#table) are required to identify a [row](#row). Of ten you will see tables with a unique column
 
 ### null
-In SQL `NULL` is a special value, which does **not represent a null pointer!** It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
+In SQL `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
 ```SQL
-SELECT * FROM mytable WHERE colxy = null; -- this does not work
-SELECT * FROM mytable WHERE colxy IS null; -- finds all that have a value for colxy
+SELECT * FROM mytable WHERE colxy = null; -- this does not work! result set is always empty.
+SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no knwon value for colxy
 ```
+
+Not all columns can be `NULL`. The schema must explicitly state that a column can be `NULL`. But `NULL` can occur in [joins](#join) as well. A `LEFT JOIN` will use `NULL` for all columns of the *right* table, if there's no matching row in it. 
 
 ### prepared statement
 A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
@@ -191,4 +199,3 @@ See [SQL](#sql).
 In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
 
 
-> TODO : query "GROUP BY" JOIN "stored procedure" "injection" view procedure 
