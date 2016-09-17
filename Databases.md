@@ -85,7 +85,7 @@ In this example the attacker would just set *name* to 'admin" --', which will fi
 
 When you design your database you should try to get a clean design. All fields should be atomic and it should not have any redundancies. You also need to define the [keys](#key) for each table. 
 
-Beginners usually fail to create normalized databases. So it's important to learn about this. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary key and alternate keys. 
+Beginners usually fail to create normalized databases. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary key and alternate keys. 
 
 keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 
