@@ -129,6 +129,11 @@ Read you text book to learn them all. This topic is often very confusing to begi
 ### key
 A key is used to define which [columns](#column) (attributes) of a [table](#table) are required to identify a [row](#row). Of ten you will see tables with a unique column
 
+### NoSQL
+Any database management system that isn't relational. 
+
+See: [RDBMS](#rdbms)
+
 ### null
 In SQL `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
 ```SQL
