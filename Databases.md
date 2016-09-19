@@ -121,10 +121,13 @@ See [JDBC](#jdbc).
 ### JDBC
 *Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
 
+### JPA
+See [ORM](#orm)
+
 ### join
 In a relational database you can *join* tables. This is a binary operator (⋈) in relational algebra, and in SQL you just use the keyword `JOIN`. But there are different types of *join*. 
 
-Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the DBMS just puts two tables together. Bit it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
+Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the DBMS just puts two tables together. But it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
 
 ### key
 A key is used to define which [columns](#column) (attributes) of a [table](#table) are required to identify a [row](#row). Of ten you will see tables with a unique column
@@ -148,11 +151,13 @@ Not all columns can be `NULL`. The schema must explicitly state that a column ca
 ### ORM
 Object-relational mapping (ORM) technique for converting data from a relational database to objects and vice versa. JPA is a specification, implemented by Hibernate ORM, EclipseLink, and OpenJPA, which allows easy ORM in Java. With JPA you can use annotated Java classes to define your model. The framework will create the database and use it to persist your objects.
 
+Tutorial: https://docs.oracle.com/javaee/7/tutorial/partpersist.htm
+
 ### object-relational mapping
 See [ORM](#orm)
 
 ### predicate
-In mathematics, a *predicate* is a function that returns true of false. In SQL it's any [expression](#expression) that yields a Boolean value (TRUE/FALSE). 
+In mathematics, a *predicate* is a function that returns true of false. In [SQL](#sql) it's any [expression](#expression) that yields a Boolean value (TRUE/FALSE). 
 
 ### prepared statement
 A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
@@ -204,5 +209,3 @@ See [SQL](#sql).
 
 ### tuple
 In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
-
-
