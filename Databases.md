@@ -193,7 +193,7 @@ This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-
 ### query
 [query]: #query
 [queries]: #query
-A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`][SELECT] in [SQL].
+A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#sql) in [SQL].
 
 ### relational 
 [relational]: #relational
