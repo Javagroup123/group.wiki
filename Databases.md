@@ -1,15 +1,17 @@
 # FAQ: Databases
 <!-- TODO : GROUP BY, view, procedure  -->
 
-This FAQ page only answers questions about databases (relational or no-sql). See the [main FAQ page](./FAQ) for other FAQ questions and answers.
+This FAQ page only answers questions about databases (relational or NoSQL). See the [main FAQ page](./FAQ) for other FAQ questions and answers.
 
 ## Which database should I use?
 
-Assuming that you are using Java, you can just use [Java DB](http://www.oracle.com/technetwork/java/javadb/overview/index.html). Or any similar Java-based database, such as HSQLDB. It doesn't need to be installed and is easy to use. You don't need to run a service and users don't need to install anything.
+Assuming that you are using Java, you can just use [Java DB]. Or any similar Java-based database, such as HSQLDB. It doesn't need to be installed and is easy to use. You don't need to run a service and users don't need to install anything.
 
-If you need a [DBMS](#DBMS) that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
+[Java DB]: http://www.oracle.com/technetwork/java/javadb/overview/index.html "Oracle's distribution of Derby database"
 
-If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
+If you need a [DBMS] that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
+
+If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
 
 Once you have decided with [DBMS](#dbms) you're using, you should read the "getting started" guide on the website of the vendor. Here are some examples:
 * http://dev.mysql.com/doc/mysql-getting-started/en/
@@ -23,7 +25,7 @@ Once you have decided with [DBMS](#dbms) you're using, you should read the "gett
 
 If you plan on running your database on a server and the application on the users computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, can connect directly. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
 
-To directly connect to a database from Java you use JDBC in most cases. Read the manual of you database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
+To directly connect to a database from Java you use [JDBC] in most cases. Read the manual of you database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
 
 Official JDBC Tutorial: https://docs.oracle.com/javase/tutorial/jdbc/
 
@@ -49,7 +51,7 @@ https://crackstation.net/hashing-security.htm
 
 There are two approaches (assuming you mean a relational database):
 
-1. Store the image in a column of type BLOB = **b**inary **l**arge **ob**ject.
+1. Store the image in a column of type [BLOB] = **b**inary **l**arge **ob**ject.
 2. Store the image as a separate file in a folder somewhere. In the database have a text column, containing the path and file name of the image.
 
 Method 1 will mean the database size is very large (but no larger than method 2 if you add the folder size) and complete backups/SQL dumps take a long time.
@@ -59,9 +61,9 @@ A file system is a tree-structured database for files. So you already have what 
 Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
 
 ## What is SQL injection and why should I care?
-Attackers can inject code into your [SQL](#sql) [queries](#query), if you do not protect your code against this kind of attack. It might be possible to read secret data or to delete/manipulate existing data. In some cases the attacker can even get admin rights. 
+Attackers can inject code into your [SQL] [queries], if you do not protect your code against this kind of attack. It might be possible to read secret data or to delete/manipulate existing data. In some cases the attacker can even get admin rights. 
 
-It's easy to protect your system from this kind of attack by using [prepared statements](prepared statement). Read a good book on this topic to learn securing your system. An FAQ, like this one here, is not enough to learn this.
+It's easy to protect your system from this kind of attack by using [prepared statements](#prepared-statement). Read a good book on this topic to learn securing your system. An FAQ, like this one here, is not enough to learn this.
 
 ```java
 // Assume we already have a connection to the RDBMS:
@@ -88,65 +90,82 @@ try(PreparedStatement ps = conn.prepareStatement() {
 In this example the attacker would just set *name* to 'admin" --', which will find the admin account and ignores the password (everything behind -- is just a comment). The example still lacks [hashing](#how-do-i-store-credentials-in-a-database), but at least it's not possible to just inject SQL code. And it's much cleaner code.
 
 ## What is *normalization*?
+[normalization]: #normalization
+When you design your database you should try to get a clean design. All columns should be atomic and it should not have any redundancies. You also need to define the [keys] for each [table]. 
 
-When you design your database you should try to get a clean design. All fields should be atomic and it should not have any redundancies. You also need to define the [keys](#key) for each table. 
-
-Beginners usually fail to create normalized databases. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary key and alternate keys. 
+Beginners usually fail to create normalized databases. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary [key] and alternate keys. 
 
 keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 
 ## Database glossary
 
+### BLOB
+[BLOB]: #blob
+A **b**inary **l**arge **ob**ject is used to store binary data into a database. Most columns are text or number values, but some data needs to be stored as binary. 
+
 ### catalog
-In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS](#dbms) uses its own catalog/database, which contains all objects, such as tables, views etc.
+[catalog]: #catalog
+In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS] uses its own catalog/database, which contains all objects, such as tables, views etc.
 
 ### clause
-Components of [statements](#statement), such as [*WHERE-clause*](#WHERE). Do not confuse with *Santa Claus*.
+[clause]: #clause
+Components of [statements], such as [*WHERE-clause*](#WHERE). Do not confuse with *Santa Claus*.
 
 ### column 
-A column (also know as attribute) is one value of a [row](#row). The column is defined in the schema of the table and each row of that table consists of all those columns.  
+[column]: #column 
+[columns]: #column
+A column (also know as attribute) is one value of a [row]. The column is defined in the [schema] of the [table] and each row of that table consists of all those columns.  
 
 ### database 
+[database]: #database
 A database is an organized collection of data. Usually this is a set of tables, views, procedures, and other objects. It has a name and some kind of location, but it could be distributed over many computers.  
 The term is sometimes short for *database management system* (DBMS) is a computer software application. For example in the question "Which database should I use?".  
-See also: [catalog](#catalog), [DBMS](#dbms)
+See also: [catalog], [DBMS]
 
 ###  DBMS
-A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. if it's a [relational](#relational) database, it's called a [RDBMS](#rdbms). 
-See also: [database](#database), [catalog](#catalog), [RDBMS](#rdbms).
+[DBMS]: dbms
+A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. If it's a [relational] database, it's called a [RDBMS](#rdbms).  
+See also: [database], [catalog], [RDBMS].
 
 ### database management system
-See [DBMS](#dbms) and [RDBMS](#rdbms).
+See [DBMS] and [RDBMS].
 
 ### expression 
-Like in programming languages, they produce some value. Often those are scalar values, such as numbers, but in SQL an expression can return a set of rows. A sub-query is an expression that returns a result set, which can be used in another query.
+[expression]: #expression
+[expressions]: #expression
+Like in programming languages, they produce some value. Often those are scalar values, such as numbers, but in [SQL] an expression can return a set of [rows]. A sub-[query] is an expression that returns a [result set], which can be used in another query.
 
 ### Java Database Connectivity
-See [JDBC](#jdbc).
+See [JDBC].
 
 ### JDBC
+[jdbc]: #jdbc
 *Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
 
 ### JPA
+[jpa]: #jpa
 See [ORM](#orm)
 
 ### join
-In a relational database you can *join* tables. This is a binary operator (⋈) in relational algebra, and in SQL you just use the keyword `JOIN`. But there are different types of *join*. 
+In a [relational] database you can *join* [table]s. This is a binary operator (⋈) in [relational algebra], and in [SQL] you just use the keyword `JOIN`. But there are different types of *join*. 
 
-Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the DBMS just puts two tables together. But it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
+Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
 
 ### key
-A key is used to define which [columns](#column) (attributes) of a [table](#table) are required to identify a [row](#row). Of ten you will see tables with a unique column
+[key]: #key
+A key is used to define which [columns] (attributes) of a [table] are required to identify a [row]. Often you will see tables with a single unique column. But a key (even the primary key) could consist of many columns.
 
 ### NoSQL
+[NoSQL]: #nosql
 Any database management system that isn't [relational](#relational) falls under the category *NoSQL*. It can stand for *no SQL* or *not only SQL*. Such a database can store data in a tree structure (XML, JSON) or as a large hash map. 
 
 It is always possible to convert NoSQL database to a relational database. The other way might not be possible, if the NoSQL database doesn't allow all kind of structures. 
 
-See: [RDBMS](#rdbms)
+See: [RDBMS]
 
 ### *NULL*
-In SQL `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
+[null]: #null
+In [SQL] `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
 ```SQL
 SELECT * FROM mytable WHERE colxy = null; -- this does not work! result set is always empty.
 SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no knwon value for colxy
@@ -155,7 +174,8 @@ SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no knwon value
 Not all columns can be `NULL`. The schema must explicitly state that a column can be `NULL`. But `NULL` can occur in [joins](#join) as well. A `LEFT JOIN` will use `NULL` for all columns of the *right* table, if there's no matching row in it. 
 
 ### ORM
-Object-relational mapping (ORM) technique for converting data from a relational database to objects and vice versa. JPA is a specification, implemented by Hibernate ORM, EclipseLink, and OpenJPA, which allows easy ORM in Java. With JPA you can use annotated Java classes to define your model. The framework will create the database and use it to persist your objects.
+[ORM]: #orm
+Object-relational mapping (ORM) technique for converting data from a relational database to objects and vice versa. [JPA] is a specification, implemented by Hibernate ORM, EclipseLink, and OpenJPA, which allows easy ORM in Java. With JPA you can use annotated Java classes to define your model. The framework will create the database and use it to persist your objects.
 
 Tutorial: https://docs.oracle.com/javaee/7/tutorial/partpersist.htm
 
@@ -163,55 +183,70 @@ Tutorial: https://docs.oracle.com/javaee/7/tutorial/partpersist.htm
 See [ORM](#orm)
 
 ### predicate
-In mathematics, a *predicate* is a function that returns true of false. In [SQL](#sql) it's any [expression](#expression) that yields a Boolean value (TRUE/FALSE). 
+In mathematics, a *predicate* is a function that returns true of false. In [SQL] it's any [expression] that yields a Boolean value (TRUE/FALSE). 
 
 ### prepared statement
+[prepared statement]: #prepared-statement
 A prepared statement is a query that is prepared (i.e. compiled and ready to execute), but some values are not yet set. You can set them as parameters and then execute the query. Then you can reuse it with different values.   
 This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-care).
 
 ### query
-A query is a [statement](#statement) used to retrieve information from a database. The query returns a [result set](#result-set) with the requested information. So they usually start with [`SELECT`](#SELECT) in [SQL](#SQL).
+[query]: #query
+[queries]: #query
+A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#select) in [SQL].
 
 ### relational 
-A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps. 
+[relational]: #relational
+A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps.   
+See: [relational algebra]
 
 ### relational algebra
-*Relational algebra* is the theoretical foundation for relational databases. First described by Edgar Frank Codd, inventor of the relational model. 
+[relational algebra]: #relational-algebra
+*Relational algebra* is the theoretical foundation for [relational] databases. First described by Edgar Frank Codd, inventor of the relational model. 
 
 ###  RDBMS
-A [DBMS](#dbms) that manages [relational](#relational) databases.
+[RDBMS] #rdbms
+A [DBMS] that manages [relational] databases.
 
 ### relational database management system
 See [RDBMS](#rdbms).
 
 ### result set
+[result set]: #result-set
 A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
 
 ### row
-A *row* is one *tuple* in a set, which can be the data of a [table](#table) or the [result set](#result-set) of a [query](#query). It contains all the values of all [columns](#column). 
+[row]: #row
+[rows]: #row
+A *row* is one *[tuple]* in a set, which can be the data of a [table] or the [result set] of a [query]. It contains all the values of all [columns]. 
 
 ### schema
 The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#sql)) to describe the table with its [columns](#column).
 
 ### SQL 
-SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs](#rdbms) use it. However, they extend the SQL standard by proprietary functionality.    
-While it basically is the formal language used for [relational algebra](#relational-algebra), its keywords are different from those used in [relational algebra](#relational-algebra). 
+[sql]: #sql
+SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs] use it. However, they extend the SQL standard by proprietary functionality.    
+While it basically is the formal language used for [relational algebra], its keywords are different from those used in [relational algebra](#relational-algebra). 
 
-* `SELECT` : This defines which columns are to be used, and their order, to create the [rows](#row) of the [result set](#result-set). In [relational algebra](#relational-algebra) this is called *projection*.
-* `UPDATE` : Update [rows](#row) in a [table](#table). This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
-* `INSERT` : Add [rows](#row) to a [table](#table). 
-* `DELETE` : Remove [rows](#row) from a [table](#table). 
-* `WHERE` : The where-[clause](#clause) is used to define a restriction by giving a [predicate](#predicate). Most queries are applied to a table and so there must be a restriction, so that the [rows](#row) are filtered  beforehand.  
-In [relational algebra](#relational-algebra) this is called *selection*.
+* `SELECT` : This defines which columns are to be used, and their order, to create the [rows] of the [result set]. In [relational algebra] this is called *projection*.
+* `UPDATE` : Update [rows] in a [table]. This can alter one or more columns of one or more rows (or even zero rows if none match the criteria). But it can not add or remove existing rows.
+* `INSERT` : Add [rows] to a [table]. 
+* `DELETE` : Remove [rows] from a [table]. 
+* `WHERE` : The where-[clause] is used to define a restriction by giving a [predicate]. Most queries are applied to a table and so there must be a restriction, so that the [rows] are filtered  beforehand.  
+In [relational algebra] this is called *selection*.
 
 ### statement
+[statement]: #statement
+[statements]: #statement
 From SQL-92:  
 > An SQL-statement is a string of characters that conforms to the format and syntax rules specified in this international standard.
 
-A [query](#query) is a statement that returns a [result set](#result-set).
+A [query] is a statement that returns a [result set].
 
 ### structured query language
 See [SQL](#sql).
 
-### tuple
-In a [table](#table) each [row](#row) is a tuple. The term is used in [relational algebra](#relational-algebra). 
+### tuple 
+[tuple]: #tuple
+[tuples]: #tuple
+In a [table](#table) each [row] is a tuple. The term is used in [relational algebra](#relational-algebra). 
