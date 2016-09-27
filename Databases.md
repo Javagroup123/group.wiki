@@ -168,7 +168,7 @@ See: [RDBMS]
 In [SQL] `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
 ```SQL
 SELECT * FROM mytable WHERE colxy = null; -- this does not work! result set is always empty.
-SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no knwon value for colxy
+SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no known value for colxy
 ```
 
 Not all columns can be `NULL`. The schema must explicitly state that a column can be `NULL`. But `NULL` can occur in [joins](#join) as well. A `LEFT JOIN` will use `NULL` for all columns of the *right* table, if there's no matching row in it. 
@@ -244,9 +244,9 @@ From SQL-92:
 A [query] is a statement that returns a [result set].
 
 ### structured query language
-See [SQL](#sql).
+See [SQL].
 
 ### tuple 
 [tuple]: #tuple
 [tuples]: #tuple
-In a [table](#table) each [row] is a tuple. The term is used in [relational algebra](#relational-algebra). 
+In a [table] each [row] is a tuple. The term is used in [relational algebra]. 
