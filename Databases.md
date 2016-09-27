@@ -193,7 +193,7 @@ This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-
 ### query
 [query]: #query
 [queries]: #query
-A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#select) in [SQL].
+A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`][SELECT] in [SQL].
 
 ### relational 
 [relational]: #relational
@@ -213,6 +213,7 @@ See [RDBMS](#rdbms).
 
 ### result set
 [result set]: #result-set
+[result sets]: #result-set
 A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
 
 ### row
@@ -221,10 +222,17 @@ A set of rows. In practice it's actually in a certain order and in SQL the rows 
 A *row* is one *[tuple]* in a set, which can be the data of a [table] or the [result set] of a [query]. It contains all the values of all [columns]. 
 
 ### schema
+[schema]: #schema
+[schemata]: #schema
+[schemas]: #schema
 The schema is the blueprint of a [table](#table). It uses some formal language (usually [SQL](#sql)) to describe the table with its [columns](#column).
 
 ### SQL 
 [sql]: #sql
+[UPDATE]: #sql
+[INSERT]: #sql
+[DELETE]: #sql
+[WHERE]: #sql
 SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs] use it. However, they extend the SQL standard by proprietary functionality.    
 While it basically is the formal language used for [relational algebra], its keywords are different from those used in [relational algebra](#relational-algebra). 
 
