@@ -254,7 +254,12 @@ A [query] is a statement that returns a [result set].
 ### structured query language
 See [SQL].
 
+### table
+[table]: #table
+[tables]: #table
+A table is a collection of related data, consisting of [columns] and [rows]. Usually a table is inside a [catalog]. Most tables are persisted on a local disk, but it is usually possible to create a table *in memory*, which is only temporary. A [schema] is used to describe and create a table.
+
 ### tuple 
 [tuple]: #tuple
 [tuples]: #tuple
-In a [table] each [row] is a tuple. The term is used in [relational algebra]. 
+In a [table] and in a [result set] each [row] is a tuple. The term is used in [relational algebra]. 
