@@ -177,6 +177,14 @@ try(Foo foo = new Foo()) {
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
 
+## What are requirements?
+
+People often confuse requirements with features or technical details or architectural design decisions.
+A requirement is a documented need. It's something that your finished system is *required* to do. 
+Requirements come from *stakeholders* (in school projects your teacher is the stakeholder). Stakeholders usually don't know what requirements are, that's why you need to ask "[why](https://en.wikipedia.org/wiki/5_Whys)?" a lot. Ask "why?" until you have a requirement. Then find solutions on your own. You are here to find solutions, not the stakeholders. They are here to give you requirements, but you are also here to ask "why" until you have them and then prioritise them and estimate time needed to fulfil. 
+
+Requirements engineering is very important for programmers. As a programmer you need to be able to create a system that does exactly what the stakeholder wants or you won't get paid. For your success this is more important than clean code or best use of algorithms. For success you still have to do it *right*, but it's more important to do the *right thing*. Bugs can be fixed, but if your design is not based on the requirements you'd have to start from scratch. Your clients will not give you a second chance.
+
 ## Questions on strings.
 
 We answer them here: [Strings in Java](./Strings-in-Java)
