@@ -1,6 +1,6 @@
-Java and JavaScript are not related at all. The name may suggest that JavaScript is based in Java, but it is not. There are much more differences than similarities.
+Java and JavaScript are not related at all. The name may suggest that JavaScript is based on Java, but it is not. There are much more differences than similarities.
 
-They are about as much related as German and English. Those are both _West Germanic Languages_ and are both influenced by Latin. But someone who only knows English won’t understand a German text and vice versa.  
+They are about as much related as German and English. Those are both _West Germanic Languages_ and are both influenced by Latin. But someone who only knows English won’t understand something written in German and vice versa.  
 Java and JavaScript are both influenced by C++ (about as much as German/English are influenced by Latin). Still they are completely different languages.
 
 ### Examples:
