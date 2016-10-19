@@ -48,6 +48,12 @@ Then there are websites with _how tos_. You can't learn programming from such a 
 Some renowned institutes have free online courses: [MIT](http://ocw.mit.edu/courses/intro-programming/), [NPTEL](https://www.youtube.com/channel/UC640y4UvDAlya_WOj5U4pfA), [Stanford](https://lagunita.stanford.edu/courses/), etc.  
 But note some institutions, such as durgasoft, are known for poor quality and misinformation.
 
+## On being up-to-date
+
+Each Java version has new features. You should have a book that at least covers "Java 5" (JRE 1.5). Then you can learn the new features of Java 6, 7, 8, and so on. You don't need to learn *lambdas* right form the beginning, so this should work just fine. Books released before September 2004 are probably too old to learn modern Java. They do not cover enums, varargs, generics, and annotations. 
+
+This is different for other technologies. It doesn't make much sense to learn HTML4 and CSS2 now. With MDN, Jenkov, vogella and w3schools you can just learn HTML5 and CSS3. Instead of learning JavaScript you can  learn TypeScript, which is already where ECMASCript 6 is heading, with class based OOP, arrow functions, constants, and block scoped variables. 
+
 ## Core Java Books [Java SE] :
 
 * Effective Java 2nd Edition, Joshua Bloch
