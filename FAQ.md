@@ -155,7 +155,7 @@ Here's an example:
 		UnaryOperator<Double> f2 = twice(f);
 		System.out.println(f2.apply(4096d));
 	}
-
+	/** Creates a new function which applies <i>f</i> twice to its operand. */
 	static <A> UnaryOperator<A> twice(UnaryOperator<A> f) {
 		return (x) -> f.apply(f.apply(x));
 	}
@@ -163,7 +163,7 @@ Here's an example:
 
 ## Should I use finalize?
 
-No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Block for more information:
+No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Bloch for more information:
 https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
 
 In most cases you should instead use `try-with-resource`. For that you implement `AutoCloseable` and then use it like this:  
