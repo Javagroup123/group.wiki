@@ -25,9 +25,9 @@ Once you have decided which [DBMS](#dbms) you're using, you should read the "get
 
 ## How can I connect to my database?
 
-If you plan on running your database on a server and the application on the users computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, can connect directly. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
+If you plan on running your database on a server and the application on the users computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, you can connect directly. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
 
-To directly connect to a database from Java you use [JDBC] in most cases. Read the manual of you database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
+To directly connect to a database from Java you use [JDBC] in most cases. Read the manual of your database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
 
 Official JDBC Tutorial: https://docs.oracle.com/javase/tutorial/jdbc/
 
@@ -42,7 +42,7 @@ That doesn't mean that it's not an option to store salted hash values of passwor
 * Do it yourself, knowing that it might not be secure
 
 ### How do I hash passwords?
-First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better.
+First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better. The same goes for all other outdated, insecure hashing algorithms, especially those you wrote yourself.
 
 It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
 It would be too much to explain all this in a simple FAQ, so we simply link to the following site.   
