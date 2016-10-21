@@ -107,7 +107,7 @@ A **b**inary **l**arge **ob**ject is used to store binary data into a database. 
 
 ### catalog
 [catalog]: #catalog
-In JDBC this is the name of a set of tables and other objects. Usually this is called a *database*. Often each application that connects to a [DMBS] uses its own catalog/database, which contains all objects, such as tables, views etc.
+In JDBC this is the name of a set of tables and other objects. Usually this is called a *database*. Often each application that connects to a [DBMS] uses its own catalog/database, which contains all objects, such as tables, views etc.
 
 ### clause
 [clause]: #clause
@@ -157,7 +157,7 @@ See [ORM](#orm)
 ### join
 In a [relational] database you can *join* [table]s. This is a binary operator (⋈) in [relational algebra], and in [SQL] you just use the keyword `JOIN`. But there are different types of *join*. 
 
-Read your text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets of rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
+Read your text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets of rows). The formal definition is that of all possible pairs of rows, the ones that match the given [predicate] will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
 
 ### key
 [key]: #key
@@ -192,6 +192,7 @@ Tutorial: https://docs.oracle.com/javaee/7/tutorial/partpersist.htm
 See [ORM](#orm)
 
 ### predicate
+[predicate]: #predicate
 In mathematics, a *predicate* is a function that returns true of false. In [SQL] it's any [expression] that yields a Boolean value (TRUE/FALSE). 
 
 ### prepared statement
@@ -221,7 +222,7 @@ See: [relational algebra]
 The tables in a database have relationships. That could be *one-to-many* (1:n) using a simply [foreign key] or *many-to-many* (n:m) using an *associative table*.  
 
 ###  RDBMS
-[RDBMS] #rdbms
+[RDBMS]: #rdbms
 A [DBMS] that manages [relational] databases.
 
 ### relational database management system
@@ -249,7 +250,7 @@ The schema is the blueprint of a [table](#table). It uses some formal language (
 [INSERT]: #sql
 [DELETE]: #sql
 [WHERE]: #sql
-SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSs] use it. However, they extend the SQL standard by proprietary functionality.    
+SQL stands for *Structured Query Language*. It's not an open standard, but you can use it for free since most [RDBMSes](#RDBMS) use it. However, they extend the SQL standard by proprietary functionality.    
 While it basically is the formal language used for [relational algebra], its keywords are different from those used in [relational algebra](#relational-algebra). 
 
 * `SELECT` : This defines which columns are to be used, and their order, to create the [rows] of the [result set]. In [relational algebra] this is called *projection*.
