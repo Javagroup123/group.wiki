@@ -95,7 +95,7 @@ In this example the attacker would just set *name* to 'admin" --', which will fi
 [normalization]: #normalization
 When you design your database you should try to get a clean design. All columns should be atomic and it should not have any redundancies. You also need to define the [keys] for each [table]. 
 
-Beginners usually fail to create normalized databases. Read you text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary [key] and alternate keys. 
+Beginners usually fail to create normalized databases. Read your text book for more on this. It will teach you to remove all redundancies and you can learn how to analyse tables to find the best candidate for your primary [key] and alternate keys. 
 
 keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 
@@ -107,7 +107,7 @@ A **b**inary **l**arge **ob**ject is used to store binary data into a database. 
 
 ### catalog
 [catalog]: #catalog
-In JDBC this is the name of a set of tables. Usually this is called a *database*. Often each application that connects to a [DMBS] uses its own catalog/database, which contains all objects, such as tables, views etc.
+In JDBC this is the name of a set of tables and other objects. Usually this is called a *database*. Often each application that connects to a [DMBS] uses its own catalog/database, which contains all objects, such as tables, views etc.
 
 ### clause
 [clause]: #clause
@@ -126,7 +126,7 @@ See also: [catalog], [DBMS]
 
 ###  DBMS
 [DBMS]: dbms
-A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. If it's a [relational] database, it's called a [RDBMS](#rdbms).  
+A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. If it's a [relational] database, it's called a [RDBMS].  
 See also: [database], [catalog], [RDBMS].
 
 ### database management system
@@ -137,12 +137,18 @@ See [DBMS] and [RDBMS].
 [expressions]: #expression
 Like in programming languages, they produce some value. Often those are scalar values, such as numbers, but in [SQL] an expression can return a set of [rows]. A sub-[query] is an expression that returns a [result set], which can be used in another query.
 
+### foreign key
+[foreign key]: #foreign-key
+A foreign key is an attribute, or set of attributes, within one
+[table] that references some unique key of another table. Usually it's the primary key of the referenced table, but it could be any candidate key (minimal superkey). This is used to model a one-to-many [relationship], where the referencing table can hold many rows that are linked to a single row in the referenced table. 
+
 ### Java Database Connectivity
 See [JDBC].
 
 ### JDBC
 [jdbc]: #jdbc
-*Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another. 
+*Java Database Connectivity* (JDBC) is an application programming interface (API) to access databases from Java. With JDBC it's easy to switch from one DBMS to another.  
+Here's the official tutorial: http://docs.oracle.com/javase/tutorial/jdbc/
 
 ### JPA
 [jpa]: #jpa
@@ -151,12 +157,12 @@ See [ORM](#orm)
 ### join
 In a [relational] database you can *join* [table]s. This is a binary operator (⋈) in [relational algebra], and in [SQL] you just use the keyword `JOIN`. But there are different types of *join*. 
 
-Read you text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets or rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
+Read your text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets of rows). The formal definition is that of all possible pairs of rows, the ones that match the given predicate will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
 
 ### key
 [key]: #key
 [keys]: #key
-A key is used to define which [columns] (attributes) of a [table] are required to identify a [row]. Often you will see tables with a single unique column. But a key (even the primary key) could consist of many columns.
+A key is used to define which [columns] (attributes) of a [table] are required to identify a [row]. Often you will see tables with a single unique column (id). But a key (even the primary key) could consist of many columns.
 
 ### NoSQL
 [NoSQL]: #nosql
@@ -198,6 +204,9 @@ This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-
 [queries]: #query
 A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#sql) in [SQL].
 
+### relation
+It's defined as a set of [tuples] in academic works on [relational] databases. So it's just a fancy word for a [table]. 
+
 ### relational 
 [relational]: #relational
 A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps.   
@@ -206,6 +215,10 @@ See: [relational algebra]
 ### relational algebra
 [relational algebra]: #relational-algebra
 *Relational algebra* is the theoretical foundation for [relational] databases. First described by Edgar Frank Codd, inventor of the relational model. 
+
+### relationship
+[relationship]: #relationship
+The tables in a database have relationships. That could be *one-to-many* (1:n) using a simply [foreign key] or *many-to-many* (n:m) using an *associative table*.  
 
 ###  RDBMS
 [RDBMS] #rdbms
