@@ -155,6 +155,7 @@ Read you text book to learn them all. This topic is often very confusing to begi
 
 ### key
 [key]: #key
+[keys]: #key
 A key is used to define which [columns] (attributes) of a [table] are required to identify a [row]. Often you will see tables with a single unique column. But a key (even the primary key) could consist of many columns.
 
 ### NoSQL
