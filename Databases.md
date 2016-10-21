@@ -155,6 +155,7 @@ Here's the official tutorial: http://docs.oracle.com/javase/tutorial/jdbc/
 See [ORM](#orm)
 
 ### join
+[join]: #join
 In a [relational] database you can *join* [table]s. This is a binary operator (⋈) in [relational algebra], and in [SQL] you just use the keyword `JOIN`. But there are different types of *join*. 
 
 Read your text book to learn them all. This topic is often very confusing to beginners. You might want to read up on set theory and its operators first. It looks like the [DBMS] just puts two tables together. But it's really an operation on the elements of the tables (Which are sets of rows). The formal definition is that of all possible pairs of rows, the ones that match the given [predicate] will be put into the result set. That's why the DBMS must know many tricks for optimization, so that it doesn't actually have to match each row of one table with each row of the second. This would almost always take way too long. 
@@ -193,7 +194,7 @@ See [ORM](#orm)
 
 ### predicate
 [predicate]: #predicate
-In mathematics, a *predicate* is a function that returns true of false. In [SQL] it's any [expression] that yields a Boolean value (TRUE/FALSE). 
+In mathematics, a *predicate* is a function that returns true of false. In [SQL] it's any [expression] that can be used to filter rows ([WHERE]) or for a [JOIN] clause. When writing predicates you should be aware that *[null]* is different in SQL than it is in Java.
 
 ### prepared statement
 [prepared statement]: #prepared-statement
