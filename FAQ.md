@@ -68,6 +68,16 @@ It's an old document, but it will give you an idea on what Java code should look
 And we have out own example code here:  
 https://github.com/Javagroup123/group/blob/master/code/style/NameOfType.java
 
+## How can I deploy my application?
+
+Oracle explains deployment here:
+http://docs.oracle.com/javase/tutorial/deployment/
+
+This sill mentions [*applets*, which are dead](#how-does-outdated-technology-work). So skip that!  
+*Webstart* only makes sense if you want to share it online with many people.  
+What you probably need is "**Deploying Self-Contained Applications**", so read that.  
+And maybe ["Jar to Exe"](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe) helps you understand deployment a bit better.
+ 
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
 
