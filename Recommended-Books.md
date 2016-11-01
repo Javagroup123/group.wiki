@@ -112,7 +112,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * JavaFX 8: Introduction by Example, Carl Dea et al., Apress
 * Compilers: Principles, Techniques, and Tools ("Dragon Book"), Alfred Aho et al.
 * [Refactoring, Martin Fowler](http://martinfowler.com/books/refactoring.html)
-* Security Engineering, Ross Anderson
+* [Security Engineering](https://www.cl.cam.ac.uk/~rja14/book.html), Ross Anderson
 * [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/) 🐘
 
 ## Database Design and (no)SQL :
