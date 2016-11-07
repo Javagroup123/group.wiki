@@ -76,7 +76,7 @@ http://docs.oracle.com/javase/tutorial/deployment/
 This sill mentions [*applets*, which are dead](#how-does-outdated-technology-work). So skip that!  
 *Webstart* only makes sense if you want to share it online with many people.  
 What you probably need is "**Deploying Self-Contained Applications**", so read that.  
-And maybe ["Jar to Exe"](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe) helps you understand deployment a bit better.
+And maybe ["Jar to Exe"](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe) helps you understand deployment a bit better. To distribute it you simply publish it on a web server (which should support HTTPS) so users can download the file.
  
 ## How can I convert a Jar to Exe?
 See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
