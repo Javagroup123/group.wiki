@@ -117,6 +117,18 @@ We can't pick a topic for you. But here is a quick guide, so you can pick your o
 4. Google final year project ideas.
 5. What are you interested in? Economics? Finance? Commerce? Physics? Electronics? Video games? Computer science? Robots? Knitting? Do a project about what you are interested in (and know something about).
 
+## Where can I find source code?
+
+Just install the JDK and look at the code of the JRE. But note that this code is highly optimized. Usually there is less focus on performance and more on readability. 
+
+At first you should look at *library* code. This code can just be used in any project and is easy to understand, while *frameworks* provide interfaces and annotations and are hard understand for beginners. 
+
+There are many sites with open source projects:
+* https://github.com/
+* https://sourceforge.net/
+* https://about.gitlab.com/
+* http://savannah.gnu.org/
+
 ## Real world vs. real time
 
 ### What is *real time*?
@@ -134,7 +146,7 @@ Unless you actually need something done in real time, it's something else you're
 
 First off: it's not the same as *real time* (see above).  
 The *real world* is everything that isn't just hypothetical or virtual. Anything that exists in reality.
-For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a programm will always halt is only theoretical - it doesn't exist in the real world.
+For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a programm will always halt is only theoretical - [it doesn't exist in the real world](https://en.wikipedia.org/wiki/Halting_problem). 
 
 *Real-world* (with a hyphen) is the same as *real world*.
 
