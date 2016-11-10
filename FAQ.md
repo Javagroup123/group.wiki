@@ -38,7 +38,7 @@ Or show us what ideas you have already, so we can comment on that. State your go
 If you already could do it you wouldn't have to ask. See above.
 
 ## Does anyone know about _XYZ_?
-We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Lern how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
+We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
 
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
