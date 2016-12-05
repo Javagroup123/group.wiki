@@ -147,13 +147,14 @@ It defines how a single character is encoded in a text file. For any character s
 
 The character 'A' is 65 in many charsets (see above) and that's `100 0001` in binary, so that's how it is encoded in US-ASCII. UTF-16 would store this as `0000 0000 0100 0001` while UTF-8 would store it as `0100 0001`. In this case it's just filled with zeroes so it's 16 or 8 bits, respectively. In both cases the character uses exactly one *code unit*. But a symbol such as [`𝄞` (*G Clef*)](http://www.fileformat.info/info/unicode/char/1d11e/index.htm) needs more than one unit:  
 
+* ASCII : *not available*
 * UTF-16BE : `1101 1000 0011 0100 | 1101 1101 0001 1110` (two units)
 * UTF-16LE : `0011 0100 1101 1000 | 0001 1110 1101 1101` (two units)
 * UTF-8  : `1111 0000 | 1001 1101 | 1000 0100 | 1001 1110` (four units)
 
 To understand how this is done you need to read the specifications of UTF-16 / UTF-8. UTF-16 supports BE and LE format (see next question). 
 
-## What is endianness?
+## What is *endianness*?
 
 *Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 255 (unsigned) or -127 to 128 (signed). UTF-16 (see below) needs two bytes per code unit (=16 bits). So there are two possible byte orders of UTF-16. To know which it is you can use a *byte order mark* (see next).
 
