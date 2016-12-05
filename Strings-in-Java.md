@@ -13,7 +13,7 @@ Use `Integer.parseInt(String)` or `Double.parseDouble(String)`. The equivalent m
 
 ## How to convert a number to a String?
 
-There's `Integer.toString(int)` and `Integer.toString(double)`. `Long` and `Float` also have such a method.
+There's `Integer.toString(int)` and `Integer.toString(double)`. `Long` and `Float` also have one such a method each.
 
 ## How to convert an object to a String?
 
@@ -120,7 +120,7 @@ In Java a `String` represents a sequence of *code units* in the UTF-16 format (a
 It's in the JDK. Install it:  
 http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-Then simply open `java/lang/String.java` from `srz.zip`. 
+Then simply open `java/lang/String.java` from `src.zip`. 
 
 ## What is a *character*?
 
