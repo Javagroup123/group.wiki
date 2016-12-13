@@ -31,7 +31,7 @@ And you can use a _method reference_ (see below):
 
 The tricky part is that you always have to assign it to a variable. Since parameters of methods are variables, you can just pass it directly to a method. The compiler will usually recognize the interface that is needed. It simply looks at the type of that variable and looks for a single abstract method in that type. Then it compiles the lambda expression as a method with the same signature. 
 
-The types of the arguments are usually not required. If there's exactly one argument, you don't need the brackets around it. Zero-arg lambdas need to use `() -> <...>`. And if the implementation is just one expression you don't need those brackets and not even the `return` keyword.
+The types of the arguments are usually not required. If there's exactly one argument, you don't need the brackets around it. Zero-arg lambdas need to use `() -> ...`. And if the implementation is just one expression you don't need those brackets and not even the `return` keyword.
 
 Here are some examples:
 
