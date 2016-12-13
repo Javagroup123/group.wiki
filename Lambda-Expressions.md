@@ -131,7 +131,7 @@ A method reference is a reference to a method or constructor. The name is somewh
 IntFunction<Foo[]> f = Foo[]::new;
 ```
 
-But usually you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter form.
+But usually you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation.
 
 ## Stream API
 Since Java 8 we can use streams to work with collections. Sometimes it's easy to just alter some collection directly. But sometimes it's better to use the Stream API to work with the data without altering the underlying collection. 
@@ -150,5 +150,5 @@ https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html
 * http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Lambda-QuickStart/index.html
 * To learn functional programming you should learn a functional language, such as Haskell.  
 * Lambdas in Haskell: http://learnyouahaskell.com/higher-order-functions#lambdas
-* Does Java have functions? https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions
+* Question: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
 * Tutorial & Reference by Angelika Langer: http://www.angelikalanger.com/Lambdas/Lambdas.html
