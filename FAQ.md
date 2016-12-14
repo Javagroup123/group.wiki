@@ -160,6 +160,8 @@ No and yes. On a language level it only has methods and constructors. So methods
 
 However, if you define a type called `Function` then any instance of it is a *function*. And since Java 8 we even have a predefined interface called `java.util.function.Function<T, R>`, which models a function. 
 
+See also: [Lambda Expressions](./Lambda-Expressions)
+
 The term comes from mathematics and is defined as follows:
 
 > A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a) ∈ B*. 
@@ -229,6 +231,11 @@ https://docs.oracle.com/javase/tutorial/java/generics/
 
 You will probably still have many questions and so we simply link to the best FAQ by the best expert on that topic:  
 http://www.angelikalanger.com/GenericsFAQ/JavaGenericsFAQ.html
+
+## Questions on lambda expressions.
+
+They are available since Java 8 and we have a FAQ about them:  
+https://github.com/Javagroup123/group/wiki/Lambda-Expressions
 
 ## Questions on regular expressions.
 
