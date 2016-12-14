@@ -190,7 +190,7 @@ You should not use `null` in functional programming. Instead you can use `Option
 
 * Official tutorial:  https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
 * http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Lambda-QuickStart/index.html
-* To learn functional programming you should learn a functional language, such as Haskell.  
+* To learn functional programming you should learn a functional language, such as [Haskell](https://www.haskell.org/) or [Clojure](https://clojure.org/).  
 * Lambdas in Haskell: http://learnyouahaskell.com/higher-order-functions#lambdas
 * Question: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
 * Tutorial & Reference by Angelika Langer: http://www.angelikalanger.com/Lambdas/Lambdas.html
