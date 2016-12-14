@@ -169,7 +169,7 @@ The term comes from mathematics and is defined as follows:
 
 A static method can also be a function if it is static, has a parameter, is not void, and has no side effects. All methods in `java.lang.Math` are functions. 
 
-And you can use a method references on them, which allows you to use high level functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
+And you can use a method references on them, which allows you to use higher-order functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
 
 Here's an example:
 
