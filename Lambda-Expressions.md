@@ -113,8 +113,11 @@ public interface MySingleAbstractMethod {
 ```
 
 ### What does _functional_ mean?
+Usually it means that it is a function. And that's something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
 
-Usually it means that it is a function. And that's something that takes some input, returns some output and has no *side effects* (see below). However, a lambda in Java can have side effects, because Java isn't a functional language. It's up to you to make sure your lambdas have no side effects, or be very clear about it in your documentation. And even if you have side effects, you must use the annotation called `@FunctionalInterface`. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects.
+> A function is a relation that uniquely associates members of one set with members of another set. <small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
+
+However, a lambda in Java can have side effects, and you can use a void method, because Java isn't a functional language. It's up to you to make sure your lambdas have no side effects, or be very clear about it in your documentation. And even if you have side effects, you must use the annotation called `@FunctionalInterface`. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects.
 
 ### What are _side effects_?
 You have a side effect when calling a method alters any state that is visible from outside of that method. So a method is side effect free if only local variables are used and only methods that are also side effect free are called. Most methods in `java.lang.Math`, such as `sin`, are free of side effects. Setters usually have exactly one side effect, because they alter the value of one property of a Java Bean. Constructors usually have no side effects, because they only alter the sate of an object that has not yet been seen by any other method or constructor. Side effects of constructors have always been a bad idea, since in OOP no other code should see a partially constructed object.  
@@ -143,6 +146,45 @@ Very often you pass lambda expressions or method references to a stream. Those s
 The API documentation for Streams can be found here:  
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html
 
+## Miscellaneous
+
+### Immutable types.
+You should learn how to use immutable types in Java, if you want to use lambdas. See here:
+https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html
+
+### Idempotence.
+An operation is idempotent if for the same input you always get the same output. So it can be applied multiple times without side effects and always producing the same result. Examples in Java: `Math::sin`, `+`, `!`, `String::toLowerCase`. 
+
+### Tuples
+Java does not provide tuples. You must use some library.
+
+### Currying and partial application.
+
+#### Currying
+This is rarely used in in Java. See here:
+* https://wiki.haskell.org/Currying
+* http://learnyouahaskell.com/higher-order-functions
+
+#### Partial application.
+You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. 
+#### Example code.
+```java
+// Addition in curried form:
+IntFunction<IntUnaryOperator> f = a -> b -> a+b;
+// Apply 1 to get "increment by one":
+IntUnaryOperator inc = f.apply(1);
+// Using partially applied function:
+System.out.println(inc.applyAsInt(41)); // output: 42
+```
+
+### Recursion.
+Recursion in lambdas is not really supported in Java. It's much easier to use a named recursive method and then use a method reference to it. Just put your recursive code into a static method and then use a reference (i.e. `Type::method`) instead of a lambda.
+
+### Null and Optional.
+You should not use `null` in functional programming. Instead you can use `Optional`. `Null` can not be chained, while `Optional` can. See here:  
+* https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
+* http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html
+
 ## Further reading:
 [Further reading]:#further-reading
 
@@ -152,3 +194,4 @@ https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html
 * Lambdas in Haskell: http://learnyouahaskell.com/higher-order-functions#lambdas
 * Question: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
 * Tutorial & Reference by Angelika Langer: http://www.angelikalanger.com/Lambdas/Lambdas.html
+* [Why a Consumer is not a Function.](https://humanoidreadable.wordpress.com/2014/08/02/consumerfunction/)
