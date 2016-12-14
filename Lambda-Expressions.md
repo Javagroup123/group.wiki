@@ -59,25 +59,30 @@ Function<Foo, Bar> λ = (foo) -> new Bar(foo);
 ```
 
 ### What is a _closure_?
-
-In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that defined in an enclosing scope:
+[closures]: #what-is-a-closure
+In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that defined are in an enclosing scope:
 ```java
 final long i = System.nanoTime();
 Runnable r = () -> System.out.println(i);
-r.run(); // prints value if 'i' 
+r.run(); // prints value of 'i' 
+```
+Here you get the same value each time you run `r`, because `nanoTime` was only called once. it's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
+```java
+Runnable r = () -> System.out.println(System.nanoTime());
+r.run(); // prints current time
 ```
 
 ### What is the difference to an anonymous class?
-An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes.
+An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes with only one method.
 
 Anonymous classes can have many methods and they can have a (nonstatic) initialization block. Lambdas implement only one method.
 
-Anonymous classes can implement any abstract type (abstract class or interface). A lambda can only implement an interface with exactly one abstract method.
+Anonymous classes can implement any abstract type (abstract class or interface). A lambda can only implement an interface with exactly one abstract method (i.e. a _functional interface_, see next question).
 
-Both anonymous classes and lambdas have no name. This can make it hard to debug your code, since the stack trace will be filled with instances of nameless types. 
+Both anonymous classes and lambda expressions have no name. This can make it hard to debug your code, since the stack trace will be filled with instances of nameless types. 
 
 ## What's a functional interface? 
-That's the name they gave the interfaces that have a single abstract method and are used as types for lambda expressions. 
+That's the name they gave the interfaces that have a *single abstract method* and are used as types for lambda expressions and method references. 
 
 The JDK already provides several functional interfaces in the package `java.util.function`. Check them out here:  
 https://docs.oracle.com/javase/8/docs/api/java/util/function/package-summary.html
@@ -117,7 +122,7 @@ Usually it means that it is a function. And that's something that takes some inp
 
 > A function is a relation that uniquely associates members of one set with members of another set. <small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
 
-However, a lambda in Java can have side effects, and you can use a void method, because Java isn't a functional language. It's up to you to make sure your lambdas have no side effects, or be very clear about it in your documentation. And even if you have side effects, you must use the annotation called `@FunctionalInterface`. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects.
+However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects, or be very clear about it in your documentation. And even if you have side effects, you must use the annotation called `@FunctionalInterface`. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects.
 
 ### What are _side effects_?
 You have a side effect when calling a method alters any state that is visible from outside of that method. So a method is side effect free if only local variables are used and only methods that are also side effect free are called. Most methods in `java.lang.Math`, such as `sin`, are free of side effects. Setters usually have exactly one side effect, because they alter the value of one property of a Java Bean. Constructors usually have no side effects, because they only alter the sate of an object that has not yet been seen by any other method or constructor. Side effects of constructors have always been a bad idea, since in OOP no other code should see a partially constructed object.  
@@ -129,7 +134,7 @@ https://docs.oracle.com/javase/tutorial/collections/streams/reduction.html
 
 ## What is a method reference?
 
-A method reference is a reference to a method or constructor. The name is somewhat misleading, because a constructor is not a method. But when it comes to lambda expressions, there's no difference. That means you can even assign the constructor of an array (e.g. `new Foo[5]`) to a variable typed `IntFunction<Foo[]>`:
+A method reference is a reference to a method or constructor. The name is somewhat misleading, because a constructor is not a method (the JLS says so). But when it comes to lambda expressions, there's no difference. That means you can even assign the constructor of an array (as in `new Foo[5]`) to a variable typed `IntFunction<Foo[]>`:
 ```java
 IntFunction<Foo[]> f = Foo[]::new;
 ```
@@ -137,7 +142,9 @@ IntFunction<Foo[]> f = Foo[]::new;
 But usually you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation.
 
 ## Stream API
-Since Java 8 we can use streams to work with collections. Sometimes it's easy to just alter some collection directly. But sometimes it's better to use the Stream API to work with the data without altering the underlying collection. 
+Since Java 8 we can use streams to work with collections. Sometimes it's easy to just alter some collection directly. But in some situations it's better to use the Stream API to work with the data without altering the underlying collection. 
+
+One difference to iterators is that you can process the elements in parallel. Streams use `Spliterator`, which can split the elements into smaller chunks, for more efficient processing. 
 
 Streams allow you to apply functions to a collection. You can use a `Predicate` to filter a stream. You can use a `Function` to map the elements to other objects. And once the stream is ready you can apply some `Consumer` to all elements or you *collect* all elements into a new collection.
 
@@ -164,6 +171,7 @@ Java does not provide tuples. You must use some library.
 This is rarely used in in Java. See here:
 * https://wiki.haskell.org/Currying
 * http://learnyouahaskell.com/higher-order-functions
+You do not really need currying in Java since you can define any amount of arguments (e.g. BiFunction has two arguments) and all lambdas are [closures]. 
 
 #### Partial application.
 You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. 
