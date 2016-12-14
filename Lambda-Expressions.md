@@ -60,7 +60,7 @@ Function<Foo, Bar> λ = (foo) -> new Bar(foo);
 
 ### What is a _closure_?
 [closures]: #what-is-a-closure
-In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that are defined are in an enclosing scope:
+In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that are defined in an enclosing scope:
 ```java
 final long i = System.nanoTime();
 Runnable r = () -> System.out.println(i);
