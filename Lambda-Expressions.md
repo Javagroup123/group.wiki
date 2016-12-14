@@ -60,7 +60,7 @@ Function<Foo, Bar> λ = (foo) -> new Bar(foo);
 
 ### What is a _closure_?
 [closures]: #what-is-a-closure
-In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that defined are in an enclosing scope:
+In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that are defined are in an enclosing scope:
 ```java
 final long i = System.nanoTime();
 Runnable r = () -> System.out.println(i);
@@ -75,7 +75,7 @@ r.run(); // prints current time
 ### What is the difference to an anonymous class?
 An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes with only one method.
 
-Anonymous classes can have many methods and they can have a (nonstatic) initialization block. Lambdas implement only one method.
+Anonymous classes can have many methods and they can have a (nonstatic) initialization block. Lambdas implement only one method and are not initialized.
 
 Anonymous classes can implement any abstract type (abstract class or interface). A lambda can only implement an interface with exactly one abstract method (i.e. a _functional interface_, see next question).
 
@@ -118,11 +118,12 @@ public interface MySingleAbstractMethod {
 ```
 
 ### What does _functional_ mean?
-Usually it means that it is a function. And that's something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
+Usually it means that it is a function. So functions are functional. But Java doesn't really have function on a language level. (cf: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions))  
+A function something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
 
 > A function is a relation that uniquely associates members of one set with members of another set. <small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
 
-However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects, or be very clear about it in your documentation. And even if you have side effects, you must use the annotation called `@FunctionalInterface`. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects.
+However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some functional type you must very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
 
 ### What are _side effects_?
 You have a side effect when calling a method alters any state that is visible from outside of that method. So a method is side effect free if only local variables are used and only methods that are also side effect free are called. Most methods in `java.lang.Math`, such as `sin`, are free of side effects. Setters usually have exactly one side effect, because they alter the value of one property of a Java Bean. Constructors usually have no side effects, because they only alter the sate of an object that has not yet been seen by any other method or constructor. Side effects of constructors have always been a bad idea, since in OOP no other code should see a partially constructed object.  
