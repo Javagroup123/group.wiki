@@ -40,7 +40,7 @@ Here are some examples:
 BinaryOperator<String> concat = (String a, String b) -> {
 	return a + b;
 };
-// High level:
+// reverse arguments (higher order):
 UnaryOperator<BinaryOperator<String>> reverse = f -> (x,y) -> f.apply(y,x);
 // Single argument:
 IntFunction<String> i2s = i -> Integer.toString(i); 
