@@ -121,9 +121,12 @@ public interface MySingleAbstractMethod {
 Usually it means that it is a function. So functions are functional. But Java doesn't really have function on a language level. (cf: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions))  
 A function something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
 
-> A function is a relation that uniquely associates members of one set with members of another set. <small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
+> A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a)* ∈ *B*.<small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
 
 However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some functional type you must very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
+
+### Pure and impure functions.
+A function with side effects or varying results (e.g. `System::nanoTime`) can also be called _an impure function_. Those that are _purely functional_ are _pure functions_.
 
 ### What are _side effects_?
 You have a side effect when calling a method alters any state that is visible from outside of that method. So a method is side effect free if only local variables are used and only methods that are also side effect free are called. Most methods in `java.lang.Math`, such as `sin`, are free of side effects. Setters usually have exactly one side effect, because they alter the value of one property of a Java Bean. Constructors usually have no side effects, because they only alter the sate of an object that has not yet been seen by any other method or constructor. Side effects of constructors have always been a bad idea, since in OOP no other code should see a partially constructed object.  
@@ -172,8 +175,30 @@ Java does not provide tuples. You must use some library.
 This is rarely used in in Java. See here:
 * https://wiki.haskell.org/Currying
 * http://learnyouahaskell.com/higher-order-functions
-You do not really need currying in Java since you can define any amount of arguments (e.g. BiFunction has two arguments) and all lambdas are [closures]. 
+You do not really need currying in Java since you can define any amount of arguments (e.g. BiFunction has two arguments) and all lambdas are [closures]. However, the curried form is the one that allows *partial application* (see below).
 
+`BiFunction` and `BinaryOperator` are not curried. But you can curry them like this:
+```java
+IntBinaryOperator sum = Integer::sum; // = (a, b) -> a + b;
+IntFunction<IntUnaryOperator> c1 = a -> b -> sum.applyAsInt(a, b);
+System.out.println(c1.apply(1).applyAsInt(2)); // 3
+
+BinaryOperator<String> concat = String::concat; // = (a, b) -> a + b;
+Function<String, UnaryOperator<String>> c2 = a -> b -> concat.apply(a, b);
+System.out.println(c2.apply("Hello ").apply("World")); // "Hello World"
+````
+
+More generally:
+```java
+public static <A, B, C> Function<A, Function<B, C>> curry(BiFunction<A, B, C> f) {
+  return a -> b -> f.apply(a, b);
+}
+public static void main(final String[] args) {
+  BiFunction<String, String, String> concat = String::concat; // = (a, b) -> a + b;
+  Function<String, Function<String, String>> c3 = curry(concat);
+  System.out.println(c3.apply("Hello ").apply("World")); // "Hello World"
+}
+````
 #### Partial application.
 You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. 
 #### Example code.
