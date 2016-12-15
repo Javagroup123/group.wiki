@@ -167,7 +167,7 @@ https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html
 An operation is idempotent if for the same input you always get the same output. So it can be applied multiple times without side effects and always producing the same result. Examples in Java: `Math::sin`, `+`, `!`, `String::toLowerCase`. 
 
 ### Tuples
-Java does not provide tuples. You must use some library.
+Java does not provide tuples. Just use plain old java objects. Instead you can use some library, such as http://www.javatuples.org/.
 
 ### Currying and partial application.
 
@@ -199,6 +199,10 @@ public static void main(final String[] args) {
   System.out.println(c3.apply("Hello ").apply("World")); // "Hello World"
 }
 ````
+You can inline both expressions, so this line runs just fine and does the exact same:
+```java
+System.out.println(curry(String::concat).apply("Hello ").apply("World"));
+```
 #### Partial application.
 You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. 
 #### Example code.
