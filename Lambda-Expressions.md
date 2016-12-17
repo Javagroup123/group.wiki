@@ -226,11 +226,16 @@ You should not use `null` in functional programming. Instead you can use `Option
 ## Further reading:
 [Further reading]:#further-reading
 
-* Official tutorial:  https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html
-* http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Lambda-QuickStart/index.html
+* oracle.com
+  * [Official tutorial](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+  * [Quick Start](http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/Lambda-QuickStart/index.html)
+  * Getting Started: [Part 1](https://community.oracle.com/docs/DOC-1003597); [Part 2](https://community.oracle.com/docs/DOC-1006954)
 * Book: [Java SE 8 for the Really Impatient](http://www.horstmann.com/java8/index.html)
 * To learn functional programming you should learn a functional language, such as [Haskell](https://www.haskell.org/) or [Clojure](https://clojure.org/).  
 * Lambdas in Haskell: http://learnyouahaskell.com/higher-order-functions#lambdas
-* Question: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
-* Tutorial & Reference by Angelika Langer: http://www.angelikalanger.com/Lambdas/Lambdas.html
-* [Why a Consumer is not a Function.](https://humanoidreadable.wordpress.com/2014/08/02/consumerfunction/)
+* Angelika Langer:  
+  * [Tutorial & Reference](http://www.angelikalanger.com/Lambdas/Lambdas.html)
+  * [Video Lecture](https://www.infoq.com/presentations/java-8-lambda-streams)
+* Further questions: 
+  * [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
+  * [Why is a `Consumer<T>` not a `Function<T, Void>`?](https://humanoidreadable.wordpress.com/2014/08/02/consumerfunction/)
