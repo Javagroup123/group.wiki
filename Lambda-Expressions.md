@@ -10,10 +10,10 @@ See [further reading] at the bottom.
 
 ## What is a lambda expression?
 
-They are used in lambda calculus and often just called "lambda". In Java it is special notation to implement an interface that has only one single abstract method (see below). Such interfaces can be defined like a regular interface, but only one method can be abstract.  
+They are used in lambda calculus and often just called "lambda". In Java it is a special notation to implement an interface that has only one single abstract method (see below). Such an interface can be defined like a regular interface, but only one method can be abstract.  
 So the lambda expression implements only one method and by that also implements the interface itself. The interface has a name and the single abstract method also has a name, but the lambda expressions implementing the type are all anonymous. 
 
-Lambda expressions are supported in Java since Java 8, but an anonymous class can do the same. Lambdas are just shorter and easier to write. Semantically they are very similar. 
+Lambda expressions are supported in Java since Java 8 (released 2014), but an anonymous class can do the same. Lambdas are just shorter and easier to write. Semantically they are very similar. 
 
 ### What is the syntax of a lambda?
 
@@ -40,17 +40,21 @@ Here are some examples:
 BinaryOperator<String> concat = (String a, String b) -> {
 	return a + b;
 };
-// reverse arguments (higher order):
+// reverse arguments (higher order), single return expression:
 UnaryOperator<BinaryOperator<String>> reverse = f -> (x,y) -> f.apply(y,x);
-// Single argument:
+// single argument and single return exression:
 IntFunction<String> i2s = i -> Integer.toString(i); 
+// single argument and single statement (void):
+Consumer<Object> println = o -> System.out.println(o);
 // method reference:
 UnaryOperator<String> toLower = String::toLowerCase;
 
 // usage:
-String s = reverse.apply(concat).apply(i2s.apply(123), toLower.apply("X"));
-// Result: 123x
+println.accept(reverse.apply(concat).apply(i2s.apply(123), toLower.apply("X")));
+// output: x123
 ```
+
+There is no way to shorten the method invocation. This might change in a later version of Java, so you could simply write `println("Hello")`, but in Java 8 you get an Error: `"The method println(String) is undefined"`.
 
 ### What is λ?
 It's a greek letter and called "lambda". So It's just an other symbol for "lambda". In Java you can actually use it as an identifier if you use UTF:
@@ -62,14 +66,18 @@ Function<Foo, Bar> λ = (foo) -> new Bar(foo);
 [closures]: #what-is-a-closure
 In Java all lambda expressions are closures, because Java allows you to use final (or effectively final) variables that are defined in an enclosing scope:
 ```java
-final long i = System.nanoTime();
-Runnable r = () -> System.out.println(i);
-r.run(); // prints value of 'i' 
+{ // beginning of a block scope
+  final long i = System.nanoTime();
+  Runnable r = () -> System.out.println(i);
+  r.run(); // prints value of 'i' 
+} // end of the block scope
 ```
 Here you get the same value each time you run `r`, because `nanoTime` was only called once. it's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
 ```java
-Runnable r = () -> System.out.println(System.nanoTime());
-r.run(); // prints current time
+{
+  Runnable r = () -> System.out.println(System.nanoTime());
+  r.run(); // prints current time
+}
 ```
 
 ### What is the difference to an anonymous class?
