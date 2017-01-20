@@ -167,7 +167,7 @@ The term comes from mathematics and is defined as follows:
 > A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a) ∈ B*. 
 (http://mathworld.wolfram.com/Function.html)
 
-A static method can also be a function if it is static, has a parameter, is not void, and has no side effects. All methods in `java.lang.Math` are functions. 
+A static method can also be a function if it is static, has a parameter, is not void, and has no side effects. All methods in `java.lang.Math`, except for `random()`, are functions. 
 
 And you can use a method references on them, which allows you to use higher-order functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
 
