@@ -101,6 +101,10 @@ keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 
 ## Database glossary
 
+### associative table
+A [table] used for many-to-many [relations]. Each row in the associative table models a relation between one [row] of *table A* and one row of *table B*. Such a table usually only has three [columns]: `(id, keyA, keyB)`  
+Examples are: `user ↔ role;` `actor ↔ film;` `author ↔ book;` 
+
 ### BLOB
 [BLOB]: #blob
 A **b**inary **l**arge **ob**ject is used to store binary data into a database. Most columns are text or number values, but some data needs to be stored as binary. 
@@ -204,9 +208,10 @@ This also helps against [SQL injection](#what-is-sql-injection-and-why-should-i-
 ### query
 [query]: #query
 [queries]: #query
-A query is a [statement]used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#sql) in [SQL].
+A query is a [statement] used to retrieve information from a database. The query returns a [result set] with the requested information. So they usually start with [`SELECT`](#sql) in [SQL].
 
 ### relation
+[relations]: #relation
 It's defined as a set of [tuples] in academic works on [relational] databases. So it's just a fancy word for a [table]. 
 
 ### relational 
@@ -220,7 +225,7 @@ See: [relational algebra]
 
 ### relationship
 [relationship]: #relationship
-The tables in a database have relationships. That could be *one-to-many* (1:n) using a simply [foreign key] or *many-to-many* (n:m) using an *associative table*.  
+The tables in a database have relationships. That could be *one-to-many* (1:n) using a [foreign key] or *many-to-many* (n:m) using an *[associative table]*.  
 
 ###  RDBMS
 [RDBMS]: #rdbms
@@ -232,7 +237,7 @@ See [RDBMS](#rdbms).
 ### result set
 [result set]: #result-set
 [result sets]: #result-set
-A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a query that has a result (i.e. SELECT). You then iterate over the *set* to get all rows.
+A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a [query] that has a result (i.e. [SELECT]). You then iterate over the *set* to get all rows.
 
 ### row
 [row]: #row
