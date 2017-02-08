@@ -102,6 +102,8 @@ keywords: *normal form, 1NF, 2NF, 3NF, normalisation, Edgar F. Codd*
 ## Database glossary
 
 ### associative table
+[associative table]: #associative-table
+[associative]: #associative-table
 A [table] used for many-to-many [relations]. Each row in the associative table models a relation between one [row] of *table A* and one row of *table B*. Such a table usually only has three [columns]: `(id, keyA, keyB)`  
 Examples are: `user ↔ role;` `actor ↔ film;` `author ↔ book;` 
 
@@ -217,7 +219,7 @@ It's defined as a set of [tuples] in academic works on [relational] databases. S
 ### relational 
 [relational]: #relational
 A database that manages rows (tuples) of data and their relations. All you have is a set of tables, which are sets of tuples. Other databases use other structures. A file system for example uses a tree structure. Other database systems just manage huge hash maps.   
-See: [relational algebra]
+See: [relational algebra], [associative table]
 
 ### relational algebra
 [relational algebra]: #relational-algebra
