@@ -254,3 +254,19 @@ Here are some more useful links on *regexps*:
 * http://regex101.com – Interactive Online Regex Tester
 * http://regexcrossword.com – Fantastic World of nerdy Regex Fun
 * http://www.regular-expressions.info – The Premier website about Regular Expressions
+
+
+## How do I prevent my Java code from being decompiled
+
+The simple answer is : You can't do it, you can make the task harder , but there is always ways to figure it out.
+You need to rethink the design and logic and see if your code is really worth protecting. If there is proprietary business logic and data, you can consider patenting it. Or you can ship your code with an iron clad EULA. Speak to a lawyer on that, as different countries will have different laws.
+
+How to make the job harder.  Points 1,2 is recommended while 3,4 are not. 
+
+1. SAAS : Instead of providing the code on the system, provide it as a service. You host the software on your own system and provide a GUI (Web/Web Start/Rest Endpoints etc) to access it.
+
+2. Code Obfuscation ( https://en.wikipedia.org/wiki/Obfuscation_(software) ) : You can use some tools like Proguard/Zelix etc. to obfuscure your code.
+
+3. Encrypted Jar : Encrypt your jar and then use a custom class loader that does the decryption at runtime. This process is not recommended as the code won't work on all JVM's.
+
+4. Native AOT Compiler : Use something like Excelsior JET ( https://www.excelsiorjet.com/ ) that will compile your Java Code as a native binary.
