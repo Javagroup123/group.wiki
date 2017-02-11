@@ -21,6 +21,17 @@ No! But we answer your questions, as long as you follow the [rules](./Rules).
 ## How should I post code?
 See here: [How To Paste Source Code](./How-To-Paste-Source-Code)
 
+## My question is not answered here.
+
+It's not the goal of this FAQ to be a complete list with all possible questions and answers.   
+Here's what you can do:  
+* Read your **text book** (see our [recommended rooks](./Recommended-Books))
+* Try the [**Really Big Index**](https://docs.oracle.com/javase/tutorial/reallybigindex.html)
+* **Search** the web (e.g. on Google) for an answer, but stay off crappy online tutorials.
+* **Ask** in our group, but abides by the given [**rules**](./Rules).
+
+All of this isn't that hard to do. But learning takes time and effort. 
+
 ## Can we create a WhatsApp group?
 No! Never use WhatsApp with strangers! Such a group on WhatsApp would be used by criminals to attack other users. They would see your phone number and they can lure you to malicious websites. 
 
