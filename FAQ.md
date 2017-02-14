@@ -49,7 +49,7 @@ Or show us what ideas you have already, so we can comment on that. State your go
 If you already could do it you wouldn't have to ask. See above.
 
 ## Does anyone know about _XYZ_?
-We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](https://github.com/claudemartin/Javagroup123/wiki/How-To-Post-Questions).
+We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](./How-To-Post-Questions).
 
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
@@ -59,7 +59,7 @@ We often get questions about outdated technologies. Sometimes because schools st
 Don't get held back at learning the more relevant new technologies. Here are the new alternatives to those that are dead, old or just out of fashion:
 
 * Swing → [JavaFX](http://www.oracle.com/technetwork/java/javase/overview/javafx-overview-2158620.html)
-* Applets → [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) and [JavaScript](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
+* Applets → [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5) and [JavaScript](./Java-≠-JavaScript)
 * JSP → [JSF](http://www.oracle.com/technetwork/java/javaee/javaserverfaces-139869.html)
 * RMI → [Web Services](https://docs.oracle.com/javaee/7/tutorial/partwebsvcs.htm#BNAYK) (SOAP or REST) / Actors ([Akka](http://akka.io))
 * J2EE → [Java EE](http://www.oracle.com/technetwork/java/javaee/overview/index.html)
@@ -84,25 +84,25 @@ https://github.com/Javagroup123/group/blob/master/code/style/NameOfType.java
 Oracle explains deployment here:
 http://docs.oracle.com/javase/tutorial/deployment/
 
-This sill mentions [*applets*, which are dead](#how-does-outdated-technology-work). So skip that!  
+This still mentions [*applets*, which are dead](#how-does-outdated-technology-work). So skip that!  
 *Webstart* only makes sense if you want to share it online with many people.  
 What you probably need is "**Deploying Self-Contained Applications**", so read that.  
-And maybe ["Jar to Exe"](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe) helps you understand deployment a bit better. To distribute it you simply publish it on a web server (which should support HTTPS) so users can download the file.
+And maybe ["Jar to Exe"](./Jar-to-Exe) helps you understand deployment a bit better. To distribute it you simply publish it on a web server (which should support HTTPS) so users can download the file.
  
 ## How can I convert a Jar to Exe?
-See here: [Jar to Exe](https://github.com/claudemartin/Javagroup123/wiki/Jar-to-Exe)
+See here: [Jar to Exe](./Jar-to-Exe)
 
 ## Is Java the same as JavaScript?
-No! See: [Java ≠ JavaScript](https://github.com/claudemartin/Javagroup123/wiki/Java-≠-JavaScript)
+No! See: [Java ≠ JavaScript](./Java-≠-JavaScript)
 
 ## What books/websites can you recommend?
-See here: [Recommended Books](https://github.com/claudemartin/Javagroup123/wiki/Recommended-Books)
+See here: [Recommended Books](./Recommended-Books)
 
 ## Which is the best IDE?
-See here: [IDEs for Java](https://github.com/claudemartin/Javagroup123/wiki/IDEs-for-Java)
+See here: [IDEs for Java](./IDEs-for-Java)
 
 ## How can I debug my code?
-Check the output in the command line interface. You might get compiler errors if the code can't be compiled. Or runtime exceptions if something goes wrong when the program is running. [You can try to print a stack trace](https://github.com/claudemartin/Javagroup123/wiki/Stack-Trace).  
+Check the output in the command line interface. You might get compiler errors if the code can't be compiled. Or runtime exceptions if something goes wrong when the program is running. [You can try to print a stack trace](./Stack-Trace).  
 Your text book should explain in more detail how you can track down bugs and how to handle exceptions. Or just check out the official tutorial: https://docs.oracle.com/javase/tutorial/essential/exceptions/
 
 ## How long does it take to learn Java?
@@ -157,7 +157,7 @@ Unless you actually need something done in real time, it's something else you're
 
 First off: it's not the same as *real time* (see above).  
 The *real world* is everything that isn't just hypothetical or virtual. Anything that exists in reality.
-For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a programm will always halt is only theoretical - [it doesn't exist in the real world](https://en.wikipedia.org/wiki/Halting_problem). 
+For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a program will always halt is only theoretical - [it doesn't exist in the real world](https://en.wikipedia.org/wiki/Halting_problem). 
 
 *Real-world* (with a hyphen) is the same as *real world*.
 
@@ -167,7 +167,7 @@ Your text book explains them all. And there is a great tutorial by Oracle on [Ob
 
 ## Does Java have functions?
 
-No and yes. On a language level it only has methods and constructors. So methods (such as setters and getters) should always be called methods, not functions. 
+No and yes. On a language level it only has *methods* and *constructors*. So methods (such as setters and getters) should always be called methods, not functions. 
 
 However, if you define a type called `Function` then any instance of it is a *function*. And since Java 8 we even have a predefined interface called `java.util.function.Function<T, R>`, which models a function. 
 
