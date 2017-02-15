@@ -239,7 +239,7 @@ See [RDBMS](#rdbms).
 ### result set
 [result set]: #result-set
 [result sets]: #result-set
-A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a [query] that has a result (i.e. [SELECT]). You then iterate over the *set* to get all rows.
+A set of rows. In practice it's actually in a certain order and in SQL the rows do not even need to be unique, so it's really a list, not a set. You get a result set when you execute a [query] that has a result (i.e. [`SELECT`](#sql)). You then iterate over the *set* to get all rows.
 
 ### row
 [row]: #row
