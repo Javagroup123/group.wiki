@@ -117,7 +117,7 @@ In JDBC this is the name of a set of tables and other objects. Usually this is c
 
 ### clause
 [clause]: #clause
-Components of [statements], such as [*WHERE-clause*](#WHERE). Do not confuse with *Santa Claus*.
+Components of [statements], such as [*WHERE-clause*](#sql). Do not confuse with *Santa Claus*.
 
 ### column 
 [column]: #column 
@@ -181,7 +181,7 @@ See: [RDBMS]
 
 ### *NULL*
 [null]: #null
-In [SQL] `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `FALSE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
+In [SQL] `NULL` is a special value, which does **not** represent a null pointer! It's rather an indication that the value is not there (*missing, unknown*). That's why `NULL` compared with `NULL` is `NULL`, which is not `TRUE`. So you need to use `x IS NULL` or `x IS NOT NULL` instead. Example:
 ```SQL
 SELECT * FROM mytable WHERE colxy = null; -- this does not work! result set is always empty.
 SELECT * FROM mytable WHERE colxy IS null; -- finds all that have no known value for colxy
