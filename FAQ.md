@@ -116,8 +116,33 @@ And you will want to know more than just one language. You should have some know
 
 More on this: The next question and [this article](https://dzone.com/articles/the-technical-skills-you-need-to-have-as-a-softwar).
 
+## Which is better: *X* or *Y*?
+
+(DRAFT:) We often get this question. Sometimes about languages (e.g. Java vs Python) and sometimes about different [IDEs](IDEs-for-Java) (e.g. Eclipse vs IntelliJ) or other software. 
+
+Ask yourself these questions instead: 
+* Which is better: Spanish or Chinese? 
+* Which is better: A hammer of a screw driver? 
+
+Chinese isn't always better, just because there are more speakers worldwide than Spanish, English and Arabic speakers together. In the field of computer science you are probably better off learning English.  
+A screw driver is not the right tool to put in nails. No matter how much you think your screw driver is a [*golden hammer*](https://en.wikipedia.org/wiki/Law_of_the_instrument).  
+Once you understand this, you should see how useless the question is. It won't actually get you anywhere. 
+
+To be a good programmer you should learn many languages and tools. Learn Java, Python, Haskell, C++, Swift, etc. You don't need to learn every language. It's probably safe to say that you don't need COBOL. But even this could be useful to learn more about the history of programming languages and have a better understanding of programming languages in general. 
+
+Some things to remember:
+* Languages have **no speed**. So Java is not *faster* or *slower* than any other language. Just like Russian isn't faster than German. Or ask yourself how many meters per second faster Java could be.
+* Nearly all programming languages are **Turing-complete**. So your favourite language isn't more powerful than any other language. 
+* **Metrics**, such as *lines of code*, are always linked to other properties, such as *readability*. Too many lines for a simple task is bad when there's much "boilerplate code*. But short code that is hard to read is also not optimal. In theory you could design a language that only needs a single keyword to program a banking system. But then you'd just have a language with a keyword for every conceivable software. That's not what we need. Java has about 50 keywords. Some have more some have fewer. 
+* There are always **flaws in every language**. As soon as the specifications are finished everyone is a little wiser and there are things that could have been designed better. The name `NullPointerException` is quite silly for a language without pointers. But you can find such gaffes in every language. 
+* Those who claim that some language is better than others usually just lack experience and don't know the fields in which the other languages would be better suited. Someone who has never seen a screw would not understand the purpose of a screw driver. They simply need to broaden their horizons.
+
+Read the next answer als well.
+
 ## Which is the most important language to learn?
 It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
+
+Read the previous answer als well.
 
 ## What topic should I pick for my final project?
 We can't pick a topic for you. But here is a quick guide, so you can pick your own topic:
