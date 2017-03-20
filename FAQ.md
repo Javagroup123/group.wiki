@@ -310,13 +310,13 @@ How to make the job harder.  Points 1,2 is recommended while 3,4 are not.
 
 ## How do I get started with web development
 
-Web development includes HTML, CSS, JavaScript/ECMAScript, CSS, CSS Libraries (Bootstrap, Foundation etc), JavaScript Libraries and Frameworks (jQuery, React, Angular etc)
+Web development includes HTML, CSS, JavaScript/ECMAScript, CSS, CSS Libraries (Bootstrap, Foundation etc), JavaScript Libraries and Frameworks (jQuery, React, Angular etc).
 
 You should not learn any of these without understanding the basics first. The basics include: 
 
-1. HTTP
-2. Browsers (e.g. Chrome)
-3. TCP/IP
+1. TCP/IP
+2. HTTP
+3. Browsers (e.g. Chrome)
 4. HTML
 5. CSS
 6. JavaScript
@@ -325,4 +325,6 @@ You should not learn any of these without understanding the basics first. The ba
 
 [W3Schools](https://www.w3schools.com) is a great starting point to learn all of these. However its scope is limited to get you started. But note that W3*Schools* is not [W3C](https://www.w3.org/). [MDN](https://developer.mozilla.org/en-US/) is a more comprehensive tutorial that covers most of the aspects of the Web Development basics. There are more resources to help you learn in depth (as below).
 
-See also: [Recommended Books > Web Development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development)
+See also: 
+* [Recommended Books > Web Development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development)
+* [Java ≠ JavaScript](./Java-≠-JavaScript)
