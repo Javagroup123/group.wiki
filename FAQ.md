@@ -306,3 +306,20 @@ How to make the job harder.  Points 1,2 is recommended while 3,4 are not.
 3. Encrypted Jar : Encrypt your jar and then use a custom class loader that does the decryption at runtime. This process is not recommended as the code won't work on all JVM's.
 
 4. Native AOT Compiler : Use something like Excelsior JET ( https://www.excelsiorjet.com/ ) that will compile your Java Code as a native binary.
+
+
+## I want to start learning web development (That includes HTML,CSS,JavaScript,jQuery,Angular,React etc etc.
+
+You cannot learn any of these without understanding the basics first. The basics include : 
+
+
+1. HTTP
+2. Browser (Espicially Chrome)
+3. HTML
+4. CSS
+5. JavaScript
+6. Ajax
+7. Developer Tools (Especially Chrome Dev Tools
+
+There are some recommended books and tutorials in the order mentioned along with more resources here
+( [https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development) )
