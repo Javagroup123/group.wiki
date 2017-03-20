@@ -323,7 +323,7 @@ You should not learn any of these without understanding the basics first. The ba
 7. Ajax
 8. Developer Tools (e.g. Chrome Dev Tools)
 
-[W3Schools](https://www.w3schools.com) is a great starting point to learn all of these. However its scope is limited to get you started. But note that W3*Schools* is not [W3C](https://www.w3.org/). [MDN](https://developer.mozilla.org/en-US/) is a more comprehensive tutorial that covers most of the aspects of the Web Development basics. There are more resources to help you learn in depth (as below).
+[W3Schools](https://www.w3schools.com) is a great starting point to learn all of these. However its scope is limited to get you started. But note that W3*Schools* is not [W3C](https://www.w3.org/). The World Wide Web Consortium (W3C) is the standards organization for the World Wide Web. They write the specifications for most web technologies. [MDN](https://developer.mozilla.org/en-US/) is a more comprehensive tutorial that covers most of the aspects of the Web Development basics. There are more resources to help you learn in depth (as below).
 
 See also: 
 * [Recommended Books > Web Development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development)
