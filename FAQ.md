@@ -118,7 +118,7 @@ More on this: The next question and [this article](https://dzone.com/articles/th
 
 ## Which is better: *X* or *Y*?
 
-(DRAFT:) We often get this question. Sometimes about languages (e.g. Java vs Python) and sometimes about different [IDEs](IDEs-for-Java) (e.g. Eclipse vs IntelliJ) or other software. 
+We often get this question. Sometimes about languages (e.g. Java vs Python) and sometimes about different [IDEs](IDEs-for-Java) (e.g. Eclipse vs IntelliJ) or other software. 
 
 Ask yourself these questions instead: 
 * Which is better: Spanish or Chinese? 
@@ -308,20 +308,21 @@ How to make the job harder.  Points 1,2 is recommended while 3,4 are not.
 4. Native AOT Compiler : Use something like Excelsior JET ( https://www.excelsiorjet.com/ ) that will compile your Java Code as a native binary.
 
 
-## How do I get Started with Web Development
+## How do I get started with web development
 
-Web development includes HTML,CSS,JavaScript,CSS Libraries(Bootstrap,Foundation etc), JavaScript Libraries(jQuery, React,Angular etc)
+Web development includes HTML, CSS, JavaScript/ECMAScript, CSS, CSS Libraries (Bootstrap, Foundation etc), JavaScript Libraries and Frameworks (jQuery, React, Angular etc)
 
-You shouldnot learn any of these without understanding the basics first. The basics include : 
+You should not learn any of these without understanding the basics first. The basics include: 
 
 1. HTTP
-2. Browser (Especially Chrome)
-3. HTML
-4. CSS
-5. JavaScript
-6. Ajax
-7. Developer Tools (Especially Chrome Dev Tools
+2. Browsers (e.g. Chrome)
+3. TCP/IP
+4. HTML
+5. CSS
+6. JavaScript
+7. Ajax
+8. Developer Tools (e.g. Chrome Dev Tools)
 
-[W3Schools](https://www.w3schools.com)  is a great starting point to learn all of these. However its scope is limited to get you started. [MDN](https://developer.mozilla.org/en-US/) is a more comprehensive tutorial that covers most of the aspects of the Web Development basics. There are more resources to help you learn in depth (as below).
+[W3Schools](https://www.w3schools.com) is a great starting point to learn all of these. However its scope is limited to get you started. But note that W3*Schools* is not [W3C](https://www.w3.org/). [MDN](https://developer.mozilla.org/en-US/) is a more comprehensive tutorial that covers most of the aspects of the Web Development basics. There are more resources to help you learn in depth (as below).
 
-( [https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development) )
+See also: [Recommended Books > Web Development](https://github.com/Javagroup123/group/wiki/Recommended-Books#web-development)
