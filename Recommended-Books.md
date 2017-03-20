@@ -124,15 +124,11 @@ This is different for other technologies. It doesn't make much sense to learn HT
 
 ## Web Development
 
-[https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
-[https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
-
-[https://www.w3schools.com/html/default.asp](https://www.w3schools.com/html/default.asp)
-
-[https://www.w3schools.com/css/default.asp](https://www.w3schools.com/css/default.asp)
-
-[https://www.w3schools.com/js/default.asp](https://www.w3schools.com/js/default.asp)
-
-[https://www.w3schools.com/js/js_ajax_intro.asp](https://www.w3schools.com/js/js_ajax_intro.asp)
-
-[https://developer.chrome.com/devtools](https://developer.chrome.com/devtools)
+* [Wikipedia > Hypertext_Transfer_Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+* [ How Browsers Work (html5rocks.com)](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
+* w3schools.com:
+  * [HTML](https://www.w3schools.com/html/default.asp)
+  * [CSS](https://www.w3schools.com/css/default.asp)
+  * [JavaScript](https://www.w3schools.com/js/default.asp)
+  * [AJAX](https://www.w3schools.com/js/js_ajax_intro.asp)
+* [Chrome Dev Tools](https://developer.chrome.com/devtools)
