@@ -124,7 +124,7 @@ Ask yourself these questions instead:
 * Which is better: Spanish or Chinese? 
 * Which is better: A hammer of a screw driver? 
 
-Chinese isn't always better, just because there are more speakers worldwide than Spanish, English and Arabic speakers together. In the field of computer science you are probably better off learning English.  
+Chinese isn't always better just because there are more Chinese speakers worldwide than Spanish, English and Arabic speakers together. In the field of computer science you are probably better off learning English.  
 A screw driver is not the right tool to put in nails. No matter how much you think your screw driver is a [*golden hammer*](https://en.wikipedia.org/wiki/Law_of_the_instrument).  
 Once you understand this, you should see how useless the question is. It won't actually get you anywhere. 
 
@@ -133,7 +133,7 @@ To be a good programmer you should learn many languages and tools. Learn Java, P
 Some things to remember:
 * Languages have **no speed**. So Java is not *faster* or *slower* than any other language. Just like Russian isn't faster than German. Or ask yourself how many meters per second faster Java could be.
 * Nearly all programming languages are **Turing-complete**. So your favourite language isn't more powerful than any other language. 
-* **Metrics**, such as *lines of code*, are always linked to other properties, such as *readability*. Too many lines for a simple task is bad when there's much "boilerplate code*. But short code that is hard to read is also not optimal. In theory you could design a language that only needs a single keyword to program a banking system. But then you'd just have a language with a keyword for every conceivable software. That's not what we need. Java has about 50 keywords. Some have more some have fewer. 
+* **Metrics**, such as *lines of code*, are always linked to other properties, such as *readability*. Too many lines for a simple task is bad when there's much *boilerplate code*. But short code that is hard to read is also not optimal. In theory you could design a language that only needs a single keyword to program a banking system. But then you'd just have a language with a keyword for every conceivable software. That's not what we need. Java has about 50 keywords. Some have more, some have fewer. 
 * There are always **flaws in every language**. As soon as the specifications are finished everyone is a little wiser and there are things that could have been designed better. The name `NullPointerException` is quite silly for a language without pointers. But you can find such gaffes in every language. 
 * Those who claim that some language is better than others usually just lack experience and don't know the fields in which the other languages would be better suited. Someone who has never seen a screw would not understand the purpose of a screw driver. They simply need to broaden their horizons.
 
