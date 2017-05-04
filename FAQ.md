@@ -240,17 +240,24 @@ Java 9 there should be an official API called `java.util.Cleaner`. You can then 
 ## IEEE 754  
 We often get questions such as:  
 ### Why is 0.2 + 0.1 not 0.3?  
-A computer stores such real numbers as a series of bits (0 or 1). So unless you let the computer use up all your memory there will always be a certain (im)precision. 
+A computer stores all data as a series of bits (0 or 1). So unless you let the computer use up all your memory there will always be a certain (im)precision. Primitive data types (`boolean`, `int`, `double`) have a certain size. The JVM uses 4 bytes for `float` and 8 bytes for `double` values. So there is only a certain finite set of values available. 
 
 Since this is binary (base 2) you get infinite positions after the decimal point. Just as 1/3 is 0.333... in decimal. 0.2 is 1/5, but 5 is a primary number. 5 can not be represented as a multiple of 2 and 0.1 is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than 0.3 and this is then represented as 0.30000000000000004 as seen here:
 
 `System.out.println(.2 + .1); // 0.30000000000000004`
 
-All this is defined by an IEEE standard. It is the most common representation for real numbers on computers, and it is probably what is used on your computer and the computers of all your users.  
+Java uses IEEE 754 as the standard for representation and calculation of floating point numbers. It is used in Java and many other languages, such as ECMAScript.  
+
+What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends have are a bit larger and this imprecision gets added and therefore increased.  
+This example shows that `0.3` can be the result of some calculation:
+`System.out.println(3d/10d); // 0.3`
+
+And this explains why you should never use `==`, `>`, `<=`, etc. for comparison of floating point numbers:  
+`System.out.println(3d/10d == .2+.1); // false`
 
 ### Infinity and NaN
 
-IEEE 754 also knows _infinity_. So it actually defines that `x/0 = ±∞` with x ≠ 0, ± is the same sign as x has and it does not throw an `ArithmeticException`. Then there is a value for _not a number_. You get `NaN` if the result is in any way _not a number_ (i.e. undefined or not computable):
+IEEE 754 also knows _infinity_. So it actually defines that `x/0 = ±∞` with x ≠ 0, ± is the same sign as x has and it does not throw an `ArithmeticException`. Then there is a value for _not a number_. You get `NaN` if the result is in any way _not a number_ (i.e. _undefined_ or _not computable_):
 
 ```
 System.out.println(Math.asin(2)); // NaN   
@@ -265,7 +272,7 @@ Pi (π) is not rational, so Math.PI is only an approximation.
 You can use the keyword `strictfp`. See: https://en.wikipedia.org/wiki/Strictfp   
 -0 and +0 are two values, but they are equal.   
 When boxed, some rules do not apply, because they are objects. So `NaN` as an object is equal to another object representing `NaN`. Both negative and positive boxed zero are distinct objects.   
-Fact: All this is rather confusing.  
+All this is rather confusing for beginners, but is something a programmer must be aware of.
 
 ### How can I get arbitrary-precision decimal numbers?
 Just use [`java.math.BigDecimal`](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html). It will use a larger array if needed. But it still can't represent infinitely long numbers.
