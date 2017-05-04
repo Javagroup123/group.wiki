@@ -261,7 +261,7 @@ NaN is special because it is not equal to itself.
 
 ### Miscellaneous
 
-Pi (π) is not real, so Math.PI is only an approximation.  
+Pi (π) is not rational, so Math.PI is only an approximation.  
 You can use the keyword `strictfp`. See: https://en.wikipedia.org/wiki/Strictfp   
 -0 and +0 are two values, but they are equal.   
 When boxed, some rules do not apply, because they are objects. So `NaN` as an object is equal to another object representing `NaN`. Both negative and positive boxed zero are distinct objects.   
