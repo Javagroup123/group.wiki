@@ -255,6 +255,7 @@ IEEE 754 also knows _infinity_. So it actually defines that `x/0 = ±∞` with x
 ```
 System.out.println(Math.asin(2)); // NaN   
 System.out.println(.0/.0); // NaN
+System.out.println(Math.sqrt(-1)); // NaN
 ```
 NaN is special because it is not equal to itself. 
 
