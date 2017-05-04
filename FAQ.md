@@ -237,6 +237,47 @@ try(Foo foo = new Foo()) {
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
 
+## IEEE 754  
+We often get questions such as:  
+### Why is 0.2 + 0.1 not 0.3?  
+A computer stores such real numbers as a series of bits (0 or 1). So unless you let the computer use up all your memory there will always be a certain (im)precision. 
+
+Since this is binary (base 2) you get infinite positions after the decimal point. Just as 1/3 is 0.333... in decimal. 0.2 is 1/5, but 5 is a primary number. 5 can not be represented as a multiple of 2 and 0.1 is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than 0.3 and this is then represented as 0.30000000000000004 as seen here:
+
+`System.out.println(.2 + .1); // 0.30000000000000004`
+
+All this is defined by an IEEE standard. It is the most common representation for real numbers on computers, and it is probably what is used on your computer and the computers of all your users.  
+
+### Infinity and NaN
+
+IEEE 754 also knows _infinity_. So it actually defines that `x/0 = ±∞` with x ≠ 0, ± is the same sign as x has and it does not throw an `ArithmeticException`. Then there is a value for _not a number_. You get `NaN` if the result is in any way _not a number_ (i.e. undefined or not computable):
+
+```
+System.out.println(Math.asin(2)); // NaN   
+System.out.println(.0/.0); // NaN
+```
+NaN is special because it is not equal to itself. 
+
+### Miscellaneous
+
+Pi (π) is not real, so Math.PI is only an approximation.  
+You can use the keyword `strictfp`. See: https://en.wikipedia.org/wiki/Strictfp   
+-0 and +0 are two values, but they are equal.   
+When boxed, some rules do not apply, because they are objects. So `NaN` as an object is equal to another object representing `NaN`. Both negative and positive boxed zero are distinct objects.   
+Fact: All this is rather confusing.  
+
+### How can I get arbitrary-precision decimal numbers?
+Just use [`java.math.BigDecimal`](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html). It will use a larger array if needed. But it still can't represent infinitely long numbers.
+
+### What about currency?
+You can use the Money and Currency API (JSR 354, since Java 9) or just use an integer (or long) for the smallest fractions. For Euros, Dollars and such currencies you simply store cents and in representation you add the decimal point. 100 €-cents is shown as `€ 1.00` and you don't even need to use fractions for data storage or calculations.
+
+### Further reading on floating point numbers
+http://steve.hollasch.net/cgindex/coding/ieeefloat.html    
+http://www.dummies.com/programming/java/floating-point-data-types-in-java/  
+https://en.wikipedia.org/wiki/IEEE_floating_point  
+http://introcs.cs.princeton.edu/java/91float/  
+
 ## What are requirements?
 
 People often confuse requirements with features or technical details or architectural design decisions.
