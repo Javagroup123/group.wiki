@@ -242,14 +242,19 @@ We often get questions such as:
 ### Why is 0.2 + 0.1 not 0.3?  
 A computer stores all data as a series of bits (0 or 1). So unless you let the computer use up all your memory there will always be a certain (im)precision. Primitive data types (`boolean`, `int`, `double`) have a certain size. The JVM uses 4 bytes for `float` and 8 bytes for `double` values. So there is only a certain finite set of values available. 
 
-Since this is binary (base 2) you get infinite positions after the decimal point. Just as 1/3 is 0.333... in decimal. 0.2 is 1/5, but 5 is a primary number. 5 can not be represented as a multiple of 2 and 0.1 is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than 0.3 and this is then represented as 0.30000000000000004 as seen here:
+Since this is binary (base 2) you get infinite positions after the decimal point for values such as:
+```
+ 1/(2*5) = 0.1₁₀ = 0.0001 (1001)⋯₂
+```
+
+Just as `1/3` is `0.(3)⋯` in decimal. `0.2` is `1/5`, but five is a primary number. Five can not be represented as a multiple of twos and `0.1` is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than `0.2+0.1` and this is then represented as 0.30000000000000004 as seen here:
 
 `System.out.println(.2 + .1); // 0.30000000000000004`
 
 Java uses IEEE 754 as the standard for representation and calculation of floating point numbers. It is used in Java and many other languages, such as ECMAScript.  
 
-What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends have are a bit larger and this imprecision gets added and therefore increased.  
-This example shows that `0.3` can be the result of some calculation:
+What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends have are a bit larger. This imprecision gets added and therefore increased.  
+This example shows that `0.3` can be the result of some calculation:  
 `System.out.println(3d/10d); // 0.3`
 
 And this explains why you should never use `==`, `>`, `<=`, etc. for comparison of floating point numbers:  
