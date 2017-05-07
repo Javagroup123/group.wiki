@@ -110,7 +110,7 @@ The basics take a year or so. Then you should have a good understanding of OOP t
 
 ## What do I need to learn to become a programmer?
 You obviously need to learn basic programming and you learn that using one language at first. That language can be Java. This takes some time ([see above](#how-long-does-it-take-to-learn-java)).
-You also need to know about requirements engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
+You also need to know about [requirements] engineering, hardware, databases, networks, user interface, design patterns, software construction, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
 
 And you will want to know more than just one language. You should have some knowledge about procedural programming (C, Pascal), functional programming (Scala, Haskell), dynamically typed languages (Groovy, JavaScript), shell scripting (Bash, PowerShell). And you should know many frameworks and tools. Only then you are able to choose the right technology for your projects.
 
@@ -170,7 +170,7 @@ There are many sites with open source projects:
 ### What is *real time*?
 
 First off: it's not the same as *real world* (see below).  
-In programming the term is used to describe anything that needs to be done without noticeable delay, before the result would become out-of-date. *Real time computing* describes systems that need to do something in *real time*. In Java that means the JVM must not do any garbage collection while some important event needs to be handled. This can be done by configuration of the JVM (JVM tweaking). But this also has an impact on hardware requirements and how the system is programmed.  
+In programming the term is used to describe anything that needs to be done without noticeable delay, before the result would become out-of-date. *Real time computing* describes systems that need to do something in *real time*. In Java that means the JVM must not do any garbage collection while some important event needs to be handled. This can be done by configuration of the JVM (JVM tweaking). But this also has an impact on hardware [requirements] and how the system is programmed.  
 
 As a beginner you might do a project where real time is relevant. For example video processing, where the video needs to be shown without any noticeable delay. Augmented reality is a popular thing for mobile apps, which alters the video in real time. (This was a *real world* example of *real time*.)
 
@@ -292,7 +292,7 @@ https://en.wikipedia.org/wiki/IEEE_floating_point
 http://introcs.cs.princeton.edu/java/91float/  
 
 ## What are requirements?
-
+[requirements]: #what-are-requirements
 People often confuse requirements with features or technical details or architectural design decisions.
 A requirement is a documented need. It's something that your finished system is *required* to do. 
 Requirements come from *stakeholders* (in school projects your teacher is the stakeholder). Stakeholders usually don't know what requirements are, that's why you need to ask "[why](https://en.wikipedia.org/wiki/5_Whys)?" a lot. Ask "why?" until you have a requirement. Then find solutions on your own. You are here to find solutions, not the stakeholders. They are here to tell you what they need and want, but you are also here to ask "why" until you have all requirements and then prioritise them and estimate time needed to fulfil. 
