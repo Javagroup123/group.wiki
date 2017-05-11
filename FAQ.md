@@ -3,7 +3,7 @@
 ## How do I post a question?
 **Short answer:**  
 All questions must be approved before they are visible. We only accept questions that are written in accordance with the [Rules](./Rules). It might take some time until an admin can approve your post. Facebook will notify you when it is approved.  
-Do _not_ select _Create poll_ when you write your question. Do _not_ add any attachments. Just write your question and click "post".
+Do _not_ select _Create poll_ when you write your question. Do _not_ add any attachments. Just write your *specific* question and click "post".
 
 **Long answer:**  
 [How To Post Questions](./How-To-Post-Questions)
@@ -43,10 +43,11 @@ As to _why_ the output is what it is: The computer simply does what you tell it 
 
 ## How can I&nbsp;...&nbsp;?
 There are many ways to solve a problem. Try to solve it on your own. Break down the problem and search the web to find ideas.  
-Or show us what ideas you have already, so we can comment on that. State your goal. Ask specific questions that can be answered. Don’t expect us to do your work for you.
+Or show us what ideas you have already, so we can comment on that. State your goal. Ask **specific questions** that can be answered. Or hire someone to do it for you. Our group is for those who want to learn. Don’t expect us to do your work for you. We are here to help learning, not to do your homework.  
 
 ## Can I&nbsp;...&nbsp;?
-If you already could do it you wouldn't have to ask. See above.
+If you already could do it you wouldn't have to ask.   
+While some problems are actually unsolvable, there are usually many ways to do something. See above.  
 
 ## Does anyone know about _XYZ_?
 We are over 100 000 users. The chances are rather high that someone used it before. So just get to the point and ask your actual question. [Learn how to post questions here](./How-To-Post-Questions).
