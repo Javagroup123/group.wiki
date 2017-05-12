@@ -92,9 +92,9 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * Apress Spring Persistence with Hibernate, Manning
 * Struts 2 in Action May 2008, Manning
 
-##Certification Books:
+## Certification Books:
 
-* A Programmers Guide To Java Cerificatio, Mughal/Rasmussen
+* A Programmer's Guide To Java Certification, Mughal/Rasmussen
 * SCJP Sun Certified Programmer for Java 5 Study Guide, Sierra
 * SCJD Exam with J2SE ,--Andrew Monkhouse, Terry Camerlengo
 * SCJP Sun Certified Programmer for Java 6 - Sierra & Bates
