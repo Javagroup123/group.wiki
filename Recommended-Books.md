@@ -15,11 +15,11 @@ Here are some popular publishers and their series:
   * "Pro ...": for professionals or to become a pro
   * "A Programmer's Guide to ...": for those who already know some programming
 * [Manning](https://www.manning.com)
- * "... in Action": real world examples, very pragmatic book
+  * "... in Action": real world examples, very pragmatic book
 * [O'Reilly](http://www.oreilly.com/)
- * "Head First ...": for beginners, always complete and fun
- * "... in a nutshell": lighter than head first, great reference book
- * "...: The Definitive Guide": comprehensive guide for programmers
+  * "Head First ...": for beginners, always complete and fun
+  * "... in a nutshell": lighter than head first, great reference book
+  * "...: The Definitive Guide": comprehensive guide for programmers
 * [informIT](http://www.informit.com/) / Addison-Wesley
  * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
 * [No Starch Press](https://www.nostarch.com/)
