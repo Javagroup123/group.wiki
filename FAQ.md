@@ -254,7 +254,7 @@ Just as `1/3` is `0.(3)⋯` in decimal. `0.2` is `1/5`, but five is a primary nu
 
 Java uses IEEE 754 as the standard for representation and calculation of floating point numbers. It is used in Java and many other languages, such as ECMAScript.  
 
-What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends have are a bit larger. This imprecision gets added and therefore increased.  
+What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends are a bit larger. This imprecision gets added and therefore increased.  
 This example shows that `0.3` can be the result of some calculation:  
 `System.out.println(3d/10d); // 0.3`
 
