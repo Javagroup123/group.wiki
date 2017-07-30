@@ -10,7 +10,7 @@ See [further reading] at the bottom.
 
 ## What is a lambda expression?
 
-They are used in lambda calculus and often just called "lambda". In Java it is a special notation to implement an interface that has only one single abstract method (see below). Such an interface can be defined like a regular interface, but only one method can be abstract.  
+They are used in lambda calculus and often just called "lambda". In Java it is a special notation to implement an interface that has only one single abstract method (more on this later). Such an interface can be defined like a regular interface, but only one method can be abstract.  
 So the lambda expression implements only one method and by that also implements the interface itself. The interface has a name and the single abstract method also has a name, but the lambda expressions implementing the type are all anonymous. 
 
 Lambda expressions are supported in Java since Java 8 (released 2014), but an anonymous class can do the same. Lambdas are just shorter and easier to write. Semantically they are very similar. 
@@ -72,7 +72,7 @@ In Java all lambda expressions are closures, because Java allows you to use fina
   r.run(); // prints value of 'i' 
 } // end of the block scope
 ```
-Here you get the same value each time you run `r`, because `nanoTime` was only called once. it's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
+Here you get the same value each time you run `r`, because `nanoTime` was only called once. It's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
 ```java
 {
   Runnable r = () -> System.out.println(System.nanoTime());
@@ -83,7 +83,7 @@ Here you get the same value each time you run `r`, because `nanoTime` was only c
 ### What is the difference to an anonymous class?
 An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes with only one method.
 
-Anonymous classes can have many methods and they can have a (nonstatic) initialization block. Lambdas implement only one method and are not initialized.
+Anonymous classes can have many methods and they can have a (nonstatic) initialization block. Lambdas implement only one method and you can not really influence how it is initialized (other than using scoped, effectively final values).
 
 Anonymous classes can implement any abstract type (abstract class or interface). A lambda can only implement an interface with exactly one abstract method (i.e. a _functional interface_, see next question).
 
