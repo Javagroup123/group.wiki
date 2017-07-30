@@ -131,7 +131,7 @@ A function something that takes some input, returns some output and has no *side
 
 > A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a)* ∈ *B*.<small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
 
-However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some functional type you must very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
+However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some functional type you must be very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
 
 ### Pure and impure functions.
 A function with side effects or varying results (e.g. `System::nanoTime`) can also be called _an impure function_. Those that are _purely functional_ are _pure functions_.
@@ -151,7 +151,7 @@ A method reference is a reference to a method or constructor. The name is somewh
 IntFunction<Foo[]> f = Foo[]::new;
 ```
 
-But usually you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation.
+But you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation.
 
 ## Stream API
 Since Java 8 we can use streams to work with collections. Sometimes it's easy to just alter some collection directly. But in some situations it's better to use the Stream API to work with the data without altering the underlying collection. 
@@ -212,7 +212,8 @@ You can inline both expressions, so this line runs just fine and does the exact 
 System.out.println(curry(String::concat).apply("Hello ").apply("World"));
 ```
 #### Partial application.
-You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. 
+You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. You can do this with curried (see above) lambdas, or lambdas with multiple arguments (i.e. `BiFunction`). Just create a new lambda that consumes less arguments. However, the classic way of doing partial application is passing the first argument to a curried lambda, which will directly return the remaining function.
+
 #### Example code.
 ```java
 // Addition in curried form:
@@ -224,10 +225,10 @@ System.out.println(inc.applyAsInt(41)); // output: 42
 ```
 
 ### Recursion.
-Recursion in lambdas is not really supported in Java. It's much easier to use a named recursive method and then use a method reference to it. Just put your recursive code into a static method and then use a reference (i.e. `Type::method`) instead of a lambda.
+Recursion in lambdas is not really supported in Java. It's much easier to use a named recursive method and then use a method reference to it. Just put your recursive code into a static method and then use a reference (i.e. `Type::method`) instead of a locally defined lambda. The reason for this is that a method actually has a name while the lambda is merely assigned to a named variable. You can't reference that variable inside the lambda (at least not in Java 8). So you'd need to use a reference holder (i.e. an array with a single element: `final Function<X,Y> f[] = (Function<X,Y>[]) new Object[1];`) so you can reference that object and read the lambda from it.
 
 ### Null and Optional.
-You should not use `null` in functional programming. Instead you can use `Optional`. `Null` can not be chained, while `Optional` can. See here:  
+You should not use `null` in functional programming. Instead you can use `Optional`. `Null` can not be chained (yet), while `Optional` can. See here:  
 * https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html
 * http://www.oracle.com/technetwork/articles/java/java8-optional-2175753.html
 
