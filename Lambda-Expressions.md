@@ -183,6 +183,7 @@ Java does not provide tuples. Just use plain old java objects. Instead you can u
 This is rarely used in in Java. See here:
 * https://wiki.haskell.org/Currying
 * http://learnyouahaskell.com/higher-order-functions
+
 You do not really need currying in Java since you can define any amount of arguments (e.g. BiFunction has two arguments) and all lambdas are [closures]. However, the curried form is the one that allows *partial application* (see below).
 
 `BiFunction` and `BinaryOperator` are not curried. But you can curry them like this:
