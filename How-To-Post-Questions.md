@@ -3,7 +3,7 @@
 This is the text version of the rules. The official rules are in list form:  
 [Official Rules](./Rules)
 
-The idea of this text is that you do not have to read a list and also get some more advice on how to write good questions and answers. The list has one big advantages: We can reference the number of a rule.
+The idea of this article is that you do not have to read a list and also get some more advice on how to write good questions and answers. The list has one big advantage: We can reference the number of a rule.
 
 # Moderation
 
