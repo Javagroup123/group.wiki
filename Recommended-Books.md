@@ -21,9 +21,9 @@ Here are some popular publishers and their series:
   * "... in a nutshell": lighter than head first, great reference book
   * "...: The Definitive Guide": comprehensive guide for programmers
 * [informIT](http://www.informit.com/) / Addison-Wesley
- * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
+  * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
 * [No Starch Press](https://www.nostarch.com/)
- * "Wicked Cool ...": solve your problems in a _wicked cool_ way
+  * "Wicked Cool ...": solve your problems in a _wicked cool_ way
  
 There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Brian Goetz, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
 
