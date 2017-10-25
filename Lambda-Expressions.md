@@ -126,15 +126,15 @@ public interface MySingleAbstractMethod {
 ```
 
 ### What does _functional_ mean?
-Usually it means that it is a function. So functions are functional. But Java doesn't really have function on a language level. (cf: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions))  
-A function something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
+Usually it means that it is a *function*. So functions are functional. But Java doesn't really have functions on a language level. (cf: [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions))  
+A function is something that takes some input, returns some output and has no *side effects* (see below). Or more formally:
 
 > A function is a relation that uniquely associates members of one set with members of another set. More formally, a function from *A* to *B* is an object *ƒ* such that every *a* ∈ *A* is uniquely associated with an object *ƒ(a)* ∈ *B*.<small>([Wolfram MathWorld](http://mathworld.wolfram.com/Function.html))</small>
 
-However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some functional type you must be very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
+However, a lambda in Java can have side effects, and you can define a void method in a functional interface, because Java isn't really a functional language. It's up to you to make sure your lambdas have no side effects. If you have side effects in some *functional* type you must be very clear about it in your documentation. Some interfaces, such as `Consumer` and `Supplier` would not make any sense without side effects. You should still use the annotation called `@FunctionalInterface` for all interfaces that have a single abstract method. 
 
 ### Pure and impure functions.
-A function with side effects or varying results (e.g. `System::nanoTime`) can also be called _an impure function_. Those that are _purely functional_ are _pure functions_.
+A function with side effects or varying results (e.g. `System::nanoTime`) can also be called _an impure function_. Those that are _purely functional_ are called _pure functions_. 
 
 ### What are _side effects_?
 You have a side effect when calling a method alters any state that is visible from outside of that method. So a method is side effect free if only local variables are used and only methods that are also side effect free are called. Most methods in `java.lang.Math`, such as `sin`, are free of side effects. Setters usually have exactly one side effect, because they alter the value of one property of a Java Bean. Constructors usually have no side effects, because they only alter the sate of an object that has not yet been seen by any other method or constructor. Side effects of constructors have always been a bad idea, since in OOP no other code should see a partially constructed object.  
@@ -151,16 +151,16 @@ A method reference is a reference to a method or constructor. The name is somewh
 IntFunction<Foo[]> f = Foo[]::new;
 ```
 
-But you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation.
+But you just use `X::y` instead of `x -> x.y()` or `x -> X.y(x)`. So it's just a shorter notation which can be used instead of a lambda expression.
 
 ## Stream API
 Since Java 8 we can use streams to work with collections. Sometimes it's easy to just alter some collection directly. But in some situations it's better to use the Stream API to work with the data without altering the underlying collection. 
 
-One difference to iterators is that you can process the elements in parallel. Streams use `Spliterator`, which can split the elements into smaller chunks, for more efficient processing. 
+One difference to iterators is that you can easily process the elements in parallel. Streams use `Spliterator`, which can split the elements into smaller chunks, for more efficient processing. 
 
-Streams allow you to apply functions to a collection. You can use a `Predicate` to filter a stream. You can use a `Function` to map the elements to other objects. And once the stream is ready you can apply some `Consumer` to all elements or you *collect* all elements into a new collection.
+Streams allow you to apply functions to elements of a collection. You can use a `Predicate` to filter a stream. You can use a `Function` to *map* the elements to other objects. And once the stream is ready you can apply some `Consumer` to all elements or you *collect* all elements into a new collection.
 
-Very often you pass lambda expressions or method references to a stream. Those should not have any side effects unless it's the `Consumer` that is passed to `forEach`. For a fully functional way you should use `collect`, which will create a new collection, without any side effects.  
+Oftentimes you pass lambda expressions or method references to a stream. Those should not have any *side effects* (see above) unless it's the `Consumer` that is passed to `forEach`. For a fully functional way you should use `collect`, which will create a new collection, without any side effects.  
 
 The API documentation for Streams can be found here:  
 https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html
@@ -213,7 +213,7 @@ You can inline both expressions, so this line runs just fine and does the exact 
 System.out.println(curry(String::concat).apply("Hello ").apply("World"));
 ```
 #### Partial application.
-You can take a lambda with multiple arguments, apply a value to some of them and then return a new lambda, which takes the remaining arguments. You can do this with curried (see above) lambdas, or lambdas with multiple arguments (i.e. `BiFunction`). Just create a new lambda that consumes less arguments. However, the classic way of doing partial application is passing the first argument to a curried lambda, which will directly return the remaining function.
+You can take a function with multiple arguments, apply a value to some of them and then return a new function, which takes the remaining arguments. You can do this with curried (see above) function, or function with multiple arguments (i.e. `BiFunction`). Just create a new function that consumes less arguments. However, the classic way of doing partial application is passing the first argument to a curried function, which will directly return the remaining function.
 
 #### Example code.
 ```java
@@ -227,6 +227,8 @@ System.out.println(inc.applyAsInt(41)); // output: 42
 
 ### Recursion.
 Recursion in lambdas is not really supported in Java. It's much easier to use a named recursive method and then use a method reference to it. Just put your recursive code into a static method and then use a reference (i.e. `Type::method`) instead of a locally defined lambda. The reason for this is that a method actually has a name while the lambda is merely assigned to a named variable. You can't reference that variable inside the lambda (at least not in Java 8). So you'd need to use a reference holder (i.e. an array with a single element: `final Function<X,Y> f[] = (Function<X,Y>[]) new Object[1];`) so you can reference that object and read the lambda from it.
+
+In lambda calculus recursion is done just with lambdas, but this is only relevant in theory. Google for *Y Combinator* if you want to know more on this.
 
 ### Null and Optional.
 You should not use `null` in functional programming. Instead you can use `Optional`. `Null` can not be chained (yet), while `Optional` can. See here:  
