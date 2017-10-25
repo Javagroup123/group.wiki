@@ -246,6 +246,10 @@ You should not use `null` in functional programming. Instead you can use `Option
 * Angelika Langer:  
   * [Tutorial & Reference](http://www.angelikalanger.com/Lambdas/Lambdas.html)
   * [Video Lecture](https://www.infoq.com/presentations/java-8-lambda-streams)
+* Lambda Calculus:
+  * [A Tutorial Introduction to the Lambda Calculus](http://www.inf.fu-berlin.de/lehre/WS03/alpi/lambda.pdf)
+  * Wikipedia: https://en.wikipedia.org/wiki/Lambda_calculus
+  * Computerphile: https://www.youtube.com/watch?v=eis11j_iGMs
 * Further questions: 
   * [Does Java have functions?](https://github.com/Javagroup123/group/wiki/FAQ#does-java-have-functions)
   * [Why is a `Consumer<T>` not a `Function<T, Void>`?](https://humanoidreadable.wordpress.com/2014/08/02/consumerfunction/)
