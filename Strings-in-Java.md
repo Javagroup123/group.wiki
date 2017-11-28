@@ -13,7 +13,7 @@ Use `Integer.parseInt(String)` or `Double.parseDouble(String)`. The equivalent m
 
 ## How to convert a number to a String?
 
-There's `Integer.toString(int)` and `Integer.toString(double)`. `Long` and `Float` also have one such a method each.
+There's `Integer.toString(int)` and `Double.toString(double)`. They both return a string representation of the argument. `Long` and `Float` also have one such a method each.
 
 ## How to convert an object to a String?
 
