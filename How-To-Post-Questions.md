@@ -55,6 +55,7 @@ It is good because:
 *   It explains what has been tried out.
 *   It tells the actual and the expected output.
 *   It describes what has already been tried out (using final keyword).
+*   The problem isn't obvious and could not be googled, but experts can answer it.
 
 # How to ask good questions
 
