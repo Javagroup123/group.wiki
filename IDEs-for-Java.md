@@ -1,6 +1,6 @@
 # Note to Beginners:
 
-If you are just beninning to learn Java then use a text editor.   
+If you are just beginning to learn Java then use a text editor.   
 * Windows: [notepad++](https://notepad-plus-plus.org/)
 * Mac OS X: [TextMate](http://macromates.com)
 * Linux/Unix: gedit, vim, sublime, etc.
@@ -17,7 +17,7 @@ By [Dwi Wahyudi](http://www.facebook.com/profile.php?id=1723648541)
 If you need a quick reference on Java IDE, here it is:  
 [Wikipedia : Comparison of integrated development environments > Java](http://en.wikipedia.org/wiki/Comparison_of_integrated_development_environments#Java)
 
-As for Swing Development, J2ME development, **Netbeans **is the best. However, note that Eclipse has a WindowBuilder Pro plugin that can turn it into a decent editor for Swing too. As for Android Development and Web Service, **Eclipse **is the best.
+As for Swing Development, J2ME development, **Netbeans** is the best. However, note that Eclipse has a WindowBuilder Pro plugin that can turn it into a decent editor for Swing too. As for Android Development and Web Service, **Eclipse** is the best.
 
 Both of them has **good auto complete and syntax highlighting**.
 
