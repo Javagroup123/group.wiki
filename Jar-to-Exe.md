@@ -4,13 +4,39 @@ We get this question a lot. The question is always about “exe”-files. So obv
 
 This post lists alternative questions and their answers.
 
-## How do I deploy my Java application?
+## Common Misconceptions
+
+Many think there will be benefits from a conversion. But that's not the case.
+
+### Will it run faster?
+
+Why would it? A modern JVM will optimize the code at runtime. You can't know on what exact hardware the code will run in the future. And you still need all the memory management of a JVM. However, there are technologies that will optimize bytecode by removing unused code and using shorter names for types and methods. For this kind of optimization you can try ProGuard or yGuard.
+
+### Will it be secured against code inspection?
+
+People can still easily decompile your code and see secret keys and the inner workings of you application. For security it doesn't do much other than a but of obfuscation. For this kind of obfuscation you can try ProGuard or yGuard.
+
+### Isn't a single File better?
+
+You can always deploy your application as a single package (see below) with all dependencies, including a JVM. Having a single executable file doesn't really make things easier. The user would still expect that a package is installed so that it is registered on the desktop environment and can be found by the system search function. Deployment is described below.
+
+# How do I deploy my Java application?
+
+## Java 8 and older: 
 
 Here’s the official tutorial:  
 [Trail: Deployment](http://docs.oracle.com/javase/tutorial/deployment/)
 
 A “Self-Contained Application” is probably what you want. This explains how to use the _Java Packager tool_. It let’s you create packages for Mac and Linux too.
 
+## Java 9 and newer:
+
+And since Java 9 we have this:  
+[Java Platform, Standard Edition Deployment Guide](https://docs.oracle.com/javase/9/deploy/self-contained-application-packaging.htm)  
+
+And you will want to learn about the *javapackager* and *jlink*:  
+[javapackager command](https://docs.oracle.com/javase/9/tools/javapackager.htm)  
+[jlink command](https://docs.oracle.com/javase/9/tools/jlink.htm)  
 ## Where’s the “exe”?
 
 Whenever you start a Java application you run the “java” command. That is “java.exe” and so you already have an “exe”. No need to convert anything. The user will have to install a JRE (including “java.exe”) and you just provide a “jar”-file.
@@ -21,12 +47,19 @@ You may want to deploy an executable program that will “install” your applic
 
 For that you can use any application that does that. Use the [Java Packaging tools](http://docs.oracle.com/javase/tutorial/deployment/selfContainedApps/index.html "Deploying Self-Contained Applications") (included in the JDK) or just search the web and you will find software such as “IzPack” and “Install4J”.
 
-## Can I compile Java Source Code to Machine Code?
+## What about Updates?
+
+Application updates are your responsibility. You can have your application check some web API (i.e. REST) to see what the current version is and notify the user. The user can then download the latest package and install it. 3rd party solutions, such as Install4J already handle updates. That's a bonus feature such commercial products offer.
+
+# Can I compile Java Source Code to Machine Code?
 
 That’s not impossible. You just need a compiler, obviously. But why would you want that? It will run much better on a JVM that can optimize your code at runtime. The reason this is hard to answer is because it is hard to understand why anyone would want this.
 
-## How do I get my App into the Windows Store?
+## Consider using an optimized VM!
+
+The JVM by Oracle isn't the only one that can run Java code. There are alternative JVMs. But don't forget that since Java 9 you have modules and you can create a custom VM for your application (see [jlink](https://docs.oracle.com/javase/9/tools/jlink.htm)). You might want to see if **LLVM** is an acceptable alternative for you. It's still a VM but with a smaller footprint. Or switch to Android Runtime and Kotlin. 
+
+# How do I get my App into the Windows Store?
 
 Ask Microsoft!  
-Here’s a link that could help:  
-[Publish to the Windows Store](https://dev.windows.com/en-us/publish)
+Here’s a link that could help: [Publish to the Windows Store](https://dev.windows.com/en-us/publish)
