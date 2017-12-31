@@ -1,26 +1,26 @@
 # How To Convert Jar To Exe?
 
-We get this question a lot. The question is always about “exe”-files. So obviously it always comes from users of the Microsoft Windows Operating System. The question is rather vague so there is no clear answer. We do not know your goal, so we can’t tell you what the best option is for you.
+We get this question a lot. The question is almost always about “exe”-files. So obviously it always comes from users of the Microsoft Windows Operating System. The question is rather vague so there is no clear answer. Sometimes it's about obfuscation or about deployment in general. We do not know your goal, so we can’t tell you what the best option is for you.
 
-This post lists alternative questions and their answers.
+This wiki page tries to answer all possible questions that are related to deployment.
 
 ## Common Misconceptions
 
-Many think there will be benefits from a conversion. But that's not the case.
+Many think there will be benefits from a conversion to exe. But that's not the case.
 
 ### Will it run faster?
 
-Why would it? A modern JVM will optimize the code at runtime. You can't know on what exact hardware the code will run in the future. And you still need all the memory management of a JVM. However, there are technologies that will optimize bytecode by removing unused code and using shorter names for types and methods. For this kind of optimization you can try ProGuard or yGuard.
+Why would it? A modern JVM will optimize the code at runtime. You can't know on what exact hardware the code will run when you precompile the code. And you still need all the memory management of a JVM. However, there are technologies that will optimize bytecode by removing unused code and using shorter names for types and methods. For this kind of optimization you can try ProGuard or yGuard.
 
 ### Will it be secured against code inspection?
 
-People can still easily decompile your code and see secret keys and the inner workings of you application. For security it doesn't do much other than a but of obfuscation. For this kind of obfuscation you can try ProGuard or yGuard.
+People can still easily decompile your code and see secret keys/passwords and the inner workings of you application. For security it doesn't do much other than a but of obfuscation. For this kind of obfuscation you can try ProGuard or yGuard. Or run your code on a server.
 
 ### Isn't a single File better?
 
 You can always deploy your application as a single package (see below) with all dependencies, including a JVM. Having a single executable file doesn't really make things easier. The user would still expect that a package is installed so that it is registered on the desktop environment and can be found by the system search function. Deployment is described below.
 
-However, the creators of [launch4j](http://launch4j.sourceforge.net/) argue that a single exe is better. Somehow it is supposed to be "lightweight" (but a JVM still needs to be bundled and launched) and supports a splash screen (which the Oracle JVM also does).
+However, the creators of [launch4j](http://launch4j.sourceforge.net/) argue that a single exe is better. Somehow it is supposed to be "lightweight" (but a JVM still needs to be bundled and launched) and it supports a splash screen (which the Oracle JVM also does).
 
 # How do I deploy my Java application?
 
@@ -33,7 +33,7 @@ A “Self-Contained Application” is probably what you want. This explains how 
 
 ## Java 9 and newer:
 
-And since Java 9 we have this:  
+Since Java 9 (released in 2017) we have this:  
 [Java Platform, Standard Edition Deployment Guide](https://docs.oracle.com/javase/9/deploy/self-contained-application-packaging.htm)  
 
 And you will want to learn about the *javapackager* and *jlink*:  
@@ -51,7 +51,7 @@ For that you can use any application that does that. Use the [Java Packaging too
 
 ## What about Updates?
 
-Application updates are your responsibility. You can have your application check some web API (i.e. REST) to see what the current version is and notify the user. The user can then download the latest package and install it. 3rd party solutions, such as Install4J already handle updates. That's a bonus feature such commercial products offer.
+Application updates are your responsibility. You can have your application check some web API (i.e. REST) to see what the current version is and notify the user if there's an update available. The user can then download the latest package and install it (or you let your application download the file). 3rd party solutions, such as Install4J already handle updates. That's a bonus feature such commercial products offer.
 
 # Other Options
 
@@ -65,7 +65,7 @@ The JVM by Oracle isn't the only one that can run Java code. There are alternati
 
 ## Consider using a non-Java front-end
 
-You can run all your Java code on a server and let the user connect to it. Then the back-end is Java, but the front-end is something else. It can be a native application (using some technology that is better suited for the users device) or something that is cross platform, like HTML in a web browser, or C++ and Qt. 
+You can run all your Java code on a server and let the user connect to it. Then the back-end is Java, but the front-end is something else. It can be a native application (using some technology that is better suited for the users device) or something that is cross platform, like HTML in a web browser, or C++ and Qt. The users will have to be online to use your system.
 
 # How do I get my App into the Windows Store?
 
