@@ -20,6 +20,8 @@ People can still easily decompile your code and see secret keys and the inner wo
 
 You can always deploy your application as a single package (see below) with all dependencies, including a JVM. Having a single executable file doesn't really make things easier. The user would still expect that a package is installed so that it is registered on the desktop environment and can be found by the system search function. Deployment is described below.
 
+However, the creators of [launch4j](http://launch4j.sourceforge.net/) argue that a single exe is better. Somehow it is supposed to be "lightweight" (but a JVM still needs to be bundled and launched) and supports a splash screen (which the Oracle JVM also does).
+
 # How do I deploy my Java application?
 
 ## Java 8 and older: 
@@ -51,13 +53,19 @@ For that you can use any application that does that. Use the [Java Packaging too
 
 Application updates are your responsibility. You can have your application check some web API (i.e. REST) to see what the current version is and notify the user. The user can then download the latest package and install it. 3rd party solutions, such as Install4J already handle updates. That's a bonus feature such commercial products offer.
 
-# Can I compile Java Source Code to Machine Code?
+# Other Options
+
+## Can I compile Java Source Code to Machine Code?
 
 That’s not impossible. You just need a compiler, obviously. But why would you want that? It will run much better on a JVM that can optimize your code at runtime. The reason this is hard to answer is because it is hard to understand why anyone would want this.
 
-## Consider using an optimized VM!
+## Alternative Virtual Machines
 
 The JVM by Oracle isn't the only one that can run Java code. There are alternative JVMs. But don't forget that since Java 9 you have modules and you can create a custom VM for your application (see [jlink](https://docs.oracle.com/javase/9/tools/jlink.htm)). You might want to see if **LLVM** is an acceptable alternative for you. It's still a VM but with a smaller footprint. Or switch to Android Runtime and Kotlin. 
+
+## Consider using a non-Java front-end
+
+You can run all your Java code on a server and let the user connect to it. Then the back-end is Java, but the front-end is something else. It can be a native application (using some technology that is better suited for the users device) or something that is cross platform, like HTML in a web browser, or C++ and Qt. 
 
 # How do I get my App into the Windows Store?
 
