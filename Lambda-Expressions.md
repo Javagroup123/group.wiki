@@ -141,7 +141,7 @@ You have a side effect when calling a method alters any state that is visible fr
 Since methods can have side effects you can only use final (or effectively final) local variables inside a lambda. That way you can be sure that the value is still the same when the lambda gets called.
 
 ## What is a higher-order function?
-That's any function, which takes another function or returns one, or both. Good examples are `map`and `filter`. See this tutorial:  
+That's any function, which takes another function or returns one, or both. Good examples are `map` and `filter`. See this tutorial:  
 https://docs.oracle.com/javase/tutorial/collections/streams/reduction.html
 
 ## What is a method reference?
@@ -172,7 +172,9 @@ You should learn how to use immutable types in Java, if you want to use lambdas.
 https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html
 
 ### Idempotence.
-An operation is idempotent if for the same input you always get the same output. So it can be applied multiple times without side effects and always producing the same result. Examples in Java: `Math::sin`, `+`, `!`, `String::toLowerCase`. 
+An operation is idempotent if for the same input you always get the same output. So it can be applied multiple times without side effects and always producing the same result, i.e. `f(f(x)) == f(x)`
+
+Examples in Java: `String::toLowerCase`, `i -> 1 * 1`, `max(max(x,y), max(x,y))`, [`Closeable::close`](https://docs.oracle.com/javase/8/docs/api/java/io/Closeable.html)
 
 ### Tuples
 Java does not provide tuples. Just use plain old java objects. Instead you can use some library, such as http://www.javatuples.org/.
