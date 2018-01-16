@@ -252,10 +252,10 @@ To prevent *null pointer exceptions* you can use [`Objects.equals`](https://docs
 Here are some useful links:
 
 * Strings:
- *   [Tutorial: Data > Strings](http://docs.oracle.com/javase/tutorial/java/data/strings.html)
- *   [API Documentation of `java.lang.String`](docs.oracle.com/javase/8/docs/api/java/lang/String.html)
- *   [Why is String immutable?](https://humanoidreadable.wordpress.com/2014/08/17/why-is-string-immutable/)
+  *   [Tutorial: Data > Strings](http://docs.oracle.com/javase/tutorial/java/data/strings.html)
+  *   [API Documentation of `java.lang.String`](docs.oracle.com/javase/8/docs/api/java/lang/String.html)
+  *   [Why is String immutable?](https://humanoidreadable.wordpress.com/2014/08/17/why-is-string-immutable/)
 * Unicode:
- *   [The Unicode Consortium (official)](http://unicode.org/)
- *   [Unicode Table](http://unicode-table.com/)
- *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
+  *   [The Unicode Consortium (official)](http://unicode.org/)
+  *   [Unicode Table](http://unicode-table.com/)
+  *   [FileFormat > Unicode Character Search](http://www.fileformat.info/info/unicode/char/search.htm)
