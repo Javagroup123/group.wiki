@@ -7,7 +7,8 @@ The idea of this article is that you do not have to read a list and also get som
 
 # Moderation
 
-All posts are reviewed before they appear in the group to be answered. Requests for membership are moderated too.
+All posts are reviewed before they appear in the group to be answered. Requests for membership are moderated too.  
+Don't *invite* your friends to the group. Send them a message so they can apply themselves.
 
 # Allowed Topics
 
@@ -90,7 +91,7 @@ Do not tag people by name in questions. We all answer when we have the time, not
 
 Be friendly and diplomatic.
 
-Make certain your answer is correct. Incorrect answers and links to bad websites/blogs are deleted.
+Make certain your answer is correct. Incorrect answers and links to [bad websites/blogs are deleted](https://humanoidreadable.wordpress.com/2014/07/30/blogs-about-programming-suck/).
 
 Do not supply code unless the OP has shown theirs. Do not supply student projects.
 
@@ -101,7 +102,7 @@ Do not reply to old threads (‘necro-bumping’).
 Do not ask a new question in an existing thread – start a new thread.  
 But do not duplicate threads if there is one on the same question.
 
-Check our wiki, [FAQ](./FAQ) for suggested [books](./Recommended-Books) and useful links.
+Check our wiki for [FAQ](./FAQ), suggested [books](./Recommended-Books), and useful links.
 
 Avoid trolling. Don’t contribute to flame wars.
 
