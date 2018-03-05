@@ -9,7 +9,7 @@ Assuming that you are using Java, you can just use [Java DB]. Or any similar Jav
 
 [Java DB]: http://www.oracle.com/technetwork/java/javadb/overview/index.html "Oracle's distribution of Derby database"
 
-If you need a [DBMS] that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
+If you need a [DBMS](#dbms) that runs as a service (for example on a server), you can use MySQL or PostgreSQL. Note that you need to be able to install and manage a service. So it requires basic knowledge about system administration.
 
 If you want to store documents (images, audio, letters, xml etc.) you need a database for that and a file system is just that. See [below](#how-do-i-store-images-in-a-database). There's almost always a database specialized for what you need.
 
@@ -33,11 +33,11 @@ Official JDBC Tutorial: https://docs.oracle.com/javase/tutorial/jdbc/
 
 ## How do I store credentials in a database?
 The simple answer is : **You don't!**  
-That doesn't mean that it's not an option to store salted hash values of passwords in a database (see below). That might be a good solution for some systems. But without knowing your security requirements we can't tell you how to do it. Even if you do a simple system, you have a responsibility toward your users. 
+That doesn't mean that it's not an option to store *salted hash values* of passwords in a database (see below). That might be a good solution for some systems. But without knowing your security requirements we can't tell you how to do it. Even if you do a simple system, you have a responsibility toward your users. 
 
 ### So what are my options?  
-* Use a service based on OAuth or OpenID
-* Use a security framework, such as Apache Spiro
+* Use a service based on *OAuth* or *OpenID*
+* Use a security framework, such as *Apache Spiro*
 * Let a team of security experts do it for you
 * Do it yourself, knowing that it might not be secure
 
@@ -131,7 +131,7 @@ The term is sometimes short for *database management system* (DBMS) is a compute
 See also: [catalog], [DBMS]
 
 ###  DBMS
-[DBMS]: dbms
+[DBMS]: #dbms
 A *database management system* (DBMS) is computer software to manage databases. It's the software (standalone or running as a service) that contains the databases. If it's a [relational] database, it's called a [RDBMS].  
 See also: [database], [catalog], [RDBMS].
 
