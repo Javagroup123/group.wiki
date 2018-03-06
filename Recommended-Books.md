@@ -60,7 +60,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * The Java Programming Language, Gosling, Arnold, Holmes.
 * Core Java, Vol 1 and 2, Cay Horstmann and Gary Cornell
 * Java How To Program, Deitel
-* Thinking in Java, Eckel
+* [Thinking in Java](http://www.mindviewinc.com/Books/downloads.html), Bruce Eckel 
 * Murach’s Java Programming, Mike Murach & Associates
 * Java Concurrency in Practice, Goetz, Bloch, Holmes, Lea, Tim, Bowbeer
 * Java Puzzlers - Traps, Pitfalls, And Corner Cases -Joshua Bloch, Neal Gafter
@@ -69,6 +69,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * Learning Java For Android Development, Jeff “JavaJeff” Friesen
 * Core JAVA An Integrated Approach Black book, Dr. R. Nageswararao
 * Wicked Cool Java, No Starch Publications
+* [Introduction to Programming Using Java](http://math.hws.edu/javanotes/), David J. Eck
 
 ## Mobile/Embedded Development Books [Java ME]:
 
@@ -82,6 +83,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 
 * Real World Java EE Patterns Rethinking Best Practices
 * Head First Servlets and JSP
+* [Core Servlets and JavaServer Pages](http://pdf.coreservlets.com/), Marty Hall and Larry Brown
 * Head First EJ, Kathy Sierra, Bert Bates
 * [FREE Core Servlets and JavaServer Pages  by Marty Hall and Larry Brown](http://pdf.coreservlets.com/)
 * Beginning JSP, JSF and Tomcat: Java Web Development, Giulio Zambon
