@@ -11,7 +11,7 @@ And **no attachments**. We only want questions and we don't want the file sectio
 4. Posts in standard **English** only. No slang, txtspk or l33tsp33k.
 5. No contest questions, **no job adverts**. Use a FB IT Jobs group or similar
 6. If you are a raw novice, don't be afraid to ask - there are no stupid questions.
-7. Before you ask, **use Google** and read your Java textbook, and the [Java API](https://docs.oracle.com/javase/9/docs/toc.htm)
+7. Before you ask, **use Google** and **read** your Java textbook, and the [Java API](https://docs.oracle.com/javase/9/docs/toc.htm) or the manual of whatever you are using.  
 8. Do not ask people to do your assignment - we won't. We will help you to do it.
 9. If your project is due in two days, and you haven't started yet - Forget it.
 10. **Be friendly** and diplomatic.
