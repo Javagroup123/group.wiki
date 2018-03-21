@@ -1,3 +1,5 @@
+For questions about your code you want to share that piece of code so we can help you. Here's how you do that.  
+
 Facebook will format any text and often destroys your source code. And even if it works it is hard to read :
 
 *   tabs are missing (wrong indentation)
