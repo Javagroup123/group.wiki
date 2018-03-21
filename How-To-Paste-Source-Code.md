@@ -32,10 +32,10 @@ If you want to post a **picture** you can do that here:
 ## Step 2: Paste your code!  
 There will be a text area to paste your code. Also configure your “paste” (choose language for syntax highlighting etc.).
 
-If you are getting an error make sure you paste it too. Paste the [complete stack trace](./Stack-Trace) if possible.
+If your question is about an error you get, make sure you paste it too. Paste the [complete stack trace](./Stack-Trace) if possible.
 
 ## Step 3: Give us your URL.
-It will give you an URL so you can link to your “paste”. You can post your URL on [facebook](https://www.facebook.com/groups/Javagroup123/ "Javagroup123") so others can see your code.
+It will give you a URL so you can link to your “paste”. You can post your URL on [facebook](https://www.facebook.com/groups/Javagroup123/ "Javagroup123") so others can see your code.
 
 <hr/>
 
