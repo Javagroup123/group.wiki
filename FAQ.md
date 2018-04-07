@@ -281,13 +281,17 @@ When boxed, some rules do not apply, because they are objects. So `NaN` as an ob
 All this is rather confusing for beginners, but is something a programmer must be aware of.
 
 ### How can I get arbitrary-precision decimal numbers?
-Just use [`java.math.BigDecimal`](https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html). It will use a larger array if needed. But it still can't represent infinitely long numbers.  
+Just use [`java.math.BigDecimal`](https://docs.oracle.com/javase/9/docs/api/java/math/BigDecimal.html). It will use a larger array if needed. But it still can't represent infinitely long numbers.  
 Example:
 ```
 BigDecimal a = new BigDecimal("0.1");
 BigDecimal b = new BigDecimal("0.2");
 System.out.println(a.add(b)); // 0.3
 ```
+More on this:  
+* https://blogs.oracle.com/corejavatechtips/the-need-for-bigdecimal
+* https://docs.oracle.com/javase/9/docs/api/java/math/BigDecimal.html
+
 ### What about currency?
 You can use the Money and Currency API (JSR 354, since Java 9) or just use an integer (or long) for the smallest fractions. For Euros, Dollars and such currencies you simply store cents and in representation you add the decimal point. 100 €-cents is shown as `€ 1.00` and you don't even need to use fractions for data storage or calculations.
 
