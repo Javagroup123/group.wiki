@@ -1,5 +1,3 @@
-# Recommended Books
-
 <img src="https://raw.githubusercontent.com/claudemartin/Javagroup123/master/miscellaneous/pictures/Books.jpg" alt="Some great books" width="640" height="249" />
 
 ## Recommended Publishers and Series 
@@ -126,6 +124,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 
 ## Web Development
 
+* [Mozilla Developer Network](https://developer.mozilla.org/)
 * [Wikipedia > Hypertext_Transfer_Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
 * [How Browsers Work (html5rocks.com)](https://www.html5rocks.com/en/tutorials/internals/howbrowserswork/)
 * w3schools.com:
