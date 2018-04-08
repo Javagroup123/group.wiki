@@ -25,7 +25,7 @@ See here: [How To Paste Source Code](./How-To-Paste-Source-Code)
 
 It's not the goal of this FAQ to be a complete list with all possible questions and answers.   
 Here's what you can do:  
-* Read your **text book** (see our [recommended rooks](./Recommended-Books))
+* Read your **text book** (see our [recommended books](./Recommended-Books))
 * Try the [**Really Big Index**](https://docs.oracle.com/javase/tutorial/reallybigindex.html)
 * **Search** the web (e.g. on Google) for an answer, but stay off crappy online tutorials.
 * **Ask** in our group, but abides by the given [**rules**](./Rules).
