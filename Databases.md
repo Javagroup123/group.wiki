@@ -25,7 +25,7 @@ Once you have decided which [DBMS](#dbms) you're using, you should read the "get
 
 ## How can I connect to my database?
 
-If you plan on running your database on a server and the application on the users computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, you can connect directly. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
+If you plan on running your database on a server and the application on the user's computer, you should not connect directly. Instead you should use an API, based on something like REST or SOAP. However, as a student you might just want to get your system running and so, if security doesn't matter, you can connect directly using [JDBC]. But then this is a question about networking (domains, firewalls, port forwarding etc.), which is not yet covered by this FAQ.
 
 To directly connect to a database from Java you use [JDBC] in most cases. Read the manual of your database system to see how you can use JDBC and what other alternatives there are. You might need a special JDBC driver (e.g. *Connector/J* for MySQL).  
 
@@ -109,7 +109,7 @@ Examples are: `user ↔ role;` `actor ↔ film;` `author ↔ book;`
 
 ### BLOB
 [BLOB]: #blob
-A **b**inary **l**arge **ob**ject is used to store binary data into a database. Most columns are text or number values, but some data needs to be stored as binary. 
+A **b**inary **l**arge **ob**ject is used to store binary data into a database. Most columns are text or number values, but some data needs to be stored as binary. The data is a sequence of octet-bytes.
 
 ### catalog
 [catalog]: #catalog
