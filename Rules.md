@@ -3,13 +3,13 @@
 _You can read the longer text version of the rules here: [How To Post Questions](./How-To-Post-Questions)_
 _It contains all rules, and explains how to post questions and avoid getting banned._
 
-1. Posts must be about Java, C, C++, C#, Android, PHP, **Computer Science** and so on. The post must contain a **question** about any such topic. We do not approve challenges, polls, quizzes, et cetera.
+1. Posts must be about Java, C, C++, C#, Android, PHP, **Computer Science** and so on. Your post **must contain a question** about any such topic. We do not approve challenges, polls, quizzes, et cetera.
 2. Do not send Admins or any other members a friend request without their consent.
 3. No contest questions, no adverts, **no spam**, no religious, political, nationalistic, sexist, homophobic, and soon.  
 **No backgrounds, no polls!** Questions with fancy pants styling or polls will not get approved.  
 And **no attachments**. **We only want questions** and we don't want the file section filled with attachments.
 4. Posts in standard **English** only. No slang, txtspk or l33tsp33k.
-5. No contest questions, **no job adverts**. Use a FB IT Jobs group or similar
+5. No contest questions, **no job adverts**. Use a FB IT Jobs group or similar. 
 6. If you are a raw novice, don't be afraid to ask - there are no stupid questions.
 7. Before you ask, **use Google** and **read** your Java textbook, and the [Java API](https://docs.oracle.com/javase/9/docs/toc.htm) or the manual of whatever you are using.  
 8. Do not ask people to do your assignment - we won't. We will help you to do it.
