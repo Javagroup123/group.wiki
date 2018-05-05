@@ -113,7 +113,20 @@ backup = null;
 
 ## How are Strings implemented in Java?
 
-In Java a `String` represents a sequence of *code units* in the UTF-16 format (as in many other languages, such as JavaScript, C#). A String is an object (instance of `java.lang.String`). The primitive type `char` is used (code unit), but some symbols (_code points_) need two chars (*surrogate pair*). The value of a String (which is a `char[]`) can not be altered. But there are mutable types such as `StringBuilder`. 
+The class `java.lang.String` models an immutable sequence of characters. 
+
+`String` is in the package `java.lang`, so you do not need to import it. And since you can use String literals (i.e. `String str = "hello";`), you do not need any constructors to create instances. The String class has many methods for String operations (such as `substring` and `indexOf`). For concatenation the infix operator `+` can be used.  
+
+Technical details (you will need to read the rest of this page to understand this):  
+In Java a `String` represents a sequence of *code units* in the UTF-16 format (as in many other languages, such as JavaScript, C#). A String is an object (instance of `java.lang.String`). `String` implements the interfaces `Serializable`, `Comparable<String>`, and `CharSequence`. The primitive type `char` is used for the API, for example the method `charAt`. However, in modern implementations of Java Strings can be _compacted_, so they use a `byte[]` and a field named `coder` for the encoding. If _Latin1_ is used (compact) then each byte represents one symbol (all code points need no more than 8 bits). If UTF-16 is used (not compacted) then two bytes are used per char (two or four per code point).   
+In many cases one char (_code unit_) represents one symbol, but some symbols (_code points_) need two chars (_surrogate pair_). The value of a String (which is a `byte[]`) can not be altered. But there are mutable types such as `StringBuilder`.  
+All this might seem rather confusing. This is due to backwards compatibility, when Strings in Java used to be just a wrapper for a `char[]`. Often it's better to just process _code points_. So have a look at the method `codePoints`. It allows you to process all _code points_ as integers. Converting it back to a String is still somewhat cumbersome in Java 10. But you can do this:
+
+```java
+var upper = "hello".codePoints().map(Character::toUpperCase)
+    .collect(StringBuilder::new, StringBuilder::appendCodePoint, StringBuilder::append)
+    .toString();
+```
 
 ## Where do I get the source code of the String class?
 
