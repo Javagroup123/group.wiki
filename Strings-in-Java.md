@@ -113,14 +113,20 @@ backup = null;
 
 ## How can I convert the character encoding of a string?
 
-If you have a `byte[]` from a stream (file or network) and you need to convert it you should always let Java do the work for you. When you need to construct a new String from converted data you can use the constructor `java.lang.String.String(byte[], int, int, Charset)`. To get the encoded bytes from a String you use `getBytes(Charset)`.  
+For reading you should just use `Files.readAllLines(Path, Charset)` or a `Reader`, with the appropriate `Charset`:
 ```java
-try(InputStream stream = ...) { // open a file or socket
-  byte[] data = new byte[1024]; // large enough buffer
-  int len = stream.read(data); // read up to 1024 bytes
-  String str = new String(data, 0, len, StandardCharsets.UTF_8); // interpret as UTF-8
-  byte[] cyrillic = str.getBytes(Charset.forName("ISO-8859-5")); // convert to Latin/Cyrillic
-}
+try (var stream = new FileInputStream(name)) {
+  try(var reader = new InputStreamReader(stream, StandardCharsets.UTF_8)) {
+     reader.read(buffer);
+     ...
+```
+This would treat the data as UTF-8. Use `BufferedReader` to read lines as Strings. 
+
+If you have a `byte[]` from somewhere and you need to convert it, you should still let Java do the work for you. You could use a `ByteArrayInputStream` to use the above approach. But when you have a byte array it's easier to just use the constructor `java.lang.String.String(byte[], int, int, Charset)`. To get the encoded bytes from a String you use `getBytes(Charset)`.  
+```java
+byte[] data = api.getData(); // some API gives you a byte[] instead of a Java String
+String str = new String(data, 0, data.length, Charset.forName("ISO-8859-5")); // read as Latin/Cyrillic
+byte[] utf8 = str.getBytes(StandardCharsets.UTF_8); // convert to UTF-8
 ```
 
 ## How are Strings implemented in Java?
