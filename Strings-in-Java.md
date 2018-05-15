@@ -190,7 +190,9 @@ If a text is transferred from one computer to another you need to make sure both
 
 ## What is US-ASCII?
 
-US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. A single code unit is only 7 bits, so it only knows 128 code points. However, there are many character sets that are based on US-ASCII. They use 8 bits and therefore have 256 code points. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (*Latin1*).
+US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. A single code unit is only 7 bits, so it only knows 128 code points. This is enough for A-Z, a-z. 0-9, some punctuation, and some control characters (e.g. backspace).
+However, there are many character sets that are based on US-ASCII. Many use 8 bits and therefore have 256 code points. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (*Latin1*).  
+This allows you to just cast a byte to char if ASCII is used. But this bears the risk that non-ASCII characters get misinterpreted. 
 
 ## What is ANSI?
 
