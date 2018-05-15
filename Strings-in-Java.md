@@ -111,6 +111,18 @@ backup = null;
 // GC can now remove the original String.
 ```
 
+## How can I convert the character encoding of a string?
+
+If you have a `byte[]` from a stream (file or network) and you need to convert it you should always let Java do the work for you. When you need to construct a new String from converted data you can use the constructor `java.lang.String.String(byte[], int, int, Charset)`. To get the encoded bytes from a String you use `getBytes(Charset)`.  
+```java
+try(InputStream stream = ...) { // open a file or socket
+  byte[] data = new byte[1024]; // large enough buffer
+  int len = stream.read(data); // read up to 1024 bytes
+  String str = new String(data, 0, len, StandardCharsets.UTF_8); // interpret as UTF-8
+  byte[] cyrillic = str.getBytes(Charset.forName("ISO-8859-5")); // convert to Latin/Cyrillic
+}
+```
+
 ## How are Strings implemented in Java?
 
 The class `java.lang.String` models an immutable sequence of characters. 
@@ -192,7 +204,7 @@ If a text is transferred from one computer to another you need to make sure both
 
 US-ASCII (often just ASCII) is short for American Standard Code for Information Interchange. It defines a character encoding standard and is rarely used today. A single code unit is only 7 bits, so it only knows 128 code points. This is enough for A-Z, a-z. 0-9, some punctuation, and some control characters (e.g. backspace).
 However, there are many character sets that are based on US-ASCII. Many use 8 bits and therefore have 256 code points. The term *extended ASCII* is used for such encodings. The now popular Unicode uses such an extended ASCII encoding as the first block (*Latin1*).  
-This allows you to just cast a byte to char if ASCII is used. But this bears the risk that non-ASCII characters get misinterpreted. 
+This allows you to just cast a byte to char if ASCII is used. But this bears the risk that non-ASCII characters get misinterpreted. See [here](#how-can-i-convert-the-character-encoding-of-a-string).
 
 ## What is ANSI?
 
