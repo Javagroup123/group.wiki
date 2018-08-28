@@ -54,13 +54,13 @@ This is different for other technologies. It doesn't make much sense to learn HT
 
 ## Core Java Books [Java SE] :
 
+* [Java](http://waltermilner.com/java/java.pdf), Walter Milner
 * Effective Java 2nd Edition, Joshua Bloch
 * The Java Programming Language, Gosling, Arnold, Holmes.
 * Core Java, Vol 1 and 2, Cay Horstmann and Gary Cornell
 * Java How To Program, Deitel
 * [Thinking in Java](http://www.mindviewinc.com/Books/downloads.html), Bruce Eckel 
 * Murach’s Java Programming, Mike Murach & Associates
-* Java Concurrency in Practice, Goetz, Bloch, Holmes, Lea, Tim, Bowbeer
 * Java Puzzlers - Traps, Pitfalls, And Corner Cases -Joshua Bloch, Neal Gafter
 * Head First Java, Kathy Sierra and Bert Bates
 * Beginning Java, Ivor Hortons
@@ -77,7 +77,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * J2ME & Gamin, Jason Lam
 * J2ME in a nutshe, O’Reilly
 
-## Enterprise Java Books [Java EE]:
+## Advanced Java / Enterprise Java Books [Java EE]:
 
 * Real World Java EE Patterns Rethinking Best Practices
 * Head First Servlets and JSP
@@ -86,6 +86,7 @@ This is different for other technologies. It doesn't make much sense to learn HT
 * [FREE Core Servlets and JavaServer Pages  by Marty Hall and Larry Brown](http://pdf.coreservlets.com/)
 * Beginning JSP, JSF and Tomcat: Java Web Development, Giulio Zambon
 * Beginning Java EE 7, Apress
+* Java Concurrency in Practice, Goetz, Bloch, Holmes, Lea, Tim, Bowbeer
 
 ## Frameworks Related Books:
 
