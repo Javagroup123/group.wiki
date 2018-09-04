@@ -28,7 +28,7 @@ Here's what you can do:
 * Read your **text book** (see our [recommended books](./Recommended-Books))
 * Try the [**Really Big Index**](https://docs.oracle.com/javase/tutorial/reallybigindex.html)
 * **Search** the web (e.g. on Google) for an answer, but stay off crappy online tutorials.
-* **Ask** in our group, but abides by the given [**rules**](./Rules).
+* **Ask** in our group, but abide by the given [**rules**](./Rules).
 
 All of this isn't that hard to do. But learning takes time and effort. 
 
