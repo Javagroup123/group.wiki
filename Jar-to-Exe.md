@@ -14,7 +14,7 @@ Why would it? A modern JVM will optimize the code at runtime. You can't know on 
 
 ### Will it be secured against code inspection?
 
-People can still easily decompile your code and see secret keys/passwords and the inner workings of you application. For security it doesn't do much other than a but of obfuscation. For this kind of obfuscation you can try ProGuard or yGuard. Or run your code on a server.
+People can still easily decompile your code and see secret keys/passwords and the inner workings of you application. For security it doesn't do much other than a bit of obfuscation. For this kind of obfuscation you can try ProGuard or yGuard. Or run your code on a server.
 
 ### Isn't a single File better?
 
@@ -29,7 +29,7 @@ However, the creators of [launch4j](http://launch4j.sourceforge.net/) argue that
 Here’s the official tutorial:  
 [Trail: Deployment](http://docs.oracle.com/javase/tutorial/deployment/)
 
-A “Self-Contained Application” is probably what you want. This explains how to use the _Java Packager tool_. It let’s you create packages for Mac and Linux too.
+A “Self-Contained Application” is probably what you want. This explains how to use the _Java Packager tool_. It let’s you create packages for Mac and Linux too. There are commercial alternatives that do the same and more.
 
 ## Java 9 and newer:
 
