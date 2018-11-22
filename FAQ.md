@@ -70,6 +70,13 @@ Don't get held back at learning the more relevant new technologies. Here are the
 Install the [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which comes with source code, and open the unit of that type. You can see all the code and even step through it with a debugger.  
 Or just read the online Java API reference: https://docs.oracle.com/javase/8/docs/api/index.html  
 
+## What are the differences between _X_ and _Y_?
+
+These questions are impossible to answer. What would you expect for this question:  
+_What is the difference between blue and red?_  
+Both are colours and they are not the same. If you ask for the differences of Java and C# you get a similar answer, but it wouldn't really help you. And actual list of all differences would be interminably long. We could try to give you a short list of some key differences, but for that we'd need to know why you are interested in them. "One is by Oracle and one by Microsoft" might be completely irrelevant for you.  
+Just learn both and see for yourself. 
+
 ## What should my Java code look like?
 
 You can read the Java Code Conventions:  
