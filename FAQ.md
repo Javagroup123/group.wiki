@@ -130,13 +130,13 @@ We often get this question. Sometimes about languages (e.g. Java vs Python) and 
 
 Ask yourself these questions instead: 
 * Which is better: Spanish or Chinese? 
-* Which is better: A hammer of a screw driver? 
+* Which is better: A hammer or a screw driver? 
 
 Chinese isn't always better just because there are more Chinese speakers worldwide than Spanish, English and Arabic speakers together. In the field of computer science you are probably better off learning English.  
 A screw driver is not the right tool to put in nails. No matter how much you think your screw driver is a [*golden hammer*](https://en.wikipedia.org/wiki/Law_of_the_instrument).  
 Once you understand this, you should see how useless the question is. It won't actually get you anywhere. 
 
-To be a good programmer you should learn many languages and tools. Learn Java, Python, Haskell, C++, Swift, etc. You don't need to learn every language. It's probably safe to say that you don't need COBOL. But even this could be useful to learn more about the history of programming languages and have a better understanding of programming languages in general. 
+To be a good programmer you must learn many languages and tools. Learn Java, Python, Haskell, C++, Swift, etc. You don't need to learn every language. It's probably safe to say that you don't need COBOL. But even this could be useful to learn more about the history of programming languages and have a better understanding of programming languages in general. 
 
 Some things to remember:
 * Languages have **no speed**. So Java is not *faster* or *slower* than any other language. Just like Russian isn't faster than German. Or ask yourself how many meters per second faster Java could be.
@@ -145,12 +145,12 @@ Some things to remember:
 * There are always **flaws in every language**. As soon as the specifications are finished everyone is a little wiser and there are things that could have been designed better. The name `NullPointerException` is quite silly for a language without pointers. But you can find such gaffes in every language. 
 * Those who claim that some language is better than others usually just lack experience and don't know the fields in which the other languages would be better suited. Someone who has never seen a screw would not understand the purpose of a screw driver. They simply need to broaden their horizons.
 
-Read the next answer als well.
+Read the next answer as well.
 
 ## Which is the most important language to learn?
 It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
 
-Read the previous answer als well.
+Read the previous answer as well.
 
 ## What topic should I pick for my final project?
 We can't pick a topic for you. But here is a quick guide, so you can pick your own topic:
@@ -190,7 +190,7 @@ Unless you actually need something done in real time, it's something else you're
 
 First off: it's not the same as *real time* (see above).  
 The *real world* is everything that isn't just hypothetical or virtual. Anything that exists in reality.
-For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *FindBugs*), which would be a real world application of such a tool. But a tool to check if a program will always halt is only theoretical - [it doesn't exist in the real world](https://en.wikipedia.org/wiki/Halting_problem). 
+For example there are *real world examples* and *real world applications*. In tutorials you will find many examples that are not real world. "Hello World" is not used in the real world. However, you could find real world examples of bugs, such as *possible null pointer dereference* and *buffer overflows*. You can find them using an analysis tool (such as *SpotBugs*), which would be a real world application of such a tool. But a tool to check if a program will always halt is only theoretical - [it doesn't exist in the real world](https://en.wikipedia.org/wiki/Halting_problem). 
 
 *Real-world* (with a hyphen) is the same as *real world*.
 
