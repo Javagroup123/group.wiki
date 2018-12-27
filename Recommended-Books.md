@@ -20,6 +20,9 @@ Here are some popular publishers and their series:
   * "...: The Definitive Guide": comprehensive guide for programmers
 * [informIT](http://www.informit.com/) / Addison-Wesley
   * ["Effective ..."](http://www.informit.com/imprint/series_detail.aspx?st=61267): helps becoming a professional
+* [Deitel](https://deitel.com/)
+  * "... How to Program": Rich coverage of fundamentals and advanced topics.
+  * "... for Programmers": Subset of *How to Program*, geared to people moving from one language to another. 
 * [No Starch Press](https://www.nostarch.com/)
   * "Wicked Cool ...": solve your problems in a _wicked cool_ way
  
