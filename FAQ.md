@@ -272,6 +272,49 @@ This example shows that `0.3` can be the result of some calculation:
 And this explains why you should never use `==`, `>`, `<=`, etc. for comparison of floating point numbers:  
 `System.out.println(3d/10d == .2+.1); // false`
 
+### Why is (1234567890F == 1234567936F)?
+
+(Note: The suffixes `L`, `F` and `D` are used in Java to tell the compiler that the number is a `long`, `float`, `double`, respectively.)
+
+The problem with imprecision get's worse when the numbers are far away from zero (positive or negative). This code prints `1234567936.000000`:
+
+```java
+  float f = 1234567890F;
+  System.out.printf("%f", f);
+```
+
+Float only has a _Mantissa_ of 23 bits. That's why `2^23` is the largest `float` number that still matches the `int` value.
+After that you get imprecision larger than 1. And that's why you get `true` for `1234567890F == 1234567936F`.  
+Double has 52 bits for the Mantissa. The largest number is `2^53`, which is equal to `9007199254740992L`. There is no way to represent `9007199254740992D`.
+
+Try this code to see how it behaves around the largest long integer representable by double:
+```java
+public static void main(String[] args)  {
+  long two53 = java.math.BigDecimal.valueOf(2).pow(53).longValue();
+  for (long i = two53 - 5; i < two53 + 5; i++) {
+    double  f = i;
+    if(two53 == i) System.out.print("2^53: ");
+    System.out.printf("%d = %.0f; %s %s %n", i, f, ((double) i) == f, ((long) f) == i);
+  }
+}
+```
+
+### Floating point numbers as ranges.
+
+Think of a floating point number as a range on the number line of real numbers or a small subset of ℝ. A set is a collection of elements. A range of numbers is a kind of set, as it is a subset of continuous elements of some other ordered set, defined by a start and an end. In programming we usually include the start and exclude the end. 
+
+Integers are sometimes the result of rounding. We say 55 mm, when it's actually 55.10942846 mm simply because it's precise enough. So 15 mm could be anything from 14.5 mm to 15.5 mm. 
+
+IEEE is similar to that, but the _length_ of the range (i.e. difference between start and end, as the cardinality is always infinite) depends on how close it is to 0. You can easily write the code to see that 1000F includes 1000.00001F, but 1F does not include 1.00001F. 
+
+That’s not such a strange concept. You should already be familiar with this:   
+Distance Earth to Sun: 149.6E9 metres  
+Radius of Cobalt atom: 1.52E−10 metres  
+
+Now add one metre to these values. An astrophysicist wouldn't mind so much. But a chemist would have to think you are crazy. It depends on the order of magnitude. IEEE 754 incorporates this. 
+
+See `Math.ulp` for the unit in the last place. It lets you see how imprecise a value might be. The ulp for one million is 0.0625. There are other interesting methods, such as `nextAfter`.
+
 ### Infinity and NaN
 
 IEEE 754 also knows _infinity_. So it actually defines that `x/0 = ±∞` with x ≠ 0, ± is the same sign as x has and it does not throw an `ArithmeticException`. Then there is a value for _not a number_. You get `NaN` if the result is in any way _not a number_ (i.e. _undefined_ or _not computable_):
@@ -289,7 +332,7 @@ Pi (π) is not rational, so Math.PI is only an approximation.
 You can use the keyword `strictfp`. See: https://en.wikipedia.org/wiki/Strictfp   
 -0 and +0 are two values, but they are equal.   
 When boxed, some rules do not apply, because they are objects. So `NaN` as an object is equal to another object representing `NaN`. Both negative and positive boxed zero are distinct objects.   
-All this is rather confusing for beginners, but is something a programmer must be aware of.
+All this is rather confusing for beginners, but is something a programmer must be aware of. Imprecision isn't that hard to grasp. But there are some things about IEEE 754 that are very confusing. Make sure you understand it well.
 
 ### How can I get arbitrary-precision decimal numbers?
 Just use [`java.math.BigDecimal`](https://docs.oracle.com/javase/9/docs/api/java/math/BigDecimal.html). It will use a larger array if needed. But it still can't represent infinitely long numbers.  
