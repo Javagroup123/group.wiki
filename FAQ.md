@@ -285,7 +285,7 @@ The problem with imprecision get's worse when the numbers are far away from zero
 
 Float only has a _Mantissa_ of 23 bits. That's why `2^23` is the largest `float` number that still matches the `int` value.
 After that you get imprecision larger than 1. And that's why you get `true` for `1234567890F == 1234567936F`.  
-Double has 52 bits for the Mantissa. The largest number is `2^53`, which is equal to `9007199254740992L`. There is no way to represent `9007199254740992D`.
+Double has 52 bits for the Mantissa. The largest number is `2^53`, which is equal to `9007199254740992L`. 
 
 Try this code to see how it behaves around the largest long integer representable by double:
 ```java
@@ -314,6 +314,8 @@ Radius of Cobalt atom: 1.52E−10 metres
 Now add one metre to these values. An astrophysicist wouldn't mind so much. But a chemist would have to think you are crazy. It depends on the order of magnitude. IEEE 754 incorporates this. 
 
 See `Math.ulp` for the unit in the last place. It lets you see how imprecise a value might be. The ulp for one million is 0.0625. There are other interesting methods, such as `nextAfter`.
+
+Each floating point value as one **string representation** that represents the range. It's always the shortest, but at least has ".0" just to show that it's not an integer. Only the negative sign is used. I.e. negative zero is "-0.0", but positive zero is just "0.0". Larger numbers get represented using "E" (aEb = a×10ᵇ). `9007199254740992D` is "9.007199254740992E15", but it also includes `9007199254740993D`. These string representations can also be used in Java code.
 
 ### Infinity and NaN
 
