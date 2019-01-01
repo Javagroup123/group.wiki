@@ -283,9 +283,9 @@ The problem with imprecision get's worse when the numbers are far away from zero
   System.out.printf("%f", f);
 ```
 
-Float only has a _Mantissa_ of 23 bits. That's why `2^23` is the largest `float` number that still matches the `int` value.
+Float (single-precision) only has a [_Mantissa_](https://en.wikipedia.org/wiki/Significand) of 23 bits stored resulting in 24 bits of precision. That's why `2^24` is the largest `float` number that still matches the `int` value.
 After that you get imprecision larger than 1. And that's why you get `true` for `1234567890F == 1234567936F`.  
-Double has 52 bits for the Mantissa. The largest number is `2^53`, which is equal to `9007199254740992L`. 
+Double has 52 bits for the Mantissa, which gives 53 bits of precision. The largest number is `2^53`, which is equal to `9007199254740992L`. Adding one (i.e. `d++`) does nothing while adding a bit more than one gives you 9007199254740994. You can also use `Math.nextAfter(start, direction)` to increment to the next possible value.
 
 Try this code to see how it behaves around the largest long integer representable by double:
 ```java
