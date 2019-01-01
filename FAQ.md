@@ -303,9 +303,9 @@ public static void main(String[] args)  {
 
 Think of a floating point number as a range on the number line of real numbers or a small subset of ℝ. A set is a collection of elements. A range of numbers is a kind of set, as it is a subset of continuous elements of some other ordered set, defined by a start and an end. In programming we usually include the start and exclude the end. 
 
-Integers are sometimes the result of rounding. We say 55 mm, when it's actually 55.10942846 mm simply because it's precise enough. So 15 mm could be anything from 14.5 mm to 15.5 mm. 
+Integers are sometimes the result of rounding. We say 55 mm, when it's actually 55.10942846 mm simply because it's precise enough. So 55 mm could be anything from 54.5 mm to 55.5 mm. Everyone working with the values has to be aware of the imprecisions. 
 
-IEEE is similar to that, but the _length_ of the range (i.e. difference between start and end, as the cardinality is always infinite) depends on how close it is to 0. You can easily write the code to see that 1000F includes 1000.00001F, but 1F does not include 1.00001F. 
+IEEE is similar to that, but the _length_ of the range (i.e. distance between start and end, as the cardinality is always infinite) depends on how close it is to 0. You can easily write the code to see that 1000F includes 1000.00001F, but 1F does not include 1.00001F. 
 
 That’s not such a strange concept. You should already be familiar with this:   
 Distance Earth to Sun: 149.6E9 metres  
