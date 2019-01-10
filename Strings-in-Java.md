@@ -187,7 +187,7 @@ To understand how this is done you need to read the specifications of UTF-16 / U
 
 ## What is *java.nio.charset.Charset*?
 
-This class has a misleading name. It describes an encoding as a "between sequences of sixteen-bit Unicode code units and sequences of bytes". UTF-8 and UTF-16 are different encodings for the same character set. It should have been named `Encoding` and `StandardCharset` should have been `StandardEncoding`. 
+This class has a misleading name. It describes an encoding as a "[mapping between sequences of sixteen-bit Unicode code units and sequences of bytes](https://docs.oracle.com/javase/10/docs/api/java/nio/charset/Charset.html)". UTF-8 and UTF-16 are different *encodings* for the same *character set* (namely Unicode). It should have been named `Encoding` instead and `StandardCharset` should have been `StandardEncoding`. 
 But they are aware of it and blame it on the IETF:
 
 > The name of this class is taken from the terms used in RFC 2278. In that document a charset is defined as the combination of one or more coded character sets and a character-encoding scheme. (This definition is confusing; some other software systems define charset as a synonym for coded character set.)
