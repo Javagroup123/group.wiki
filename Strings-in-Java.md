@@ -185,6 +185,15 @@ The character 'A' is 65 in many charsets (see above) and that's `100 0001` in bi
 
 To understand how this is done you need to read the specifications of UTF-16 / UTF-8. UTF-16 supports BE and LE format (see next question). 
 
+## What is *java.nio.charset.Charset*?
+
+This class has a misleading name. It describes an encoding as a "between sequences of sixteen-bit Unicode code units and sequences of bytes". UTF-8 and UTF-16 are different encodings for the same character set. It should have been named `Encoding` and `StandardCharset` should have been `StandardEncoding`. 
+But they are aware of it and blame it on the IETF:
+
+> The name of this class is taken from the terms used in RFC 2278. In that document a charset is defined as the combination of one or more coded character sets and a character-encoding scheme. (This definition is confusing; some other software systems define charset as a synonym for coded character set.)
+
+And there you can find a [_historical note_](https://www.ietf.org/rfc/rfc2278.txt), which explains why "charset" was used instead of "encoding".
+
 ## What is *endianness*?
 
 *Big-endian* and *little-endian* are two different formats to store or transmit a number that is wider than a single byte. A byte is usually 8 bits. That's enough for 0 to 255 (unsigned) or -127 to 128 (signed). UTF-16 (see below) needs two bytes per code unit (=16 bits). So there are two possible byte orders of UTF-16. To know which it is you can use a *byte order mark* (see next).
