@@ -3,7 +3,7 @@
 _You can read the longer text version of the rules here: [How To Post Questions](./How-To-Post-Questions)_
 _It contains all rules, and explains how to post questions and avoid getting banned._
 
-1. Posts must be about Java, C, C++, C#, Android, PHP, **Computer Science** and so on. Your post **must contain a question** about any such topic. We do not approve challenges, polls, quizzes, et cetera.
+1. Posts must be about Java, C, C++, C#, Android, PHP, **Computer Science** and so on. Your post **must contain a question** about any such topic. We do not approve challenges, polls, quizzes, jokes, et cetera.
 2. Do not send Admins or any other members a friend request without their consent.
 3. No contest questions, no adverts, **no spam**, no religious, political, nationalistic, sexist, homophobic, and soon.  
 **No backgrounds, no polls!** Questions with fancy pants styling or polls will not get approved.  
