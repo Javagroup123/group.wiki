@@ -1,5 +1,7 @@
 <img src="https://raw.githubusercontent.com/claudemartin/Javagroup123/master/miscellaneous/pictures/Books.jpg" alt="Some great books" width="640" height="249" />
 
+Note: We recommend books that help you become a good programmer. These books are often not easy to read because the topics are complex and hard to grasp. If you only want to pass the school exams you should just use the books recommended by your teachers.
+
 ## Recommended Publishers and Series 
 
 Some publishers have series of books that all have similar titles. Often those series are for beginners or professionals. So if you are interested in a topic you can just check if there's is a book in one of those series.
@@ -28,7 +30,7 @@ Here are some popular publishers and their series:
  
 There are also some authors that are known to have provided some of the best books for Java. If you hold a book in your hands, that is written by James Gosling, Kathy Sierra, Brian Goetz, Joshua Bloch, Martin Fowler, Angelika Langer, Antonio Goncalves, or Robert C. Martin, it is certainly worth the money. 
 
-Not all books are good. For example those by Herbert Schildt (i.e. "Java: The Complete Reference") are known to contain some errors. Read reviews and don't just pick the one that looks _easy_.
+Not all books are good. For example those by Herbert Schildt (i.e. "Java: The Complete Reference") and by Dr. Nageswara Rao (i.e. "Core Java: An Integrated Approach") are known to contain some errors. Read reviews by experts and don't just pick the one that looks _easy_ or is recommended by students because it's easy to read.
 
 ## Online Resources
 
@@ -82,7 +84,7 @@ Inform yourself about larger changes. The same is true for other technologies. I
 * Java ME Game Programmin,John P. Flynt and Martin Wells
 * Wireless Game Development in Java with MIDP 2.0, Ralph Barbagallo
 * J2ME & Gamin, Jason Lam
-* J2ME in a nutshe, O’Reilly
+* J2ME in a nutshell, O’Reilly
 
 ## Advanced Java / Enterprise Java Books [Java EE]:
 
