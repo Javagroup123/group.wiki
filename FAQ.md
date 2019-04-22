@@ -214,7 +214,7 @@ All methods should be one of these:
 
 * `abstract`: No implementation block, must be implemented in some extending class.
 * `final`: Implementation is given and can't be overridden.
-* _empty _or _trivial_ (`default` if in an interface): Implementation is empty or based on simple calls to abstract methods (no complex logic). The method is documented with precise rules for overriding.
+* _empty_ or _trivial_ (`default` if it's in an interface): Implementation is empty or based on simple calls to abstract methods (no complex logic). The method is documented with precise rules for overriding.
 
 Example code with fragile base class problem:
 * [Interface](https://github.com/Javagroup123/group/blob/master/code/FBCP/SomeInterface.java)
