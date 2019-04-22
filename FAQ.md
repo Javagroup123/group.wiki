@@ -198,6 +198,29 @@ For example there are *real world examples* and *real world applications*. In tu
 
 Your text book explains them all. And there is a great tutorial by Oracle on [Object-Oriented Programming Concepts](https://docs.oracle.com/javase/tutorial/java/concepts/). But it is difficult for beginners to understand the different types of types in OOP/Java. The keyword `abstract` is confusing because to describe an _abstract idea_ you use an interface (such as `Set`, `List` or `Map`). For a partial implementation of basic state and behaviour you use an _abstract class_ (such as `AbstractSet`, `AbstractList` or `AbstractMap`). Then, to fully implement the idea, you use a _class_ (such as `HashSet`, `LinkedList` or `EnumMap`).
 
+See the next question.
+
+## Should I use abstract classes or interfaces?
+
+In most cases it's best to start with an interface. You always should have an interface, because that allows you to have different implementations (including dynamically created mocks for testing). Abstract classes are good for everything that is usually the same in a large set implementations. Or as a base implementation for most implementations that don't rely too much on optimisation. 
+
+The next question is also about the design of interfaces and abstract classes.
+
+## Should methods be final?
+
+Overrides often cause the [fragile base class problem](https://en.wikipedia.org/wiki/Fragile_base_class). Making methods final whenever possible is great way to get a stable design because nobody can override that method and introduce problems. Classes that containing non-final methods are often fragile, which is to be prevented. But not all methods can be final.
+
+All methods should be one of these:
+
+* `abstract`: No implementation block, must be implemented in some extending class.
+* `final`: Implementation is given and can't be overridden.
+* _empty _or _trivial_ (`default` if in an interface): Implementation is empty or based on simple calls to abstract methods (no complex logic). The method is documented with precise rules for overriding.
+
+Example code with fragile base class problem:
+* [Interface](https://github.com/Javagroup123/group/blob/master/code/FBCP/SomeInterface.java)
+* [Abstract Class](https://github.com/Javagroup123/group/blob/master/code/FBCP/AbstractClass.java)
+* [Implementation](https://github.com/Javagroup123/group/blob/master/code/FBCP/PredicateImplementation.java)
+
 ## Does Java have functions?
 
 No and yes. On a language level it only has *methods* and *constructors*. So methods (such as setters and getters) should always be called methods, not functions. 
