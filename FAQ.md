@@ -208,11 +208,11 @@ The next question is also about the design of interfaces and abstract classes.
 
 ## Should methods be final?
 
-Overrides often cause the [fragile base class problem](https://en.wikipedia.org/wiki/Fragile_base_class). Making methods final whenever possible is great way to get a stable design because nobody can override that method and introduce problems. Classes that containing non-final methods are often fragile, which is to be prevented. But not all methods can be final.
+Overrides often cause the [fragile base class problem](https://en.wikipedia.org/wiki/Fragile_base_class). Making methods final whenever possible is a great way to get a stable design because nobody can override that method and introduce problems. Classes that contain non-final methods are often fragile, which is to be prevented. But not all methods can be final. That's why it's important do document non-final methods in detail so that programmers know how to override them correctly.
 
 All methods should be one of these:
 
-* `abstract`: No implementation block, must be implemented in some extending class.
+* `abstract`: There's no implementation block, must be implemented in some extending class.
 * `final`: Implementation is given and can't be overridden.
 * _empty_ or _trivial_ (`default` if it's in an interface): Implementation is empty or based on simple calls to abstract methods (no complex logic). The method is documented with precise rules for overriding.
 
