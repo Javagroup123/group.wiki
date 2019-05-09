@@ -5,7 +5,7 @@ This FAQ page only answers questions about databases (relational or NoSQL). See 
 
 ## Which database should I use?
 
-Assuming that you are using Java, you can just use [Java DB]. Or any similar Java-based database, such as HSQLDB. It doesn't need to be installed and is easy to use. You don't need to run a service and users don't need to install anything.
+Assuming that you are using Java, you can just use [Java DB]. Or any similar Java-based database, such as HSQLDB. They are written in Java and they are easy to use. You don't need to run a service and users don't need to install anything.
 
 [Java DB]: http://www.oracle.com/technetwork/java/javadb/overview/index.html "Oracle's distribution of Derby database"
 
