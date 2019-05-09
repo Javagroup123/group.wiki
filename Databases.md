@@ -42,7 +42,7 @@ That doesn't mean that it's not an option to store *salted hash values* of passw
 * Do it yourself, knowing that it might not be secure
 
 ### How do I hash passwords?
-First off: **NEVER USE MD5!** If you have a book that recommends it, trash it so it can be recycled for something better. The same goes for all other outdated, insecure hashing algorithms, especially those you wrote yourself.
+First off: **NEVER USE MD5 OR SHA1!** The same goes for all other outdated, insecure hashing algorithms, especially those you wrote yourself. If you have a book that recommends a certain algorithm, trash it so it can be recycled for something better. A good book would tell you to use something that is currently secure. 
 
 It's important that you understand that passwords aren't secured just because you use some hash. You need to salt the data, you need to make sure you prevent timing attacks, you must always use modern, secure algorithms, and you should not just follow some crappy online tutorial written by amateurs.  
 It would be too much to explain all this in a simple FAQ, so we simply link to the following site.   
@@ -59,7 +59,7 @@ There are two approaches (assuming you mean a relational database):
 Method 1 will mean the database size is very large (but no larger than method 2 if you add the folder size) and complete backups/SQL dumps take a long time.
 Method 2 means the database itself is not complete. So if you backup or move the database, you need to backup or move the image folder as well.
 
-A file system is a tree-structured database for files. So you already have what you need. But it doesn't allow you to store any metadata other than file names and you might get bad performance when there are too many files in one folder (a folder is a list of file names and inode numbers).  
+A file system is a tree-structured database for files. So you already have what you need. But it doesn't allow you to easily store any metadata other than file names (although you could also store a JSON file per data file) and you might get bad performance when there are too many files in one folder (a folder is a list of file names and inode numbers).  
 Another option is to use a database that is actually designed to store documents including meta data. This could still mean that you need two databases: *relational* (SQL) and *document* (BSON or similar format).
 
 ## What is SQL injection and why should I care?
