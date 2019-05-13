@@ -258,7 +258,7 @@ Here's an example:
 
 ## Should I use finalize?
 
-No. The method `Object.finalize()` should be avoided. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Bloch for more information:
+No. The method `Object.finalize()` should be avoided. Since Java 9 it is deprecated. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Bloch for more information:
 https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
 
 In most cases you should instead use `try-with-resource`. For that you implement `AutoCloseable` and then use it like this:  
@@ -271,6 +271,16 @@ try(Foo foo = new Foo()) {
 
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
 Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
+
+## Should I use java.io.Serializable?
+
+No. Just like finalize (see above) this is something the language offers but that does not mean you should use it. Some frameworks might allow you to make your beans serializeable, but then the framework has full control over the data and can make sure it can't be manipulated. And that's the problem. An attacker can send malicious data to your server, where it is deserialized. This can be used to attack your system. There is a [chapter](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/ch12.xhtml) on this in "Effective Java", which explains how you can prevent certain attacks. The first item is "Prefer alternatives to Java serialization".
+
+There is not much to think about when it comes to avoiding something with a massive security issue. And it makes little sense to use it where it might not matter now, like storing session data locally. Wouldn't you want to use something that is not inherently unsafe?
+
+What you can use instead is **JAX-B**:  
+https://docs.oracle.com/javase/tutorial/jaxb/intro/index.html  
+It allows you to read and write your objects as XML and JSON (both text based). The security risks are much lower, so you can even use this to read data coming from a client. And you can use both XML and JSON with any programming language. Serializable, on the other hand, only works with Java and only with the exact same code base.
 
 ## IEEE 754  
 We often get questions such as:  
