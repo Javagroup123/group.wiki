@@ -74,7 +74,7 @@ Or just read the online Java API reference: https://docs.oracle.com/javase/8/doc
 
 These questions are impossible to answer. What would you expect for this question:  
 _What is the difference between blue and red?_  
-Both are colours and they are not the same. If you ask for the differences of Java and C# you get a similar answer, but it wouldn't really help you. And actual list of all differences would be interminably long. We could try to give you a short list of some key differences, but for that we'd need to know why you are interested in them. "One is by Oracle and one by Microsoft" might be completely irrelevant for you.  
+Both are colours and they are not the same. If you ask for the differences of Java and C# you get a similar answer, but it wouldn't really help you: Both are programming languages, but they are not the same. An actual list of all differences would be interminably long. We could try to give you a short list of some key differences, but for that we'd need to know why you are interested in them. "One is by Oracle and one by Microsoft" might be completely irrelevant for you.  
 Just learn both and see for yourself. 
 
 ## What should my Java code look like?
@@ -142,7 +142,8 @@ Some things to remember:
 * Languages have **no speed**. So Java is not *faster* or *slower* than any other language. Just like Russian isn't faster than German. Or ask yourself how many meters per second faster Java could be.
 * Nearly all programming languages are **Turing-complete**. So your favourite language isn't more powerful than any other language. 
 * **Metrics**, such as *lines of code*, are always linked to other properties, such as *readability*. Too many lines for a simple task is bad when there's much *boilerplate code*. But short code that is hard to read is also not optimal. In theory you could design a language that only needs a single keyword to program a banking system. But then you'd just have a language with a keyword for every conceivable software. That's not what we need. Java has about 50 keywords. Some have more, some have fewer. 
-* There are always **flaws in every language**. As soon as the specifications are finished everyone is a little wiser and there are things that could have been designed better. The name `NullPointerException` is quite silly for a language without pointers. But you can find such gaffes in every language. 
+* A language should not be easy for beginners. Brainfuck is a language with only eight simple commands. It could not be any simpler. Just learn those eight commands and you know everything there is to know about that language. But it's not useful, which becomes clear when you look at Brainfuck code. A good language tries to be efficient for professionals. Try to become one.
+* There are always **flaws in every language** and APIs. As soon as the specifications are finished everyone is a little wiser and there are things that could have been designed better. The name `NullPointerException` is quite silly for a language without pointers. But you can find such gaffes in every language (except some simplistic esoteric languages). 
 * Those who claim that some language is better than others usually just lack experience and don't know the fields in which the other languages would be better suited. Someone who has never seen a screw would not understand the purpose of a screw driver. They simply need to broaden their horizons.
 
 Read the next answer as well.
@@ -150,7 +151,7 @@ Read the next answer as well.
 ## Which is the most important language to learn?
 It's English. Most technical literature, documentation etc. is in English. Even the programming languages use English keywords. So the one language you must learn is English. When it comes to programming languages it is important to know paradigms and concepts. Learn object oriented and functional programming, imperative and declarative programming, parallel computing, metaprogramming, and so on. Learn many programming languages. Java is a good start, but just one probably won't be enough.
 
-Read the previous answer as well.
+Read the previous answer as well (unless you already read it, we don't want you stuck in an infinite loop).
 
 ## What topic should I pick for my final project?
 We can't pick a topic for you. But here is a quick guide, so you can pick your own topic:
@@ -178,7 +179,7 @@ There are many sites with open source projects:
 ### What is *real time*?
 
 First off: it's not the same as *real world* (see below).  
-In programming the term is used to describe anything that needs to be done without noticeable delay, before the result would become out-of-date. *Real time computing* describes systems that need to do something in *real time*. In Java that means the JVM must not do any garbage collection while some important event needs to be handled. This can be done by configuration of the JVM (JVM tweaking). But this also has an impact on hardware [requirements] and how the system is programmed.  
+In programming the term is used to describe anything that needs to be done without noticeable delay, before the result would become out-of-date. *Real time computing* describes systems that need to do something in *real time*. In Java that means the JVM must not do any garbage collection while some important event needs to be handled. This can be done by configuration of the JVM (JVM tweaking) and using some special GC implementation for that task. But this also has an impact on hardware [requirements] and how the system is programmed.  
 
 As a beginner you might do a project where real time is relevant. For example video processing, where the video needs to be shown without any noticeable delay. Augmented reality is a popular thing for mobile apps, which alters the video in real time. (This was a *real world* example of *real time*.)
 
@@ -202,7 +203,7 @@ See the next question.
 
 ## Should I use abstract classes or interfaces?
 
-In most cases it's best to start with an interface. You always should have an interface, because that allows you to have different implementations (including dynamically created mocks for testing). Abstract classes are good for everything that is usually the same in a large set implementations. Or as a base implementation for most implementations that don't rely too much on optimisation. 
+In most cases it's best to start with an interface. You always should have an interface, because that allows you to have different implementations (including dynamically created mocks for testing). Abstract classes are good for everything that is usually the same in many implementations. Or as a base implementation for most implementations that don't rely too much on optimisation. `AbstractList` is a good example of this. For a highly optimised `List` you would not use it. But to just quickly implement the `List` interface you can use it.
 
 The next question is also about the design of interfaces and abstract classes.
 
