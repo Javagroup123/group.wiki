@@ -286,14 +286,14 @@ It allows you to read and write your objects as XML and JSON (both text based). 
 ## IEEE 754  
 We often get questions such as:  
 ### Why is 0.2 + 0.1 not 0.3?  
-A computer stores all data as a series of bits (0 or 1). So unless you let the computer use up all your memory there will always be a certain (im)precision. Primitive data types (`boolean`, `int`, `double`) have a certain size. The JVM uses 4 bytes for `float` and 8 bytes for `double` values. So there is only a certain finite set of values available. 
+A computer stores all data as a series of bits (0 or 1). So even if you let the computer use up all your memory there will always be a certain imprecision on fractions. Primitive data types (`boolean`, `int`, `double`) have a certain size. The JVM uses 4 bytes for `float` and 8 bytes for `double` values. So there is only a certain finite set of values available. 
 
 Since this is binary (base 2) you get infinite positions after the decimal point for values such as:
 ```
  1/(2*5) = 0.1₁₀ = 0.0001 (1001)⋯₂
 ```
 
-Just as `1/3` is `0.(3)⋯` in decimal. `0.2` is `1/5`, but five is a primary number. Five can not be represented as a multiple of twos and `0.1` is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than `0.2+0.1` and this is then represented as 0.30000000000000004 as seen here:
+Just as `1/3` is `0.(3)⋯` in decimal. `0.2` is `1/5`, but five is a primary number. Five can not be represented as a multiple of twos. The value `0.1` is just half of that, so the same applies. The number used by the computer is a tiny bit above the actual value you might expect. So the sum of both are two tiny bits greater than `0.2+0.1` and this is then represented as 0.30000000000000004 as seen here:
 
 `System.out.println(.2 + .1); // 0.30000000000000004`
 
