@@ -289,6 +289,15 @@ boolean equal = s1.equals(s2);
 `equalsIgnoreCase` does the same but ignores case.  
 To prevent *null pointer exceptions* you can use [`Objects.equals`](https://docs.oracle.com/javase/8/docs/api/java/util/Objects.html#equals-java.lang.Object-java.lang.Object-) instead. 
 
+### == vs. equals()
+
+Strings are just regular objects. So the difference between `==` and `equals()` is the same as it is for `List`, `int[]`, `File` etc. 
+
+* The == operator compares references
+* [`equals()`](https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html#equals(java.lang.Object)) compares object states.
+
+The object state of a String is the array of bytes it holds. Those are compared by `equals()`. Two Strings could contain the same data but since they are two separate objects, they are no the same when compared using `==`.
+
 ## Further reading
 
 Here are some useful links:
