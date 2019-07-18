@@ -1,9 +1,13 @@
 # Note to Beginners:
 
-If you are just beginning to learn Java then use a text editor.   
-* Windows: [notepad++](https://notepad-plus-plus.org/)
-* Mac OS X: [TextMate](http://macromates.com)
-* Linux/Unix: gedit, vim, sublime, etc.
+If you are just beginning to learn Java then use a **text editor** and the **JDK**.   
+* Download a text editor suitable for programming:
+  * Windows: [notepad++](https://notepad-plus-plus.org/)
+  * Mac OS X: [TextMate](http://macromates.com)
+  * Linux/Unix: gedit, vim, sublime, etc.
+* Download the JDK:
+  * OpenJDK: https://jdk.java.net/
+  * Oracle JDK: https://www.oracle.com/technetwork/java/javase/downloads/index.html
 
 And compile from the command line. Any good book will teach you how to do it. But you can always check the official tutorials: [Windows](https://docs.oracle.com/javase/tutorial/getStarted/cupojava/win32.html) / [Unix](https://docs.oracle.com/javase/tutorial/getStarted/cupojava/unix.html).
 Later, you can still install an IDE and create more complex projects.
