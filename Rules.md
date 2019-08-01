@@ -31,6 +31,6 @@ And **no attachments**. **We only want questions** and we don't want the file se
 24. Do not swallow exceptions
 25. Look at this **http://sscce.org/**
 26. **Links to bad blogs are deleted**
-27. **Membership requests** will be linked to the number of groups you are a member of. 50 max will be allowed.
+27. **Membership requests** are only approved when all questions are answered. Apply using a web browser if your facebook app doesn't let you answer questions.
 28. Do not send members private messages (without their consent) about your questions. Post your questions in the group, and don't clutter their messageboxes.
 29. If you want Books or Materials or Java Tutorials, visit **[Recommended Books](./Recommended-Books)** instead of opening a new thread
