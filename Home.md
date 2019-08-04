@@ -1,6 +1,6 @@
 # About this Wiki
 
-Here we have all documents for our facebook group: https://www.facebook.com/groups/Javagroup123/  
+Here on this github repository and its wiki we have all documents for our facebook group: https://www.facebook.com/groups/Javagroup123/  
 This Wiki is maintained by the moderators of that group.
 
 # About this Group
