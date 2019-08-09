@@ -61,6 +61,22 @@ If they ever implement [*Project Valhalla*](https://openjdk.java.net/projects/va
 
 Inform yourself about larger changes. The same is true for other technologies. It doesn't make much sense to learn HTML4 and CSS2 now. With MDN, Jenkov, vogella and w3schools you can just learn HTML5 and CSS3. Instead of learning old Microsoft JScript or Mozilla JavaSCript you can  learn the standardised ECMASCript 6 from 2015, which added significant new syntax with class based OOP, arrow functions, constants, and block scoped variables. Then you can go on to the new features of ES 7, 8, et cetera.
 
+## Relevant Topics
+
+To become a programmer one book on the basics of Java and OOP will not suffice. To be a successful programmer you need much more. 
+
+* Language Basics: Methods, variables, flow control, types, OOP, etc,
+* Software Construction: Team work, versioning, integration, deployment.
+* CS Theory: <abbr title="Algorithms & data structures">A&DS</abbr>, discrete maths, Turing machines, language theory, computational complexity, etc. 
+* Related Topics: Networks, databases, operating systems, requirements, testing, etc.
+* Practices: Design patterns, optimisation, clean code, refactorings, etc.
+* Methodologies: Scrum, <abbr title="eXtreme Programming">XP</abbr>, RUP, etc.
+* Advanced Topics: Concurrent programming, architecture, distributed systems, etc.
+  
+This list is not nearly complete. Look at the semester plans of your local university to see what currently is taught to students.   
+
+No single book could cover all these topics. Books are usually written so they can be used in a single lecture at a university for students of Computer Science. They only cover one of those topics. And a book that covers all about databases is well over 1000 pages. 
+
 ## Core Java Books [Java SE] :
 
 * [Java](http://waltermilner.com/java/java.pdf), Walter Milner
