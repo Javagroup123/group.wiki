@@ -77,6 +77,8 @@ This list is not nearly complete. Look at the semester plans of your local unive
 
 No single book could cover all these topics. Books are usually written so they can be used in a single lecture at a university for students of Computer Science. They only cover one of those topics. And a book that covers all about databases is well over 1000 pages. 
 
+# List of recommended Books
+
 ## Core Java Books [Java SE] :
 
 * [Java](http://waltermilner.com/java/java.pdf), Walter Milner
