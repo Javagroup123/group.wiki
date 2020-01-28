@@ -118,7 +118,7 @@ The basics take a year or so. Then you should have a good understanding of OOP t
 
 ## What do I need to learn to become a programmer?
 You obviously need to learn basic programming and you learn that using one language at first. That language can be Java. This takes some time ([see above](#how-long-does-it-take-to-learn-java)).
-You also need to know about [requirements] engineering, hardware, [databases](./Databases), networks, user interface, design patterns, software construction, unit testing and test-driven development, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
+You also need to know about [requirements] engineering, hardware, [databases](./Databases), networks, user interface, design patterns, software construction, unit testing and test-driven development, security, compilers, mathematics, operating systems, continuous integration, protocols, etc cetera, et cetera...  
 
 And you will want to know more than just one language. You should have some knowledge about procedural programming (C, Pascal), functional programming (Scala, Haskell), dynamically typed languages (Groovy, JavaScript), shell scripting (Bash, PowerShell). And you should know many frameworks and tools. Only then you are able to choose the right technology for your projects.
 
