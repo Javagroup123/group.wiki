@@ -2,10 +2,15 @@
 
 If you are just beginning to learn Java then use a **text editor** and the **JDK**.   
 * Download a text editor suitable for programming:
-  * Windows: [notepad++](https://notepad-plus-plus.org/)
-  * Mac OS X: [TextMate](http://macromates.com)
-  * Linux/Unix: gedit, vim, sublime, etc.
-* Download the JDK:
+  * You can use one of the modern text editors, which are available for many platforms:
+    * [VS Code](https://code.visualstudio.com/)
+    * [Atom](https://atom.io/)
+    * [Sublime Text](https://www.sublimetext.com/)
+  * Or use a platform specific text editor:
+    * Windows: [notepad++](https://notepad-plus-plus.org/)
+    * Mac OS X: [TextMate](http://macromates.com)
+    * Linux/Unix: gedit, KWrite, vim, etc. 
+* Download the **JDK** (it contains the JRE):
   * OpenJDK: https://jdk.java.net/
   * Oracle JDK: https://www.oracle.com/technetwork/java/javase/downloads/index.html
 
