@@ -55,6 +55,31 @@ We are over 100 000 users. The chances are rather high that someone used it befo
 ## How does _XYZ_ work? 
 Read the manual, documentation, handbook, developer guide. We are not here to read it for you. If there is no documentation then you probably don't want to use it.   
 
+## Which version of Java should I use?  
+_TL;DR: Use the latest "long term support" (LTS) release of OpenJDK. As of this writing that would be OpenJDK 11._
+
+This has become a difficult question to answer. You need a Java Development Kit (JDK: contains the runtime, the compiler, and other tools for developers) but you don't know if you should use the one by Oracle, the OpenJDK reference implementation, or some other JDK. And you don't know which version to use.
+
+Side note: Don't pay money for it! The OpenJDK reference implementation should always be _free to use_. So don't get confused when are on a site by Oracle and they want you to pay for something. You are allowed to use the OpenJDK as it is defined in the license, but you would have to pay for support or for more tools. See the [OpenJDK FAQ](http://openjdk.java.net/faq/) for more information on this topic.
+
+As a beginner who wants to learn Java you should start without an IDE. Just use a text editor and the command line interface (bash, powershell etc). Then it doesn't matter much, as long as the Java version isn't older than three years. And the OpenJDK by Oracle works fine, so you can just use the latest release from [jdk.java.net](https://jdk.java.net/). 
+
+When you want to do more than just _hello world_:  
+When you think you are ready to use an IDE you should decide on which one to use ([see here](./IDEs-for-Java)) and check which Java version is currently recommended for that IDE. Then use that version of the JDK. You use the JDK both to run the IDE (unless the IDE itself is not based on Java) and to compile and run the code. This is much easier than needing different Java runtimes and JDKs to work on a project as you never use the wrong one.
+
+A more general recommendation is to use the latest **"long term support" (LTS)** release. All features of a LTS release will not suddenly be removed when they make the next LTS version. All other releases (non-LTS) have new features that are only a preview. That means the could be removed again.
+
+Java 8 is supported until 2022 but should only be used for older projects where it wouldn't make much sense to migrate as the new Java features wouldn't give any advantages. But for new projects it makes more sense to use Java 11 or any newer LTS release. Anything older than Java 8 is ancient, unsupported, and shouldn't be used by anyone. If your code will be used by others you should use a release that all users can install and run. So ask them what version they need.
+
+Side note: https://www.java.com/ still gives you Java 8 (last checked on 2020/08/24) even though Java 8 is now almost 6.5 years old and Java 11 would be the latest LTS release. So remember that for some reason even Oracle thinks Java 8 is still the best version for end users.
+
+Links:  
+* https://www.oracle.com/java/technologies/java-se-support-roadmap.html
+* https://openjdk.java.net/
+* http://jdk.java.net/
+* https://developers.redhat.com/products/openjdk/download
+* https://confluence.jetbrains.com/display/JBR/JetBrains+Runtime
+
 ## How does _outdated technology_ work? 
 We often get questions about outdated technologies. Sometimes because schools still teach about those instead of the new ones. There's no reason to use Swing, now that we have JavaFX. RMI is still used, but you also need to know about web services. And you must know that nobody uses the term _J2EE_ since 2007.  
 Don't get held back at learning the more relevant new technologies. Here are the new alternatives to those that are dead, old or just out of fashion:
