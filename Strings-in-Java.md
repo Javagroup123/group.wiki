@@ -296,7 +296,7 @@ Strings are just regular objects. So the difference between `==` and `equals()` 
 * The == operator compares references
 * [`equals()`](https://docs.oracle.com/javase/7/docs/api/java/lang/Object.html#equals(java.lang.Object)) compares object states.
 
-The object state of a String is the array of bytes it holds. Those are compared by `equals()`. Two Strings could contain the same data but since they are two separate objects, they are no the same when compared using `==`.
+The object state of a String is the array of bytes it holds. Those are compared by `equals()`. Two Strings could contain the same data but since they are two separate objects, they are not the same when compared using `==`. It's best to use `Objects.equals(a, b)` to compare two strings for equality.
 
 ## Further reading
 
