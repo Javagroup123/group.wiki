@@ -79,6 +79,7 @@ Here you get the same value each time you run `r`, because `nanoTime` was only c
   r.run(); // prints current time
 }
 ```
+All this means is that the lambda can _capture_ values and so at runtime the lambda is a method and values (primitives and reverences). In the case of a nonstatic method the lambda also captures the object that will be used as "this".
 
 ### What is the difference to an anonymous class?
 An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes with only one method.
