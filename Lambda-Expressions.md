@@ -72,14 +72,14 @@ In Java all lambda expressions are closures, because Java allows you to use fina
   r.run(); // prints value of 'i' 
 } // end of the block scope
 ```
-Here you get the same value each time you run `r`, because `nanoTime` was only called once. It's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
+Here you get the same value each time you run `r`, because `nanoTime` was only called once and the resulting value was captured once. It's the time before  `r` was created. Compare that to this, where you get the time when `r` is run:
 ```java
 {
   Runnable r = () -> System.out.println(System.nanoTime());
   r.run(); // prints current time
 }
 ```
-All this means is that the lambda can _capture_ values and so at runtime the lambda is a method and values (primitives and reverences). In the case of a nonstatic method the lambda also captures the object that will be used as "this".
+All this means is that the lambda can **capture and carry state"" with them and so at runtime the lambda is a method (or constructor) and values (primitives and references). In the case of a nonstatic method the lambda also captures the object that will be used as "this". The values must be captured from a final variable, but as long as the value isn't changed in the code, it is treated as _effectively final_. Think if a closure as a snapshot of the relevant values and a pointer to the compiled method. The exact implementation depends on the JVM but in any case you get a lambda object, so it can be referenced and passed around. For some reason it doesn't have a name, which would make debugging a lot easier. A closure is listed in a stack trace like any normal method, just with a weird name. A good debugger can show you the captured values and where in the source code it is implemented, so you can step through its lines of code. 
 
 ### What is the difference to an anonymous class?
 An anonymous class is compiled to a Java class. So it's similar to a named nested class. But a lambda can be compiled to just a method. However, the JVM will treat both like objects and both are always of reference type (not primitive). Think of lambdas as lightweight anonymous classes with only one method.
