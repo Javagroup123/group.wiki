@@ -216,7 +216,7 @@ You can inline both expressions, so this line runs just fine and does the exact 
 System.out.println(curry(String::concat).apply("Hello ").apply("World"));
 ```
 #### Partial application.
-You can take a function with multiple arguments, apply a value to some of them and then return a new function, which takes the remaining arguments. You can do this with curried (see above) function, or function with multiple arguments (i.e. `BiFunction`). Just create a new function that consumes less arguments. However, the classic way of doing partial application is passing the first argument to a curried function, which will directly return the remaining function.
+You can take a function with multiple arguments, apply a value to some of them and then return a new function, which takes the remaining arguments. You can do this with curried (see above) function, or function with multiple arguments (i.e. `BiFunction`). Just create a new function that consumes fewer arguments. However, the classic way of doing partial application is passing the first argument to a curried function, which will directly return the remaining function.
 
 #### Example code.
 ```java
