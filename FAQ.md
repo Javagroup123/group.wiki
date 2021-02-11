@@ -62,7 +62,7 @@ This has become a difficult question to answer. You need a Java Development Kit 
 
 Side note: Don't pay money for it! The OpenJDK reference implementation should always be _free to use_. So don't get confused when you are on a site by Oracle and they want you to pay for something. You are allowed to use the OpenJDK as it is defined in the license, but you would have to pay for support or for more tools. See the [OpenJDK FAQ](http://openjdk.java.net/faq/) for more information on this topic.
 
-As a beginner who wants to learn Java you should start *without* an IDE. Just use a text editor and the command line interface (bash, powershell etc). Then it doesn't matter much, as long as the Java version isn't older than three years. And the OpenJDK works fine, so you can just use the latest release from [jdk.java.net](https://jdk.java.net/) or from some 3rd party, such as [Adopt](https://adoptopenjdk.net), [Azul](https://www.azul.com/downloads/zulu-community/), or [JetBrains](https://confluence.jetbrains.com/display/JBR/JetBrains+Runtime). 
+As a beginner who wants to learn Java you should start *without* an IDE. Just use a text editor and the command line interface (bash, powershell etc). Then it doesn't matter much, as long as the Java version isn't older than three years. And the OpenJDK works fine, so you can just use the latest release from [jdk.java.net](https://jdk.java.net/) or from some 3rd party, such as [Adopt](https://adoptopenjdk.net), [Azul](https://www.azul.com/downloads/zulu-community/), [Amazon](https://aws.amazon.com/de/corretto/), or [JetBrains](https://confluence.jetbrains.com/display/JBR/JetBrains+Runtime). 
 
 Note that the OpenJDK (you can find downloads on [jdk.java.net/archive](http://jdk.java.net/archive/)) is already compiled, built, and ready to use, but it's not an installer. Instead you just unpack a zip file (or tar.gz file). You have to add the executables (i.e. `java` and `javac`) to your system search path manually (Windows: `%PATH%`; Unix: `$PATH`). This is normal for a developer as this is very basic system administration and to become a programmer you should learn to do this manually on different operating systems to get full control over what that system does. There are many online tutorials on this and java.com has one here: https://java.com/EN/DOWNLOAD/HELP/PATH.XML
 
@@ -82,6 +82,7 @@ Links:
 * https://adoptopenjdk.net/
 * https://www.azul.com/downloads/zulu-community/
 * https://developers.redhat.com/products/openjdk/download
+* https://aws.amazon.com/de/corretto/
 * https://confluence.jetbrains.com/display/JBR/JetBrains+Runtime
 
 ## How does _outdated technology_ work? 
