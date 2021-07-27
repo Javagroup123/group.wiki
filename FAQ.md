@@ -240,7 +240,7 @@ The next question is also about the design of interfaces and abstract classes.
 
 ## Should methods be final?
 
-Overrides often cause the [fragile base class problem](https://en.wikipedia.org/wiki/Fragile_base_class). Making methods final whenever possible is a great way to get a stable design because nobody can override that method and introduce problems. Classes that contain non-final methods are often fragile, which is to be prevented. But not all methods can be final. That's why it's important do document non-final methods in detail so that programmers know how to override them correctly.
+Overrides often cause the [fragile base class problem](https://en.wikipedia.org/wiki/Fragile_base_class). Making methods final whenever possible is a great way to get a stable design because nobody can override that method and introduce problems. Classes that contain non-final methods are often fragile, which is to be prevented. But not all methods can be final. That's why it's important to document non-final methods in detail so that programmers know how to override them correctly.
 
 All methods should be one of these:
 
@@ -302,7 +302,7 @@ try(Foo foo = new Foo()) {
 ```
 
 You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
-Java 9 there should be an official API called `java.util.Cleaner`. You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. Until then you can use `sun.misc.Cleaner`. But you simply won't need it.
+Java 9 there is an official API called `java.util.Cleaner` (previously `sun.misc.Cleaner`). You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. But you simply won't need it.
 
 ## Should I use java.io.Serializable?
 
@@ -328,7 +328,7 @@ Just as `1/3` is `0.(3)⋯` in decimal. `0.2` is `1/5`, but five is a primary nu
 
 `System.out.println(.2 + .1); // 0.30000000000000004`
 
-Java uses IEEE 754 as the standard for representation and calculation of floating point numbers. It is used in Java and many other languages, such as ECMAScript.  
+Java uses IEEE 754 as the standard for representation and calculation of floating point numbers. It is used in Java and many other languages and platforms, such as ECMAScript (JavaScript) and C#/.NET.  
 
 What's confusing about `.2 + .1 = 0.30000000000000004` is that there actually is a value that is closer to `0.3`, but both addends are a bit larger. This imprecision gets added and therefore increased.  
 This example shows that `0.3` can be the result of some calculation:  
@@ -380,7 +380,7 @@ Now add one metre to these values. An astrophysicist wouldn't mind so much. But 
 
 See `Math.ulp` for the unit in the last place. It lets you see how imprecise a value might be. The ulp for one million is 0.0625. There are other interesting methods, such as `nextAfter`.
 
-Each floating point value as one **string representation** that represents the range. It's always the shortest, but at least has ".0" just to show that it's not an integer. Only the negative sign is used. I.e. negative zero is "-0.0", but positive zero is just "0.0". Larger numbers get represented using "E" (aEb = a×10ᵇ). `9007199254740992D` is "9.007199254740992E15", but it also includes `9007199254740993D`. These string representations can also be used in Java code.
+Each floating point value has one **string representation** that represents the range. It's always the shortest, but at least has ".0" just to show that it's not an integer. Only the negative sign is used. I.e. negative zero is "-0.0", but positive zero is just "0.0". Larger numbers get represented using "E" (aEb = a×10ᵇ). `9007199254740992D` is "9.007199254740992E15", but it also includes `9007199254740993D`. These string representations can also be used in Java code.
 
 ### Infinity and NaN
 
@@ -441,11 +441,11 @@ See https://github.com/Javagroup123/group/wiki/Databases
 
 ## Questions on security.
 
-We don't really cover this. However, there's [*How do I store credentials in a database?*](https://github.com/Javagroup123/group/wiki/Databases#how-do-i-store-credentials-in-a-database) in the FAQ on databases.
+We don't really cover this. However, there's [*How do I store credentials in a database?*](./Databases#how-do-i-store-credentials-in-a-database) in the FAQ on databases.
 
 ## Questions on generics.
 
-Most online tutorials on generics are so bad, that they will only confuse you and teach you misinformation ([here's why](https://humanoidreadable.wordpress.com/2014/07/30/blogs-about-programming-suck/)). Generics are not about collections. Generics are not templates. Wildcards are way more confusing if you learn about them from bad tutorials than they would be if you followed a good book or tutorial made by professionals.  
+Most online tutorials on generics are so bad, that they will only confuse you and teach you misinformation ([here's why](https://humanoid-readable.claude-martin.ch/2014/07/30/blogs-about-programming-suck/)). Generics are not about collections. Generics are not templates. Wildcards are way more confusing if you learn about them from bad tutorials than they would be if you followed a good book or tutorial made by professionals.  
 
 To learn it you can use the tutorial by Oracle:  
 https://docs.oracle.com/javase/tutorial/java/generics/
@@ -460,16 +460,16 @@ https://github.com/Javagroup123/group/wiki/Lambda-Expressions
 
 ## Questions on regular expressions.
 
-Just like with generics, there is a lot of confusion on this because there are so many misleading online tutorials ([more on this](https://humanoidreadable.wordpress.com/2014/11/25/regular-expressions/)). 
+Just like with generics, there is a lot of confusion on this because there are so many misleading online tutorials ([more on this](https://humanoid-readable.claude-martin.ch/2014/11/25/regular-expressions/)). 
 
 So to make this clear: **Regular expressions are not fancy search patterns!**
 
-They define a finite state machine, that accepts words, which form a regular language. And such a language can be used to search words in a string. That's one possible application.
+They define a **finite state machine**, that accepts words, which form a **regular language**. And such a language can be used to search words in a string. That's one possible application.
 
-**Save yourself the confusion and use the official tutorial:**
+**Save yourself the confusion and use the official tutorial:**  
 https://docs.oracle.com/javase/tutorial/essential/regex/
 
-Or buy a good book. Since they are based on regular languages and finite state machines, it could be a book about discrete mathematics that covers regular expressions too. You won't understand a thing if you don't know anything about formal languages, state machines, set theory, graphs, and propositional logic.
+Or buy a good book. Since they are based on regular languages and finite state machines, it could be a book about **discrete mathematics** that covers regular expressions too. You won't understand a thing if you don't know anything about formal languages, state machines, set theory, graphs, and propositional logic.
 
 Here are some more useful links on *regexps*:
 * http://regex101.com – Interactive Online Regex Tester
