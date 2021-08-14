@@ -341,7 +341,7 @@ And this explains why you should never use `==`, `>`, `<=`, etc. for comparison 
 
 (Note: The suffixes `L`, `F` and `D` are used in Java to tell the compiler that the number is a `long`, `float`, `double`, respectively.)
 
-The problem with imprecision get's worse when the numbers are far away from zero (positive or negative). This code prints `1234567936.000000`:
+The problem with imprecision gets worse when the numbers are far away from zero (positive or negative). This code prints `1234567936.000000`:
 
 ```java
   float f = 1234567890F;
@@ -350,7 +350,7 @@ The problem with imprecision get's worse when the numbers are far away from zero
 
 Float (single-precision) only has a [_Mantissa_](https://en.wikipedia.org/wiki/Significand) of 23 bits stored resulting in 24 bits of precision. That's why `2^24` is the largest `float` number that still matches the `int` value.
 After that you get imprecision larger than 1. And that's why you get `true` for `1234567890F == 1234567936F`.  
-Double has 52 bits for the Mantissa, which gives 53 bits of precision. The largest number is `2^53`, which is equal to `9007199254740992L`. Adding one (i.e. `d++`) does nothing while adding a bit more than one gives you 9007199254740994. You can also use `Math.nextAfter(start, direction)` to increment to the next possible value.
+Double has 52 bits for the Mantissa, which gives 53 bits of precision. The largest integer is `2^53`, which is equal to `9007199254740992L`. Adding one (i.e. `d++`) does nothing while adding a bit more than one gives you 9007199254740994. You can also use `Math.nextAfter(start, direction)` to increment to the next possible value.
 
 Try this code to see how it behaves around the largest long integer representable by double:
 ```java
@@ -366,21 +366,22 @@ public static void main(String[] args)  {
 
 ### Floating point numbers as ranges.
 
-Think of a floating point number as a range on the number line of real numbers or a small subset of ℝ. A set is a collection of elements. A range of numbers is a kind of set, as it is a subset of continuous elements of some other ordered set, defined by a start and an end. In programming we usually include the start and exclude the end. 
+Think of a floating point number as a range on the number line of real numbers or a small subset of ℝ. A set is a collection of elements. A range of numbers is a kind of set, as it is a subset of continuous elements of some other ordered set, defined by a start and an end. In programming we usually include the start and exclude the end:   
+_range from 1.0 to 2.0_ = `[ 1.0, 2.0 [` = `(x | x ≥ 1.0 ∧ x < 2.0 )`
 
-Integers are sometimes the result of rounding. We say 55 mm, when it's actually 55.10942846 mm simply because it's precise enough. So 55 mm could be anything from 54.5 mm to 55.5 mm. Everyone working with the values has to be aware of the imprecisions. 
+Integers are sometimes the result of rounding. We say 55 mm, when it's actually 55.10942846 mm simply because it's precise enough. So 55 mm could be anything from 54.5 mm to 55.5 mm. Everyone working with the values has to be aware of the imprecision. 
 
 IEEE is similar to that, but the _length_ of the range (i.e. distance between start and end, as the cardinality is always infinite) depends on how close it is to 0. You can easily write the code to see that 1000F includes 1000.00001F, but 1F does not include 1.00001F. 
 
 That’s not such a strange concept. You should already be familiar with this:   
-Distance Earth to Sun: 149.6E9 metres  
-Radius of Cobalt atom: 1.52E−10 metres  
+Distance Earth to Sun: ~ 149.6E9 metres  
+Radius of Cobalt atom: ~ 1.52E−10 metres  
 
-Now add one metre to these values. An astrophysicist wouldn't mind so much. But a chemist would have to think you are crazy. It depends on the order of magnitude. IEEE 754 incorporates this. 
+Now add one metre to these values. An astrophysicist wouldn't mind so much as the distance changes slightly anyway and on metre isn't relevant. But a chemist would have to think you are crazy as no atom is this large. It depends on the order of magnitude. IEEE 754 incorporates this. 
 
 See `Math.ulp` for the unit in the last place. It lets you see how imprecise a value might be. The ulp for one million is 0.0625. There are other interesting methods, such as `nextAfter`.
 
-Each floating point value has one **string representation** that represents the range. It's always the shortest, but at least has ".0" just to show that it's not an integer. Only the negative sign is used. I.e. negative zero is "-0.0", but positive zero is just "0.0". Larger numbers get represented using "E" (aEb = a×10ᵇ). `9007199254740992D` is "9.007199254740992E15", but it also includes `9007199254740993D`. These string representations can also be used in Java code.
+Each floating point value has one **string representation** that represents the range. It's always the shortest, but at least has ".0" just to show that it's not an integer. Only the negative sign is used. I.e. negative zero is "-0.0", but positive zero is just "0.0". Larger numbers get represented using "E" (aEb = a×10ᵇ). `9007199254740992D` is "9.007199254740992E15", but it also includes `9007199254740993D`. These string representations can also be used in Java code and it makes sense to use that same representation for consistency.
 
 ### Infinity and NaN
 
@@ -414,7 +415,7 @@ More on this:
 * https://docs.oracle.com/javase/9/docs/api/java/math/BigDecimal.html
 
 ### What about currency?
-You can use the Money and Currency API (JSR 354, since Java 9) or just use an integer (or long) for the smallest fractions. For Euros, Dollars and such currencies you simply store cents and in representation you add the decimal point. 100 €-cents is shown as `€ 1.00` and you don't even need to use fractions for data storage or calculations.
+You can use the Money and Currency API (JSR 354, since Java 9) or just use an integer (or long) for the smallest fractions. For Euros, Dollars and such currencies you simply store cents and in representation you add the decimal point. 100 €-cents is shown as `€ 1.00` and you don't even need to use fractions for data storage or calculations. If you need more precision (i.e. for stock and forex trading) you should use some library that is specially made for these kind of calculations.
 
 ### Further reading on floating point numbers
 http://steve.hollasch.net/cgindex/coding/ieeefloat.html    
@@ -430,18 +431,25 @@ Requirements come from *stakeholders* (in school projects your teacher is the st
 
 Requirements engineering is very important for programmers. It's also important to be able to write contracts. How will you make a contract when you don't know what you must deliver? How can you ask for the money when there's no basis for acceptance testing? As a programmer you need to be able to create a system that does exactly what the stakeholder wants or you won't get paid. For your success this is more important than clean code or best use of algorithms. For success you still have to do it *right*, but it's more important to do the *right thing*. Bugs can be fixed, but if your design is not based on the requirements you'd have to start from scratch. Your clients will not give you a second chance.
 
+Since Scrum and agile programming are becoming more popular other terms are used, such as "stories" and "backlog items". Since those items are not always clearly defined requirements, we don't say that the backlog is a list of requirements. A backlog item is more generally defined as something that is [_needed to improve the product_](https://www.scrum.org/resources/what-is-a-product-backlog). Items in the backlog can be ordered but it is often still necessary to refine them before a development team can start working on them. This makes sense when the market is changing quickly and priority must be determined before it's even clear what exactly is to be done and how.
+
+Conclusion: 
+Requirements are important because they tell you what you have do for the project to be a success. But waiting until a list of requirements is finished would take too long. Do the right thing! Do it right! Be agile! Don't lose focus!
+
 ## Questions on strings.
 
-We answer them here: [Strings in Java](./Strings-in-Java)
+We answer them here: [Strings in Java](./Strings-in-Java)    
+This also covers character sets, Unicode, string encoding and manipulation, etc. 
 
 ## Questions on databases.
 
+See https://github.com/Javagroup123/group/wiki/Databases    
 This covers SQL, storing of passwords and images, no-SQL, relational algebra etc.   
-See https://github.com/Javagroup123/group/wiki/Databases
 
 ## Questions on security.
 
-We don't really cover this. However, there's [*How do I store credentials in a database?*](./Databases#how-do-i-store-credentials-in-a-database) in the FAQ on databases.
+We don't really cover this here. Security is important but not easy. it takes lots of experience and a certain way of thinking to become a security expert.    
+However, there's [*How do I store credentials in a database?*](./Databases#how-do-i-store-credentials-in-a-database) in the FAQ on databases. 
 
 ## Questions on generics.
 
@@ -469,24 +477,23 @@ They define a **finite state machine**, that accepts words, which form a **regul
 **Save yourself the confusion and use the official tutorial:**  
 https://docs.oracle.com/javase/tutorial/essential/regex/
 
-Or buy a good book. Since they are based on regular languages and finite state machines, it could be a book about **discrete mathematics** that covers regular expressions too. You won't understand a thing if you don't know anything about formal languages, state machines, set theory, graphs, and propositional logic.
+Or buy a good book. Since they are based on regular languages and finite state machines, it could be a book about **discrete mathematics** that covers regular expressions too. You won't understand a thing if you don't know anything about formal languages, state machines, set theory, graphs, and propositional logic. 
 
 Here are some more useful links on *regexps*:
 * http://regex101.com – Interactive Online Regex Tester
 * http://regexcrossword.com – Fantastic World of nerdy Regex Fun
 * http://www.regular-expressions.info – The Premier website about Regular Expressions
 
-
 ## How do I prevent my Java code from being decompiled
 
-The simple answer is : You can't do it, you can make the task harder , but there is always ways to figure it out.
+The simple answer is : You can't do it, you can make the task harder, but there is always ways to figure it out.
 You need to rethink the design and logic and see if your code is really worth protecting. If there is proprietary business logic and data, you can consider patenting it. Or you can ship your code with an iron clad EULA. Speak to a lawyer on that, as different countries will have different laws.
 
-How to make the job harder.  Points 1,2 is recommended while 3,4 are not. 
+How to make the job harder.  Points 1, 2 are recommended while 3, 4 are not. 
 
 1. SAAS : Instead of providing the code on the system, provide it as a service. You host the software on your own system and provide a GUI (Web/Web Start/Rest Endpoints etc) to access it.
 
-2. Code Obfuscation ( https://en.wikipedia.org/wiki/Obfuscation_(software) ) : You can use some tools like Proguard/Zelix etc. to obfuscure your code.
+2. Code Obfuscation ( https://en.wikipedia.org/wiki/Obfuscation_(software) ) : You can use some tools like yGuard/Proguard/Zelix etc. to obfuscate your code.
 
 3. Encrypted Jar : Encrypt your jar and then use a custom class loader that does the decryption at runtime. This process is not recommended as the code won't work on all JVM's.
 
