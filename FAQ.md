@@ -272,7 +272,7 @@ Compare this to the definition of a method:
 
 A static method can also be a function if it is static, has a parameter, is not void, and has no side effects. All methods in `java.lang.Math`, except for `random()`, are functions. 
 
-And you can use a method references on them, which allows you to use higher-order functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
+And you can use a method reference on a function, which allows you to use higher-order functions. There are more interfaces to model special functions. A `BiFunction` takes two arguments. A `UnaryOperator` is a `Function` that produces a result of the same type as its operand.
 
 Here's an example:
 
@@ -290,7 +290,7 @@ Here's an example:
 
 ## Should I use finalize?
 
-No. The method `Object.finalize()` should be avoided. Since Java 9 it is deprecated. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. Read *item 7* in Effective Java by Joshua Bloch for more information:
+No. The method `Object.finalize()` should be avoided. Since Java 9 (released in 2017) it is deprecated. Some authors and teachers might tell you to implement `finalize`, but that just means that they lack experience and therefore are not aware of the problems. For more information read *item 7* in Effective Java by Joshua Bloch for more information:
 https://www.informit.com/articles/article.aspx?p=1216151&seqNum=7
 
 In most cases you should instead use `try-with-resource`. For that you implement `AutoCloseable` and then use it like this:  
@@ -301,14 +301,14 @@ try(Foo foo = new Foo()) {
 } // Resource gets closed here.
 ```
 
-You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and with 
-Java 9 there is an official API called `java.util.Cleaner` (previously `sun.misc.Cleaner`). You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. But you simply won't need it.
+You rarely need to have any code run when an object is garbage collected. It could be done using a [PhantomReference](http://docs.oracle.com/javase/8/docs/api/java/lang/ref/PhantomReference.html), and since 
+Java 9 there is an official API called [`java.lang.ref.Cleaner`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/lang/ref/Cleaner.html) (previously `sun.misc.Cleaner`). You can then implement an interface called `Cleanable`, which makes it easy to clean up after some object. But you simply won't need it.
 
 ## Should I use java.io.Serializable?
 
-No. Just like finalize (see above) this is something the language offers but that does not mean you should use it. Some frameworks might allow you to make your beans serializeable, but then the framework has full control over the data and can make sure it can't be manipulated. And that's the problem. An attacker can send malicious data to your server, where it is deserialized. This can be used to attack your system. There is a [chapter](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/ch12.xhtml) on this in "Effective Java", which explains how you can prevent certain attacks. The first item is "Prefer alternatives to Java serialization".
+No. Just like finalize (see above) this is something the language offers but that does not mean you should use it. Some frameworks might allow you to make your beans serializeable, but then the framework has full control over the data and can make sure it can't be manipulated. And that's the problem: An attacker can send malicious data to your server, where it is deserialized. This can be used to attack your system. There is a [chapter](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/ch12.xhtml) on this in "Effective Java", which explains how you can prevent certain attacks. The first item is "Prefer alternatives to Java serialization".
 
-There is not much to think about when it comes to avoiding something with a massive security issue. And it makes little sense to use it where it might not matter now, like storing session data locally. Wouldn't you want to use something that is not inherently unsafe?
+There is not much to think about when it comes to avoiding something with a massive security issue. And it makes little sense to use it where it might not matter now, like storing session data locally, as later on you might need to change the behaviour due to new requirements. Wouldn't you want to use something that is not inherently unsafe?
 
 What you can use instead is **JAX-B**:  
 https://docs.oracle.com/javase/tutorial/jaxb/intro/index.html  
