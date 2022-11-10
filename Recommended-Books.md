@@ -53,13 +53,13 @@ But note some institutions, such as durgasoft, are known for poor quality and mi
 
 ## On being up-to-date
 
-Each Java version has new features. You should have a book that at least covers "Java SE 5" (JRE 1.5), which was released back in 2004. Then you can learn the new features of Java 6, 7, 8, 9, 10, 11 and so on. You don't need to learn *lambdas* and *modules* right form the beginning, so this should work just fine. Books released before September 2004 are probably too old to learn modern Java. They do not cover enums, varargs, generics, and annotations. 
+Each Java version has new features. You should have a book that at least covers "Java SE 5" (JRE 1.5), which was released back in 2004. Then you can learn the new features of Java 6, 7, 8, 9, 10, 11 and so on. At the date of writing this we already have Java 19. You don't need to learn *lambdas* and *modules* right form the beginning, but even a book released after 2004 might be too old to learn modern Java. Especially if they do not cover enums, varargs, generics, and annotations. 
 
 So you can buy **second hand books** as long as they are not too old. Once you know the basics you can use the online tutorial by Oracle to learn the new features. Oracle also releases "What's new" articles for major releases, such as this one for Java 8: [What's new in JDK 8](https://www.oracle.com/technetwork/java/javase/8-whats-new-2157071.html)
 
 If they ever implement [*Project Valhalla*](https://openjdk.java.net/projects/valhalla/) it will probably change so much about the basics of Java that it would be better to start right there. 
 
-Inform yourself about larger changes. The same is true for other technologies. It doesn't make much sense to learn HTML4 and CSS2 now. With MDN, Jenkov, vogella and w3schools you can just learn HTML5 and CSS3. Instead of learning old Microsoft JScript or Mozilla JavaSCript you can  learn the standardised ECMASCript 6 from 2015, which added significant new syntax with class based OOP, arrow functions, constants, and block scoped variables. Then you can go on to the new features of ES 7, 8, et cetera.
+Inform yourself about larger changes. The same is true for other technologies. It doesn't make much sense to learn HTML4 and CSS2 now. With MDN, Jenkov, vogella and w3schools you can just learn HTML5 and CSS3. Instead of learning old Microsoft JScript or Mozilla JavaScript you can  learn the standardised ECMASCript 6 from 2015, which added significant new syntax with class based OOP, arrow functions, constants, and block scoped variables. Then you can go on to the new features of ES 7, 8, et cetera, and look at TypeScript too.
 
 ## Relevant Topics
 
