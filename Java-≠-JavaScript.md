@@ -44,9 +44,9 @@ Or the frontend and backend are implemented in Java (Swing or JavaFX) and do not
 ### Translation: Java <span style="color: #333333;">↔</span> JavaScript
 
 Java code can be translated to JavaScript. This is the job of a compiler (a compiler is a translator). In this case you could use [GWT](http://www.gwtproject.org "Google Web Toolkit") or another cross-compiler. [But many things won’t work.](http://www.gwtproject.org/doc/latest/DevGuideCodingBasicsCompatibility.html "GWT Compatibility") The languages are simply too different to be able to just translate code from one to the other language.  
-To run JavaScript in a JVM you would probably just run it in [Oracle Nashorn](https://blogs.oracle.com/nashorn/ "Blog: Oracle Nashorn"). That is a JavaScript engine inside a JVM.
+To run JavaScript in a JVM you would probably just run it in [Nashorn]( https://openjdk.org/projects/nashorn/ "OpenJDK Nashorn"). That is a JavaScript engine inside a JVM.
 
 ## About JavaScript / Java
-For additional information about **JavaScript**, visit [ecmascript.org](http://www.ecmascript.org) and [mozilla.org/js/](http://www.mozilla.org/js/).
+For additional information about **JavaScript**, visit [ecmascript.org](https://www.ecmascript.org) and [mozilla.org/js/](https://www.mozilla.org/js/).
 
-For additional information about **Java**, visit [java.com](http://java.com/) or [java.oracle.com](http://java.oracle.com/).
+For additional information about **Java**, visit [openjdk.org](https://openjdk.org/) or [java.oracle.com](https://java.oracle.com/).
