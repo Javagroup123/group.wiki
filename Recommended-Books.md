@@ -81,7 +81,7 @@ No single book could cover all these topics. Books are usually written so they c
 
 ## Core Java Books [Java SE] :
 
-* [Java](http://waltermilner.com/java/java.pdf), Walter Milner
+* [Java](https://github.com/Javagroup123/group/blob/master/Walter%20William%20Milner/pdf/Java.pdf), Walter W. Milner
 * Effective Java 2nd Edition, Joshua Bloch
 * The Java Programming Language, Gosling, Arnold, Holmes.
 * Core Java, Vol 1 and 2, Cay Horstmann and Gary Cornell
